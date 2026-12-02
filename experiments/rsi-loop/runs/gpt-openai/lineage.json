@@ -1,0 +1,535 @@
+{
+  "budget": 6,
+  "kind": "secondary exploratory replay; same study; terminal holdout never queried",
+  "rounds": [
+    {
+      "plan": {
+        "active": [
+          "enflicoxib",
+          "abt-263 (navitoclax)",
+          "moclobemide",
+          "chlorothiazide"
+        ],
+        "config": {
+          "k": 8,
+          "novelty": 0.3,
+          "power": 1.5,
+          "shrink": 0.2
+        },
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "model": "gpt-6.2-sol",
+        "n_train": 16,
+        "pred0": [
+          5.496918339260233,
+          -2.843895812475584,
+          -0.026577341813155766,
+          -4.410620764213334,
+          0.6058126738295485,
+          -0.05004387569278444,
+          -0.1683217903483386,
+          -1.6598851389946256
+        ],
+        "pred1": [
+          3.651175424898864,
+          0.955966788213392,
+          2.3319788429858215,
+          -1.415036365347869,
+          0.4709689351729529,
+          0.5902438636469507,
+          0.21781827663279,
+          -0.31867435918962095
+        ],
+        "prior_rounds": 0,
+        "prompt_sha256": "155330073e384c28be176ce93dc6cbc771e29a1f8bf502c1d72b5b6743d08dc9",
+        "provider": "Codex CLI",
+        "rationale": "With no prior rounds, test whether averaging over more neighbours, softening similarity weights, and modestly shrinking toward the observed mean reduces MAE on new scaffolds. The 0.3-SD novelty bonus applies only to the four exploratory queries. Promotion remains subject to the preset gate.",
+        "round": 1,
+        "sentinel": [
+          "srt 2104",
+          "biotin",
+          "samotolisib",
+          "astaxanthin",
+          "pi-103",
+          "daidzein",
+          "baicalin",
+          "sulfamerazine"
+        ]
+      },
+      "feedback": {
+        "exploratory_mean": -5.631396971834773,
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "incumbent_mae": 4.914663291061453,
+        "losses": 2,
+        "mean_signed_residual": 0.6297207251674521,
+        "next_incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "promoted": false,
+        "proposal": {
+          "k": 8,
+          "novelty": 0.3,
+          "power": 1.5,
+          "shrink": 0.2
+        },
+        "proposal_mae": 3.8132941199063017,
+        "round": 1,
+        "sign_p": 0.14453125,
+        "wins": 6
+      }
+    },
+    {
+      "plan": {
+        "active": [
+          "iwp-2",
+          "quercetin",
+          "loperamide hcl",
+          "rosmarinic acid"
+        ],
+        "config": {
+          "k": 8,
+          "novelty": 0.3,
+          "power": 1.5,
+          "shrink": 0.3
+        },
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "model": "gpt-6.2-sol",
+        "n_train": 28,
+        "pred0": [
+          -1.8051789605378175,
+          -2.0610418443744627,
+          -1.6654031602909778,
+          -1.022431447512062,
+          -1.4031739097004716,
+          -2.480416257468087,
+          -2.0588783388328964,
+          -3.97513192764536
+        ],
+        "pred1": [
+          -1.3066439028379895,
+          -1.2815014872923225,
+          -0.21206480962253074,
+          0.4369038469432908,
+          -0.9797967805676082,
+          0.6541107911530615,
+          -1.3029126106365245,
+          -1.7408922322043667
+        ],
+        "prior_rounds": 1,
+        "prompt_sha256": "ccefd7907d448e38ad76892ebeb4e8fb97e4df99efefbab67bfcc0e4cfc3676e",
+        "provider": "Codex CLI",
+        "rationale": "The first challenger had lower MAE and won on six of eight scaffolds, but it was not promoted. Keep its neighbour weighting and query novelty reward fixed, and test whether slightly stronger shrinkage reduces MAE on the next set of new scaffolds.",
+        "round": 2,
+        "sentinel": [
+          "spironolactone",
+          "mifepristone",
+          "nemiralisib",
+          "curcumin",
+          "rasagiline",
+          "zuranolone",
+          "dehydroepiandrosterone (dhea)",
+          "acalisib"
+        ]
+      },
+      "feedback": {
+        "exploratory_mean": 0.6421654408231559,
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "incumbent_mae": 2.8414783567736768,
+        "losses": 3,
+        "mean_signed_residual": -1.0099963554898275,
+        "next_incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "promoted": false,
+        "proposal": {
+          "k": 8,
+          "novelty": 0.3,
+          "power": 1.5,
+          "shrink": 0.3
+        },
+        "proposal_mae": 2.6324274858029373,
+        "round": 2,
+        "sign_p": 0.36328125,
+        "wins": 5
+      }
+    },
+    {
+      "plan": {
+        "active": [
+          "tenalisib",
+          "amg319",
+          "n-acetyl-d-glucosamine",
+          "phenylbutazone"
+        ],
+        "config": {
+          "k": 8,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.25
+        },
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "model": "gpt-6.2-sol",
+        "n_train": 40,
+        "pred0": [
+          1.8102029296487978,
+          -1.3420631119271942,
+          -1.743737220457638,
+          3.753522009869224,
+          1.1544725655907466,
+          -1.3280669197346586,
+          0.875112749905202,
+          0.986876898179382
+        ],
+        "pred1": [
+          0.6814095025482365,
+          0.7435748209658609,
+          0.9218671313218022,
+          1.3061814605820803,
+          0.3265289297535522,
+          -1.2325887235576045,
+          -0.010621141298833993,
+          0.6866925434889487
+        ],
+        "prior_rounds": 2,
+        "prompt_sha256": "a7f1c482d667c01d29e926e834e1a7ab6b49945112b84b021eeddcbd2af0e801",
+        "provider": "Codex CLI",
+        "rationale": "Both challengers had lower observed MAE than the incumbent on their evaluation sets, and neither passed the promotion gate. Keep their shared neighbour settings, test shrinkage midway between the two prior values, and modestly increase the query-only novelty reward to explore scaffold coverage.",
+        "round": 3,
+        "sentinel": [
+          "tadalafil",
+          "lactulose",
+          "azd-8835",
+          "gsk1059615",
+          "nitroflurbiprofen",
+          "acarbose",
+          "hydralazine hcl",
+          "pterostilbene"
+        ]
+      },
+      "feedback": {
+        "exploratory_mean": -0.6742391265598806,
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "incumbent_mae": 2.3440952349322393,
+        "losses": 3,
+        "mean_signed_residual": -0.46028139423809344,
+        "next_incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "promoted": false,
+        "proposal": {
+          "k": 8,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.25
+        },
+        "proposal_mae": 1.989334557544696,
+        "round": 3,
+        "sign_p": 0.36328125,
+        "wins": 5
+      }
+    },
+    {
+      "plan": {
+        "active": [
+          "scopolamine butylbromide",
+          "methimazole",
+          "rosuvastatin",
+          "chlorhexidine"
+        ],
+        "config": {
+          "k": 10,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.25
+        },
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "model": "gpt-6.2-sol",
+        "n_train": 52,
+        "pred0": [
+          0.593866929413819,
+          0.5246598090251728,
+          1.0653119686120647,
+          -0.7826693049298195,
+          -0.9873431760651736,
+          1.7462008274655996,
+          1.7603653970101318,
+          -4.149024556590582
+        ],
+        "pred1": [
+          0.042897805880442716,
+          0.5037086628236792,
+          -0.7457388039907432,
+          -0.4979834718899434,
+          -0.7762432727948994,
+          1.2815393037838985,
+          0.519303704827741,
+          -1.913517309826968
+        ],
+        "prior_rounds": 3,
+        "prompt_sha256": "c0795f44dcbb0594e7774371760c451cb98bc98077c9baff41cdcd3f55e6d99e",
+        "provider": "Codex CLI",
+        "rationale": "The latest challenger had lower MAE on eight new scaffolds and won five comparisons, but did not clear the promotion gate. Increasing k from 8 to 10 tests whether a broader neighbourhood helps predictions while holding the weighting, shrinkage, and query-only novelty reward fixed.",
+        "round": 4,
+        "sentinel": [
+          "msdc 0160",
+          "eganelisib",
+          "trametinib",
+          "moxidectin",
+          "bezafibrate",
+          "valsartan",
+          "alacepril",
+          "nebivolol"
+        ]
+      },
+      "feedback": {
+        "exploratory_mean": -6.555466388103639,
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "incumbent_mae": 12.786787784889231,
+        "losses": 3,
+        "mean_signed_residual": 10.262107865791284,
+        "next_incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "promoted": false,
+        "proposal": {
+          "k": 10,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.25
+        },
+        "proposal_mae": 12.363799992204484,
+        "round": 4,
+        "sign_p": 0.36328125,
+        "wins": 5
+      }
+    },
+    {
+      "plan": {
+        "active": [
+          "theophylline",
+          "serabelisib",
+          "propentofylline",
+          "naltrexone hcl"
+        ],
+        "config": {
+          "k": 10,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.15
+        },
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "model": "gpt-6.2-sol",
+        "n_train": 64,
+        "pred0": [
+          -4.368553449027133,
+          -2.1496532962871493,
+          -1.636716916274673,
+          -7.675230537012003,
+          -1.7188793251256604,
+          -1.6424467993692433,
+          -3.332254131718795,
+          -1.4294282643219196
+        ],
+        "pred1": [
+          -1.8339526790259035,
+          -1.8648822809085963,
+          -1.1017566870073021,
+          -3.6785553158185738,
+          0.8959233668927653,
+          -0.33749481541636067,
+          -2.634421902143632,
+          -1.2036157353944295
+        ],
+        "prior_rounds": 4,
+        "prompt_sha256": "84cae5a22abb7807107e2a54920c64207ee085f4272e1de4e0e967bfdaeda65c",
+        "provider": "Codex CLI",
+        "rationale": "Round 4 had a large signed residual and cleared no promotion gate. Keeping the neighborhood and query settings fixed lets the next round test whether less shrinkage toward the observed mean improves MAE on new scaffolds.",
+        "round": 5,
+        "sentinel": [
+          "candesartan cilexetil",
+          "abiraterone acetate",
+          "maropitant",
+          "cimicoxib",
+          "furosemide",
+          "fenbendazole",
+          "mycophenolic acid",
+          "safinamide"
+        ]
+      },
+      "feedback": {
+        "exploratory_mean": -1.1762047476333248,
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "incumbent_mae": 4.879196556696922,
+        "losses": 3,
+        "mean_signed_residual": -1.2907122612488773,
+        "next_incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "promoted": false,
+        "proposal": {
+          "k": 10,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.15
+        },
+        "proposal_mae": 3.8699211435177663,
+        "round": 5,
+        "sign_p": 0.36328125,
+        "wins": 5
+      }
+    },
+    {
+      "plan": {
+        "active": [
+          "fasudil (ha-1077) hcl",
+          "(-)-epicatechin",
+          "flavone",
+          "pirlindole"
+        ],
+        "config": {
+          "k": 10,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.1
+        },
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "model": "gpt-6.2-sol",
+        "n_train": 76,
+        "pred0": [
+          -0.9734378742091593,
+          -0.9308665494691509,
+          -2.568876110262072,
+          0.22046685478400233,
+          3.50828066276476,
+          0.4131324626445001,
+          -1.6295222252326236,
+          -0.6740395673356387
+        ],
+        "pred1": [
+          -2.2730306958109607,
+          -0.037814458708149756,
+          -1.5178846005986013,
+          -0.4688955342152591,
+          0.5727093582897321,
+          -1.0056756942811957,
+          -1.595620209726983,
+          -1.202973531466305
+        ],
+        "prior_rounds": 5,
+        "prompt_sha256": "756d36032cf26900b1abda5828b392921a49ab92003583de6ef2e4346eb41bbb",
+        "provider": "Codex CLI",
+        "rationale": "The latest challenger had lower MAE on the eight evaluation compounds and won five comparisons. A small decrease in shrinkage tests whether retaining more of the local prediction helps on new scaffolds. Keeping the novelty reward fixed preserves the same query strategy while testing that change.",
+        "round": 6,
+        "sentinel": [
+          "tppu",
+          "levamisole",
+          "linperlisib",
+          "prifinium bromide",
+          "carprofen",
+          "torsemide",
+          "sonolisib",
+          "selegiline"
+        ]
+      },
+      "feedback": {
+        "exploratory_mean": -1.6234657758630409,
+        "incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "incumbent_mae": 2.5836826563293207,
+        "losses": 6,
+        "mean_signed_residual": 1.2734454423150852,
+        "next_incumbent": {
+          "k": 5,
+          "novelty": 0.0,
+          "power": 2.0,
+          "shrink": 0.0
+        },
+        "promoted": false,
+        "proposal": {
+          "k": 10,
+          "novelty": 0.4,
+          "power": 1.5,
+          "shrink": 0.1
+        },
+        "proposal_mae": 2.5451251064618923,
+        "round": 6,
+        "sign_p": 0.96484375,
+        "wins": 2
+      }
+    }
+  ],
+  "completed": 6
+}

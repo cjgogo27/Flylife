@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "source": "https://doi.org/10.1111/acel.14424",
+  "status": "Post hoc secondary acquisition analysis. All policies and round traces predate this protocol. Lock the subset, endpoints and reference before computing this additional comparison.",
+  "tracks": [
+    "GPT (gpt-openai/evolution.sqlite)",
+    "DeepSeek (gpt/evolution.sqlite)",
+    "official adaptive",
+    "official fixed",
+    "official random"
+  ],
+  "budget": {
+    "initial": 16,
+    "rounds": 6,
+    "active_each_round": 4,
+    "sentinel_each_round": 8,
+    "treatment": "Only 24 active picks, equal weight per unique drug",
+    "population": "Dataset.acquirable minus Dataset.initial; exclude all sentinel scaffold siblings, entire holdout and seed"
+  },
+  "outcomes": [
+    "mean archived live % change of treated vs concurrent control median lifespan at 10 uM",
+    "count of strictly positive effects",
+    "count >=10 percentage points; threshold convention accounts only for 1e-9 numerical precision around exact equality"
+  ],
+  "reference": {
+    "design": "simple random subset of 24 distinct selectable molecules, no replacement, shared seed and reserved groups held fixed",
+    "simulations": 100000,
+    "seed": 10072612,
+    "exact": "Finite population mean and SE; hypergeometric central 95% prediction intervals and exact means for counts. For a distribution-free finite-population central 95% reference interval on the sample mean, enumerate its distribution by integer dynamic programming for effects rounded to 0.01 percentage points, then widen the two endpoints by 0.005 to include the unrounded values. Report both rounded-grid exact and conservative unrounded intervals. Report simulated quantiles on raw effects as cross-check.",
+    "inference": "No primary significance claims. Random-draw probabilities describe the fixed historical pool. Do not treat overlapping policies, many draws, or sequential rounds as independent biological samples."
+  },
+  "integrity": "Only plan.active from 6 rounds; verify shared initial and sentinel lists across ledgers, no repeated purchases, no held-out/seed/reserved groups, official observed label equals original workbook and replay oracle to numerical tolerance. Verify each database bytes unchanged from before to after execution. Report intersections/Jaccard and number of distinct selections."
+}

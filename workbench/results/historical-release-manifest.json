@@ -1,0 +1,44 @@
+{
+  "version": "0.1.0",
+  "completed_at": "2026-10-23T17:40:46.391553+00:00",
+  "local_url": "http://127.0.0.1:8791/",
+  "health": {
+    "ok": true,
+    "version": "0.1.0",
+    "mode": "local",
+    "model_enabled": false
+  },
+  "verification": {
+    "python_tests_passed": 46,
+    "dom_tests_passed": 9,
+    "port_exclusivity_verified": true,
+    "archive_restore_verified": true,
+    "native_browser_visual_verified": false
+  },
+  "experiments": {
+    "runs": 2,
+    "generations": 144,
+    "proposals": 576,
+    "accepted": 22
+  },
+  "dataset_hash": "f9027f126b0d166487a8f423012fff6a82c9de09b5d30bfeea58f08807c068df",
+  "audit_head": "f00da7982cce67634f0c2078c249ea0cbc2b7ee39ee61b22c3779b496caf10cb",
+  "source_sha256": {
+    "longevity/__init__.py": "b7024dff8d0e6a22c6a8cf15a75a525f2b38c09b1efb6bf97573de44ece8c10e",
+    "longevity/storage.py": "39b06d0acea8a5777e90f73322c01b87b6645f53caabe87376b123147ad28f96",
+    "longevity/research.py": "ea0a5b7c56ef3fd5eba38b7715a0a621d770277e7c49efcdcc0751e29d95bda6",
+    "longevity/benchmarks.py": "e1412058e738b5e724c9a37065835ed239cf2912dcfc51e64d55153f7fe28b2f",
+    "longevity/engine.py": "f0ddd85e1d439b8f050c7dcdee402118fbe544b79c94e3458171b655c306d116",
+    "longevity/server.py": "1dbdcb924c7dbfbf17335b8873433853348b99924d75a5f34937e8ea90b5a296",
+    "longevity/drugage.py": "088da40d5797b8b9f46a5c2491fb533e86d69ae65e6e491c120af7d57b02e535",
+    "longevity/feedback.py": "ff08fa8ff7bc88fdac35136aa82b3715926ccb6fb04837c08c0c2fc4fbbdcacf",
+    "web/index.html": "90d7f21894549c589c6380b498295485af76fc2378ec257dd935aa0ad390acef",
+    "web/styles.css": "b8ba0ea518a302472af0707e7cc26e5d778e959d91c7da0c79f0ceb9b635e3ac",
+    "web/app.js": "cfd639ea1b7e30fb055ba0704d6186ab71d47f62bdfb82a71eb346f6b7ff6ecd",
+    "data/seed.json": "04d0a7e573c1d43e0c19e80d32ed506bf8126148cc35fb0d5671b562de0f03bd",
+    "integrations/openevolve_evaluator.py": "b55b6c44ab4671d931dad498d255c02cae8963fdd4ff2c80516bea0055fa1baf",
+    "integrations/initial_policy.py": "e972cb78ce8a4ea0ec72ba0aa3ea2cbbca5752e75575ded8b634e0a1c36e3dd3",
+    "integrations/openevolve_config.yaml": "dd756c8c9b249f8aedb71ebb3d75dbcf297ebe8fa624f0f67bb1dde16a38275f",
+    "integrations/README.md": "c61a1c20b5dc1e1f3a1bd82d226be7af6be4875b1e37e3bccc97a4704a6f2ee6"
+  }
+}

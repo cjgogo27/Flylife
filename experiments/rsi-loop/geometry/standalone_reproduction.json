@@ -1,0 +1,34 @@
+{
+  "first_reference": "previous local project tree",
+  "standalone_reference": "geometry_reference",
+  "same_files": [
+    "acquisition.tsv",
+    "cap_conformers.tsv",
+    "cap_strata.tsv",
+    "frozen_candidate.json",
+    "full_best_poses.sdf",
+    "full_comparisons.tsv",
+    "full_relaxations.tsv",
+    "full_strata.tsv",
+    "protocol.json",
+    "result.json",
+    "rounds.json",
+    "structures.sdf",
+    "structures.tsv",
+    "validation.json"
+  ],
+  "different_files": [],
+  "standalone_reference_files": {
+    "full-scaffold/full_geometry.py": "fbda6c555005f38dbd7f180bd30d17b3600e4429797eb9b383697009ddd286bf",
+    "full-scaffold/lock.json": "b2daf7588b98cbbc2efc9820b34fd213c9532d42c4f78fd7b1f9d3c4e3d228ca",
+    "full-scaffold/source/1FAP.pdb": "77e30d6e7ce518b22c2e8978d2d9315590da454fc5b3d9aeabeebf39bdff6fb4",
+    "full-scaffold/source/1FAP.sdf": "c1200132ce376b5a2fea5692fc9f41d911d5bd3c2ce8db4462cd56ad558e343c",
+    "full-scaffold/source/1FKB.pdb": "564c290706b50fb51e0c0a1ac517ff4eb600a5e8bbc056571fe997d4e49984c3",
+    "full-scaffold/source/1FKB.sdf": "bf3be26ce64fd6d2ce7cd5babf7679723782ac8a4cff19508e644c9058c5ac90",
+    "results/all_structures.tsv": "0d27a8867b09e2bf94c6653c212ee1c3f59db488a209ba8eeaf949b836b84671",
+    "source/chemical_structures.tsv": "8f674feb016dc638c4883ae69025144d3f8c5519c2edb570f943b4b09dfa8d03",
+    "source/everolimus_pubchem.json": "35ca995f456979a102d152e0a1ec0f44c6774973c8c78ddc54ddefcae54a9d29",
+    "source/refinement.tsv": "6e0d82604ad25b3dfd44ac80e563d609f11dac3712a62e8f0538fa5074ad1326",
+    "source/sirolimus_pubchem.json": "ed624c0633d6b3a3eb210f8a0c800b965a18d07f70fba034524a5ea96afcd8b7"
+  }
+}

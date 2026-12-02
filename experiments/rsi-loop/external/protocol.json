@@ -1,0 +1,39 @@
+{
+  "version": "1",
+  "study": "https://doi.org/10.1126/sciadv.aaz7628",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7852388.1/",
+  "access": "2026-12-02",
+  "purpose": "Retrospective domain-transfer exploration. The external data are a published experiment and this local protocol precedes model scoring, not publication.",
+  "target": "CF512 sterile mutants, day-one adult treatment, 25 C, UV-killed OP50, 10 uM. Table S3 Worm Effect Criteria column F times 100 is mean lifespan percent change relative to controls. Training is N2 L4 20 C live OP50 median change.",
+  "source_files": [
+    "aaz7628_Table_S1.xlsx",
+    "aaz7628_Table_S2.xlsx",
+    "aaz7628_Table_S3.xlsx",
+    "aaz7628_SM.pdf"
+  ],
+  "inclusion": "Match S3 compound names to S1 chemical names/IUPAC or S2 CCG names then to S1 SMILES. Case/punctuation-insensitive exact matches only, terminal II mapped only when base name in S3. No fuzzy matching. Use one unambiguous organic neutral parent using the same upstream chemistry normalization. Remove ambiguous mixture class, all rows exposed during schema/abstract inspection, entire internal cohort's connectivity blocks, and external molecules whose chiral Morgan Tanimoto to any internal compound is >=0.80. Aggregate duplicate 10 uM S3 rows equally per unique external structure, independent of outcomes. No missing labels imputed.",
+  "exclude_preexposed_s3_rows": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "exclude_preexposed_names": [
+    "dihydrorotenon",
+    "dihydrorotenone",
+    "tetracycline hcl",
+    "tetracycline hcl ii"
+  ],
+  "exclude_mixtures": [
+    "antimycin a",
+    "benzalkonium chloride",
+    "gramicidin",
+    "ceoxide beads"
+  ],
+  "predictions": "Frozen final adaptive champion from runs/official/ledger.sqlite, only its observed live-arm historical labels. Write hashes of predictions, model snapshot, input chemistry and source books before the external score stage reads the outcome column. Also record the training mean for a constant predictor.",
+  "primary": "Spearman rho for mean predicted vs observed outcome per independent structural group (same achiral Murcko scaffold or pairwise Morgan Tanimoto >=0.80 linked by connected components). Positive rho is the prespecified direction. Two-sided permutation p with outcomes shuffled within matched assay-round membership across structural groups (9999 iterations, seed 12779). 95% percentile bootstrap CI resamples whole structural groups. Inference conditional on this selected panel.",
+  "secondary": "Molecule-level rank correlation, molecule MAE and training-mean baseline MAE, difference in observed outcome between top and bottom model-ranked quartiles, empirical max nearest similarity. All descriptive. No model adjustment based on this dataset."
+}

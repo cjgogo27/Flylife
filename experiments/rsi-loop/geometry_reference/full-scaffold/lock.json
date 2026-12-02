@@ -1,0 +1,30 @@
+{
+  "selection": {
+    "cis": "WCHYOJHTZRQYAI-NBLQZIPESA-N",
+    "trans": "WCHYOJHTZRQYAI-CCTVEUAWSA-N"
+  },
+  "templates": [
+    "1FKB",
+    "1FAP"
+  ],
+  "model": "full analog all heavy and hydrogen atoms; fix all 65 RAP heavy atoms to an experimentally observed ligand conformer; proteins, explicit solvent and crystal environment omitted; MMFF94s",
+  "seeds": [
+    8137,
+    43019,
+    62581
+  ],
+  "cap_embed_attempts": 48,
+  "max_cap_starts": 6,
+  "torsion_degrees": [
+    0,
+    60,
+    120,
+    180,
+    240,
+    300
+  ],
+  "window_kcal": 5,
+  "sidechain_RMS_prune_A": 0.2,
+  "gate_A": 0.4,
+  "rule": "For each isomer/template/seed keep converged and stereochemically consistent minima within 5 kcal/mol of that stratum minimum. Sort by energy and deduplicate using side-chain heavy atom RMS to retained conformers with core fixed. In each of all six template/seed comparisons compute median trans distance minus median cis distance. Pass only if all valid gaps >= 0.40 A and both isomers have retained minima in each stratum. Report sensitivity including before RMS dedup and lowest-energy conformer per group. No bioactivity or thermodynamic interpretation."
+}

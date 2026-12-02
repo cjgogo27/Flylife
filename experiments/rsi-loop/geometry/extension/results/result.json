@@ -1,0 +1,21 @@
+{
+  "stop": "All eight registered proposals have now been screened across two batches; one extension challenger tested",
+  "first_batch_new_pairs": 5,
+  "additional_pairs": 3,
+  "new_isomers": 6,
+  "original_anchor": "ring4_12",
+  "frozen": "ring7_14",
+  "cap_passes": 0,
+  "cap_required": 5,
+  "full_passes": 0,
+  "full_required": 4,
+  "full_jobs": 16,
+  "full_failed_jobs": 0,
+  "full_relaxations": 192,
+  "full_converged": 192,
+  "cap_strata": 44,
+  "cap_conformers": 1582,
+  "promoted": false,
+  "retained": "ring4_12",
+  "rdkit": "2026.09.3"
+}

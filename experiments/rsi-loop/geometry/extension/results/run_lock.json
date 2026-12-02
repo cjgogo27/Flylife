@@ -1,0 +1,29 @@
+{
+  "protocol_sha256": "7141a13638c3674f9d305fc4f59fe2f3377b34f1845dd157e644b8eb5675187f",
+  "code_sha256": "72e71e065e71ed56311f606ec7d6528dcc9b980da0826103101625dfa0328fa6",
+  "first_batch_sha256": {
+    "geometry_loop.py": "2b993600e9acf46490b62e2ac1f951e3039400cb053aaf9d22b1b795e312a2cf",
+    "geometry/protocol.json": "0d6b8f2ad4b2d8538552b0f43933158475a250357c11b0edadf741e464c62c12",
+    "geometry/rounds.json": "6fe715960aea6fc5d0fca62b74689395f5b2b325ce25c811ab2093449628f62f",
+    "geometry/result.json": "7f391d6d79a5c701bd921a8052afab39bb89d12d2e0c953e7f06a9f18f452ad7",
+    "geometry/structures.tsv": "46df66d6aeda487f0de595c2fc61df68b68b6192b955b417c06f996cd44f2699"
+  },
+  "candidates": [
+    "ring6_13",
+    "ring7_13",
+    "ring7_14"
+  ],
+  "baseline": "ring4_12",
+  "seeds": [
+    1007011,
+    1007051,
+    1007093,
+    2007101,
+    2007161,
+    2007181,
+    2007191,
+    2007211,
+    3007201,
+    3007241
+  ]
+}

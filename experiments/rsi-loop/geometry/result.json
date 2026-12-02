@@ -1,0 +1,11 @@
+{
+  "stop": "discovery budget consumed; prespecified independent checks complete",
+  "frozen": "ring6_12",
+  "cap_validation_pass": false,
+  "full_validation_pass": false,
+  "actual_new_pairs": 5,
+  "n_full_attempted": 192,
+  "n_full_converged": 192,
+  "full_failed_jobs": 0,
+  "evidence": "geometry only; no assay labels, lifespan estimate, medical efficacy, or synthesis tested"
+}

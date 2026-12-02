@@ -1,0 +1,9 @@
+[project]
+name = "longevity-rsi-lab"
+version = "0.1.0"
+description = "Evidence-aware longevity research workbench with bounded policy evolution"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

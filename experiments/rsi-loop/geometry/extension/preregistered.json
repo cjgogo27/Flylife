@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "scope": "Second, separately registered batch. New object is a C40 geometry comparison only.",
+  "original_sha256": {
+    "geometry_loop.py": "2b993600e9acf46490b62e2ac1f951e3039400cb053aaf9d22b1b795e312a2cf",
+    "geometry/protocol.json": "0d6b8f2ad4b2d8538552b0f43933158475a250357c11b0edadf741e464c62c12",
+    "geometry/rounds.json": "6fe715960aea6fc5d0fca62b74689395f5b2b325ce25c811ab2093449628f62f",
+    "geometry/result.json": "7f391d6d79a5c701bd921a8052afab39bb89d12d2e0c953e7f06a9f18f452ad7",
+    "geometry/structures.tsv": "46df66d6aeda487f0de595c2fc61df68b68b6192b955b417c06f996cd44f2699"
+  },
+  "anchor": "ring4_12",
+  "first_batch_challenger": "ring6_12",
+  "remaining": [
+    "ring6_13",
+    "ring7_13",
+    "ring7_14"
+  ],
+  "new_pair_budget": 3,
+  "discovery": [
+    1007011,
+    1007051,
+    1007093
+  ],
+  "validation": [
+    2007101,
+    2007161,
+    2007181,
+    2007191,
+    2007211
+  ],
+  "full": [
+    3007201,
+    3007241
+  ],
+  "templates": [
+    "1FKB",
+    "1FAP"
+  ],
+  "gate_A": 0.4,
+  "selection": "Highest worst across three discovery seed trans minus cis median methyl-capped O-O gap. Ties broken by registered candidate order. Screen all three. Missing stratum disqualifies. Continue to full molecule for informative negative results even if capped gate fails.",
+  "decision": "Promote strictly on all five paired capped validations AND all four two-template by seed full validations. Each time require challenger gap >=0.4 A and strictly larger than the anchor's same-run gap. Missing stratum fails. A single positive comparison does not promote.",
+  "full_model": "settings and filter identical to first batch: fixed 65 atom rapamycin heavy-atom core, vacuum MMFF94s, no explicit target or solvent, two seeded replicas per template, each up to 3 cap starts x 4 rotations",
+  "stop": "Exhaust the remaining three registered pairs. Test one frozen challenger, no alternate if it fails."
+}

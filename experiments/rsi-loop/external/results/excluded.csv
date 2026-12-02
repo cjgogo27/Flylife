@@ -1,0 +1,59 @@
+row,name,reason
+3,4112-3315,pre-exposed or mixture
+4,16(17)-epoxy-21-acetoxy-5-pregnenolone,pre-exposed or mixture
+5,3-methoxycatechol,pre-exposed or mixture
+6,Antimycin A,pre-exposed or mixture
+7,Astemizole,pre-exposed or mixture
+8,Benzalkonium chloride,pre-exposed or mixture
+9,Berberine A,pre-exposed or mixture
+12,Cardanonin,no exact structure alias in S1/S2
+13,Clofilium Tosylate,ambiguous identity or multi-component structure
+14,Curcumin,ambiguous identity or multi-component structure
+20,Gramicidin,pre-exposed or mixture
+27,Phenelzine sulfate,ambiguous identity or multi-component structure
+30,Pterostilbene,connectivity overlap with internal 160
+34,Tryptophen,no exact structure alias in S1/S2
+38,"5,7,4Trimethoxyfavone",no exact structure alias in S1/S2
+41,Antalarmin,no exact structure alias in S1/S2
+42,Cannabidiol (m),no exact structure alias in S1/S2
+44,Ceoxide beads,pre-exposed or mixture
+46,Chlorhexidine,connectivity overlap with internal 160
+47,Dihydrorotenon,pre-exposed or mixture
+48,Diphyenyleneiodonium chloride,no exact structure alias in S1/S2
+55,NSC170984 (Pimozide),no exact structure alias in S1/S2
+58,SKF 95282 dimaleate,ambiguous identity or multi-component structure
+59,Tetracycline HCL,pre-exposed or mixture
+60,Tetracycline HCL II,pre-exposed or mixture
+61,Triflupromazine hydrochloride,no exact structure alias in S1/S2
+62,Vincristine sulfate,ambiguous identity or multi-component structure
+63,Wortmanin,no exact structure alias in S1/S2
+69,Amikacin hydrate,ambiguous identity or multi-component structure
+70,Amlexanox,no exact structure alias in S1/S2
+72,Bupivacaine Hydrochloride,connectivity overlap with internal 160
+77,Dofetilide,no exact structure alias in S1/S2
+78,Doxazosin Mesylate,ambiguous identity or multi-component structure
+79,DTT,ambiguous identity or multi-component structure
+81,Eserine hemisulfate salt,ambiguous identity or multi-component structure
+83,Fluvoxamine,no exact structure alias in S1/S2
+86,JS-K,ambiguous identity or multi-component structure
+87,Kanamycin A sulfate,ambiguous identity or multi-component structure
+88,Lamotrigine,no exact structure alias in S1/S2
+89,Levosulpiride,no exact structure alias in S1/S2
+90,Limonin,ambiguous identity or multi-component structure
+95,Mycophenolic Acid,connectivity overlap with internal 160
+96,Nafadotride,no exact structure alias in S1/S2
+97,NSC 11926 (Aristolochic acid I),no exact structure alias in S1/S2
+98,NSC 45923 (8-Methyoxypsoralen),no exact structure alias in S1/S2
+106,R(+)-SCH-23390 hydrochloride,no exact structure alias in S1/S2
+107,Ritodrine hydrochloride,ambiguous identity or multi-component structure
+108,Rizatriptan Benzoate,no exact structure alias in S1/S2
+110,Scopolamine N-butylbromide,ambiguous identity or multi-component structure
+117,Viramune (Nevirapine by SMILES),no exact structure alias in S1/S2
+121,3-Methoxycatechol II,pre-exposed or mixture
+124,Carbidopa,no exact structure alias in S1/S2
+127,Formonoetin,no exact structure alias in S1/S2
+128,Furosemide,ambiguous identity or multi-component structure
+132,"Mebhydroline 1,5-napthalenedisulfonate",no exact structure alias in S1/S2
+133,Methylbenzethonium Cl,no exact structure alias in S1/S2
+137,Tetracaine HCl,no exact structure alias in S1/S2
+138,Thiostrepton,ambiguous identity or multi-component structure

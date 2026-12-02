@@ -1,0 +1,7 @@
+{
+  "candidate": "ring6_12",
+  "baseline": "ring4_12",
+  "seed_budget": 5,
+  "rounds_sha256": "6fe715960aea6fc5d0fca62b74689395f5b2b325ce25c811ab2093449628f62f",
+  "protocol_sha256": "0d6b8f2ad4b2d8538552b0f43933158475a250357c11b0edadf741e464c62c12"
+}

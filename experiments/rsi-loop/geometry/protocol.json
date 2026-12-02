@@ -1,0 +1,60 @@
+{
+  "scope": "independent capped-tail geometry search and fixed-core full-molecule sensitivity analysis",
+  "baseline": "ring4_12",
+  "candidate_pool": [
+    "ring5_12",
+    "ring5_13",
+    "ring6_12",
+    "ring6_13",
+    "ring6_14",
+    "ring7_12",
+    "ring7_13",
+    "ring7_14"
+  ],
+  "new_pair_budget": 5,
+  "discovery_seeds": [
+    112043,
+    125839,
+    138563
+  ],
+  "validation_seeds": [
+    401393,
+    418961,
+    429497,
+    438367,
+    447439
+  ],
+  "full_seeds": [
+    550841,
+    574229
+  ],
+  "decision": "freeze new design maximizing minimum discovery seed trans minus cis median oxygen distance",
+  "validation": "require >=0.40 A absolute gap AND strictly larger gap than paired anchor for all validation seeds",
+  "full_confirmation": "identical rule at both 1FAP/1FKB on both independent full seeds",
+  "full_config": {
+    "attempts": 32,
+    "starts": 3,
+    "rotations": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "window_kcal": 5,
+    "prune_A": 0.2
+  },
+  "code_sha256": "2b993600e9acf46490b62e2ac1f951e3039400cb053aaf9d22b1b795e312a2cf",
+  "input_sha256": {
+    "source/sirolimus_pubchem.json": "ed624c0633d6b3a3eb210f8a0c800b965a18d07f70fba034524a5ea96afcd8b7",
+    "source/everolimus_pubchem.json": "35ca995f456979a102d152e0a1ec0f44c6774973c8c78ddc54ddefcae54a9d29",
+    "full-scaffold/full_geometry.py": "fbda6c555005f38dbd7f180bd30d17b3600e4429797eb9b383697009ddd286bf",
+    "full-scaffold/lock.json": "b2daf7588b98cbbc2efc9820b34fd213c9532d42c4f78fd7b1f9d3c4e3d228ca",
+    "results/all_structures.tsv": "0d27a8867b09e2bf94c6653c212ee1c3f59db488a209ba8eeaf949b836b84671",
+    "full-scaffold/source/1FAP.pdb": "77e30d6e7ce518b22c2e8978d2d9315590da454fc5b3d9aeabeebf39bdff6fb4",
+    "full-scaffold/source/1FAP.sdf": "c1200132ce376b5a2fea5692fc9f41d911d5bd3c2ce8db4462cd56ad558e343c",
+    "full-scaffold/source/1FKB.pdb": "564c290706b50fb51e0c0a1ac517ff4eb600a5e8bbc056571fe997d4e49984c3",
+    "full-scaffold/source/1FKB.sdf": "bf3be26ce64fd6d2ce7cd5babf7679723782ac8a4cff19508e644c9058c5ac90"
+  },
+  "rdkit_version": "2026.09.3",
+  "numpy_version": "2.5.5"
+}

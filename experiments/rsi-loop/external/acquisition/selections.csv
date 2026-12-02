@@ -1,0 +1,121 @@
+policy,round,id,live_pp
+GPT,1,enflicoxib,-17.105263157894733
+GPT,1,abt-263 (navitoclax),-1.4285714285714235
+GPT,1,moclobemide,-2.684563758389269
+GPT,1,chlorothiazide,-1.3071895424836666
+GPT,2,iwp-2,-0.6993006993007089
+GPT,2,quercetin,2.857142857142869
+GPT,2,loperamide hcl,2.4242424242424176
+GPT,2,rosmarinic acid,-2.0134228187919545
+GPT,3,tenalisib,-5.479452054794509
+GPT,3,amg319,-2.0134228187919545
+GPT,3,n-acetyl-d-glucosamine,0.7142857142857117
+GPT,3,phenylbutazone,4.081632653061229
+GPT,4,scopolamine butylbromide,-4.195804195804209
+GPT,4,methimazole,-2.0134228187919545
+GPT,4,rosuvastatin,-2.0270270270270285
+GPT,4,chlorhexidine,-17.985611510791365
+GPT,5,theophylline,-3.401360544217691
+GPT,5,serabelisib,-3.401360544217691
+GPT,5,propentofylline,0.0
+GPT,5,naltrexone hcl,2.0979020979020824
+GPT,6,fasudil (ha-1077) hcl,-4.054054054054069
+GPT,6,(-)-epicatechin,-0.60606060606061
+GPT,6,flavone,1.5909090909090928
+GPT,6,pirlindole,-3.424657534246578
+DeepSeek,1,abt-263 (navitoclax),-1.4285714285714235
+DeepSeek,1,enflicoxib,-17.105263157894733
+DeepSeek,1,loperamide hcl,2.4242424242424176
+DeepSeek,1,eprobemide,0.6849315068493178
+DeepSeek,2,quercetin,2.857142857142869
+DeepSeek,2,rosmarinic acid,-2.0134228187919545
+DeepSeek,2,tenalisib,-5.479452054794509
+DeepSeek,2,phenylbutazone,4.081632653061229
+DeepSeek,3,propentofylline,0.0
+DeepSeek,3,rosuvastatin,-2.0270270270270285
+DeepSeek,3,bupivacaine,-5.228758169934644
+DeepSeek,3,methimazole,-2.0134228187919545
+DeepSeek,4,scopolamine butylbromide,-4.195804195804209
+DeepSeek,4,iwp-2,-0.6993006993007089
+DeepSeek,4,meclizine dihydrochloride,-1.3698630136986245
+DeepSeek,4,flavone,1.5909090909090928
+DeepSeek,5,theophylline,-3.401360544217691
+DeepSeek,5,miconazole,11.188811188811187
+DeepSeek,5,chlorothiazide,-1.3071895424836666
+DeepSeek,5,oclacitinib,1.3605442176870763
+DeepSeek,6,sildenafil,4.697986577181212
+DeepSeek,6,seletalisib,-1.3605442176870652
+DeepSeek,6,adezmapimod,1.9480519480519431
+DeepSeek,6,fasudil (ha-1077) hcl,-4.054054054054069
+Adaptive,1,enflicoxib,-17.105263157894733
+Adaptive,1,abt-263 (navitoclax),-1.4285714285714235
+Adaptive,1,moclobemide,-2.684563758389269
+Adaptive,1,eprobemide,0.6849315068493178
+Adaptive,2,quercetin,2.857142857142869
+Adaptive,2,rosmarinic acid,-2.0134228187919545
+Adaptive,2,loperamide hcl,2.4242424242424176
+Adaptive,2,n-acetyl-d-glucosamine,0.7142857142857117
+Adaptive,3,tenalisib,-5.479452054794509
+Adaptive,3,amg319,-2.0134228187919545
+Adaptive,3,rosuvastatin,-2.0270270270270285
+Adaptive,3,theophylline,-3.401360544217691
+Adaptive,4,phenylbutazone,4.081632653061229
+Adaptive,4,iwp-2,-0.6993006993007089
+Adaptive,4,scopolamine butylbromide,-4.195804195804209
+Adaptive,4,flavone,1.5909090909090928
+Adaptive,5,fasudil (ha-1077) hcl,-4.054054054054069
+Adaptive,5,(-)-epicatechin,-0.60606060606061
+Adaptive,5,altrenogest,-6.711409395973156
+Adaptive,5,meclizine dihydrochloride,-1.3698630136986245
+Adaptive,6,berberine,0.6493506493506551
+Adaptive,6,chlorhexidine,-17.985611510791365
+Adaptive,6,estriol,2.7972027972027913
+Adaptive,6,metergoline,-9.150326797385622
+Fixed,1,enflicoxib,-17.105263157894733
+Fixed,1,abt-263 (navitoclax),-1.4285714285714235
+Fixed,1,moclobemide,-2.684563758389269
+Fixed,1,eprobemide,0.6849315068493178
+Fixed,2,quercetin,2.857142857142869
+Fixed,2,rosmarinic acid,-2.0134228187919545
+Fixed,2,loperamide hcl,2.4242424242424176
+Fixed,2,n-acetyl-d-glucosamine,0.7142857142857117
+Fixed,3,tenalisib,-5.479452054794509
+Fixed,3,amg319,-2.0134228187919545
+Fixed,3,rosuvastatin,-2.0270270270270285
+Fixed,3,theophylline,-3.401360544217691
+Fixed,4,phenylbutazone,4.081632653061229
+Fixed,4,iwp-2,-0.6993006993007089
+Fixed,4,scopolamine butylbromide,-4.195804195804209
+Fixed,4,flavone,1.5909090909090928
+Fixed,5,fasudil (ha-1077) hcl,-4.054054054054069
+Fixed,5,(-)-epicatechin,-0.60606060606061
+Fixed,5,altrenogest,-6.711409395973156
+Fixed,5,meclizine dihydrochloride,-1.3698630136986245
+Fixed,6,berberine,0.6493506493506551
+Fixed,6,chlorhexidine,-17.985611510791365
+Fixed,6,estriol,2.7972027972027913
+Fixed,6,metergoline,-9.150326797385622
+Random,1,estriol,2.7972027972027913
+Random,1,osthole,-6.2937062937062915
+Random,1,dexamethasone,-6.578947368421051
+Random,1,loperamide hcl,2.4242424242424176
+Random,2,amg319,-2.0134228187919545
+Random,2,serabelisib,-3.401360544217691
+Random,2,(-)-epicatechin,-0.60606060606061
+Random,2,tenalisib,-5.479452054794509
+Random,3,theophylline,-3.401360544217691
+Random,3,methimazole,-2.0134228187919545
+Random,3,fasudil (ha-1077) hcl,-4.054054054054069
+Random,3,oclacitinib,1.3605442176870763
+Random,4,altrenogest,-6.711409395973156
+Random,4,flavone,1.5909090909090928
+Random,4,abt-263 (navitoclax),-1.4285714285714235
+Random,4,scopolamine butylbromide,-4.195804195804209
+Random,5,rosuvastatin,-2.0270270270270285
+Random,5,rosmarinic acid,-2.0134228187919545
+Random,5,phenylbutazone,4.081632653061229
+Random,5,chlorhexidine,-17.985611510791365
+Random,6,quercetin,2.857142857142869
+Random,6,chenodeoxycholic acid,-5.594405594405593
+Random,6,enflicoxib,-17.105263157894733
+Random,6,everolimus (rad001),-0.6756756756756799

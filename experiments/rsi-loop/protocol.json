@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "seed": 20261202,
+  "initial": 16,
+  "rounds": 6,
+  "sentinel": 8,
+  "active": 4,
+  "alpha": 0.05,
+  "bootstrap_seed": 18614,
+  "primary": "Holding out entire chemical scaffolds, compare final adaptive policy and unchanged knn5 strategy at equal acquisition budget on live median lifespan change. Primary gate: both lower scaffold-mean absolute error and one-sided paired sign-test p<0.05 versus fixed policy. Report paired descriptive percentile bootstrap CI. Equal random acquisition + KNN learner control and frozen initial model descriptive.",
+  "per_round": "Before feedback, fit all proposals only on observed labels and choose a single challenger by grouped validation MAE. Commit active queries, unseen random sentinel IDs, and predictions before revealing labels. Promote only for lower mean scaffold error on new sentinels and exact one-sided sign-test P<=0.05/6. Never adjust thresholds to obtain a promotion.",
+  "holdout": "Score UV condition and top-k ranking as descriptive secondary outcomes only. New technical split of a previously analyzed public dataset; not prospective experimental proof or new source data. Model code fixed, fitted weights, acquisition config and champion state can change. Compute hit count with ties, plus expected hits for uniform random selection.",
+  "stop": "Six rounds then one terminal held-out evaluation. No recycling the holdout as feedback. The live branch waits on external observations. The separate geometry branch executes new computational experiments."
+}

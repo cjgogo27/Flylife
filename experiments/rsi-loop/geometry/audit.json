@@ -1,0 +1,13 @@
+{
+  "structures_identity_verified": 12,
+  "crystal_pose_identities_verified": 16,
+  "replicated_all_five_adaptive_proposals": true,
+  "sign_reversed_history_changes_proposals": 3,
+  "all_input_hashes_match": true,
+  "source_hash_matches": true,
+  "capped_conformers": 1934,
+  "capped_strata": 56,
+  "full_relaxations": 192,
+  "full_strata": 16,
+  "verified_medians_from_raw": true
+}

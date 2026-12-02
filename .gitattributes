@@ -1,0 +1,11 @@
+# Keep the original bytes of hash-locked source files and numerical observations.
+experiments/** -text
+clock-reproduction/** -text
+workbench/** -text
+*.sqlite binary
+*.xlsx binary
+*.npz binary
+*.rds binary
+*.RData binary
+*.png binary
+*.pdf binary

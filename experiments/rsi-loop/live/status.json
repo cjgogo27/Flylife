@@ -1,0 +1,15 @@
+{
+  "state": "pending_measurements",
+  "round": 1,
+  "candidates_registered": 8,
+  "pending_candidates": [
+    "vicinal_cis_at",
+    "vicinal_trans_at"
+  ],
+  "rounds_closed": 0,
+  "shared_donors": 0,
+  "required_shared_donors": 18,
+  "measured_candidate_donor_pairs": 0,
+  "raw_measurements": 0,
+  "ingest_errors": []
+}

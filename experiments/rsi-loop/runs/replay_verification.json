@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "frozen_inputs_match_official": true,
+  "repeated_initial_plans_zero_assay_calls": true,
+  "repeated_round1_plans_zero_additional_calls": true,
+  "early_finish_refused_both_before_and_after_initial_reveal": true,
+  "confirmed_future_perturbation": {
+    "hidden_live_values_changed": 144,
+    "secondary_values_changed": 160,
+    "first_adaptive_fixed_and_random_round_predictions_and_selections_unchanged": true
+  },
+  "all_oracle_reads_checked_against_precommitted_tickets": true,
+  "primary_pool_only": true,
+  "pool_oracle_calls": 21,
+  "holdout_oracle_calls": 1,
+  "resume_preserved_checkpoint_entries": 9,
+  "second_run_changed_events": 0,
+  "second_run_extra_oracle_calls": 0,
+  "official_ledger_records_compared": 44,
+  "official_float_absolute_tolerance": 1e-09,
+  "official_output_sha256": {
+    "ledger.jsonl": "e0209be85d0b287b3604c8604b1856b80a002dfca26fa2b01d15845fd9bffb4d",
+    "summary.json": "e7fd82520af344ac930b012f0f08eaae7f1c29f9198d1500bd7dddd7c4d72cf4"
+  },
+  "repeated_output_sha256": {
+    "ledger.jsonl": "e0209be85d0b287b3604c8604b1856b80a002dfca26fa2b01d15845fd9bffb4d",
+    "summary.json": "e7fd82520af344ac930b012f0f08eaae7f1c29f9198d1500bd7dddd7c4d72cf4"
+  },
+  "byte_identical_exports": true,
+  "budgets": {
+    "adaptive": 88,
+    "fixed": 88,
+    "random": 88
+  },
+  "per_track_initial": 16,
+  "per_track_rounds": 6,
+  "per_round_sentinel": 8,
+  "per_round_active": 4,
+  "committed_pool_plan_observation_pairs": 21,
+  "holdout_compounds": 40,
+  "holdout_scaffolds": 27,
+  "reserved_scaffolds_per_track": 48,
+  "holdout_committed_after_all_tracks": true
+}

@@ -1,0 +1,45 @@
+{
+  "group_round_stratum_sizes": {
+    "3A": 5,
+    "3A|4B": 1,
+    "3B": 6,
+    "3B|3C": 1,
+    "3B|4B": 1,
+    "3B|6A": 1,
+    "3C": 2,
+    "4A": 1,
+    "4A|5.1|5.2A|5.2B|6A|6B": 1,
+    "4B": 5,
+    "4B|6A": 1,
+    "4C": 3,
+    "4C|5.2B|5.2C|5.2D": 1,
+    "5.1": 4,
+    "5.2A": 6,
+    "5.2B": 6,
+    "5.2C": 7,
+    "5.2D": 3,
+    "6A": 4,
+    "6B": 3
+  },
+  "groups": 62,
+  "interpretation": "Exploratory cross-domain transfer; cannot infer efficacy in N2 or mammals. CI is conditional on sampled structural groups. Permutation test keeps round membership strata fixed. Source screen selected a stress-resistance subset as well as controls.",
+  "mae_exploratory_percentage_points": 4.367953127491792,
+  "max_tanimoto_to_internal": 0.75,
+  "missing_external_labels": [
+    "Genistein"
+  ],
+  "n": 71,
+  "n_frozen_before_outcomes": 72,
+  "n_internal_overlap": 0,
+  "p_two_sided_permutation_stratified_by_assay_rounds": 0.5268,
+  "quartile_n": 18,
+  "rho_compound_descriptive": -0.1431254191817572,
+  "rho_group": -0.18254387952960138,
+  "rho_group_95pct_bootstrap_ci": [
+    -0.4175690510853892,
+    0.06684949948962397
+  ],
+  "source_doi": "https://doi.org/10.1126/sciadv.aaz7628",
+  "top_minus_bottom_quartile_mean_percentage_points": -3.007649756101234,
+  "training_mean_mae_percentage_points": 3.797671888452798
+}

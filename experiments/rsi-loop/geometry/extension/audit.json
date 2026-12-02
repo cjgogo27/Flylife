@@ -1,0 +1,26 @@
+{
+  "original_workers": 8,
+  "repeat_workers": 4,
+  "identical_files": {
+    "cap_conformers.tsv": "0e314230f6d12c608a1148f747e3777b819f1a410f29293e0f52d57176dad741",
+    "cap_strata.tsv": "eb74be8cd4727e6c97d1355cb80cc523ac39ec4a7a036bfcbc3ed8a9c3634715",
+    "discovery.json": "c84764f55dc9ec8758609eba94d9b2d0bcea93eb4828878410a0bf90f28ed83a",
+    "frozen_challenger.json": "f36f6359690264573c50a29ac2e7c8dd86a450307fe87bf1ae5a1cfefbddcaae",
+    "full_comparisons.tsv": "270a983c87aea5e39899795485c660f7a1607c0ac19172f6e6ede72299d57579",
+    "full_poses.sdf": "cafc23ed48abbdfcc0b17dc41d63d5f4b842df9c80829c884331191859e460bb",
+    "full_relaxations.tsv": "5bfbcc665db9f46f2c67a1fabcd6531250995b6b4cd1e2e0ce7bb496f53dd2c9",
+    "full_strata.tsv": "ffd6cf40ef8535c50292446b480362196c6eaa98325063fa2104bc7ad9fee469",
+    "result.json": "ed6ad949bea425def9fbd6775865897e7a367220469f25b66f8ca9a758209dbe",
+    "run_lock.json": "ac783b20acd995514ca5f2ae5c8245b88923717ae3502d1533a2d928a4879eed",
+    "structures.sdf": "37fcb2fded32dc0cdaf78e380b8429ab35e6febc095847edeb383fd4482fca3d",
+    "structures.tsv": "745156aec7866010a97b77827fd7cf8a7867e43f1f3e650e312b9c059bea20ff",
+    "validation.json": "211a2dd81f5693131aea8f9370769ff822b7ffc79cedc378b296ed71a7e3a3b3"
+  },
+  "raw_cap_conformers": 1582,
+  "full_relaxations": 192,
+  "structure_identities": 8,
+  "full_pose_identities": 16,
+  "recomputed_cap_passes": 0,
+  "recomputed_full_passes": 0,
+  "recomputed_decision": false
+}
