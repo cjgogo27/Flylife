@@ -1,0 +1,6572 @@
+[
+  {
+    "name": "(-)-epicatechin",
+    "cid": 72276,
+    "parent_smiles": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+    "Live": -0.60606060606061,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.60606060606061
+    ],
+    "Live_treated_counts": [
+      52
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.75244285
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": 8.071748878923767,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      8.071748878923767
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.116179983
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "5-azacytidine",
+    "cid": 9444,
+    "parent_smiles": "Nc1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)n1",
+    "Live": -2.0270270270270285,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.0270270270270285
+    ],
+    "Live_treated_counts": [
+      84
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      0.103364692
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": 11.428571428571432,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      11.428571428571432
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      151
+    ],
+    "UV_published_p": [
+      0.159248254
+    ],
+    "UV_dates": [
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "abiraterone acetate",
+    "cid": 9821849,
+    "parent_smiles": "CC(=O)O[C@H]1CC[C@@]2(C)C(=CC[C@@H]3[C@@H]2CC[C@]2(C)C(c4cccnc4)=CC[C@@H]32)C1",
+    "Live": -10.135135135135132,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -10.135135135135132
+    ],
+    "Live_treated_counts": [
+      49
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      0.04606151
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": 0.4761904761904745,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.4761904761904745
+    ],
+    "UV_treated_counts": [
+      70
+    ],
+    "UV_control_counts": [
+      151
+    ],
+    "UV_published_p": [
+      0.936424107
+    ],
+    "UV_dates": [
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "abt-263 (navitoclax)",
+    "cid": 24978538,
+    "parent_smiles": "CC1(C)CCC(c2ccc(Cl)cc2)=C(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(N[C@H](CCN5CCOCC5)CSc5ccccc5)c(S(=O)(=O)C(F)(F)F)c4)cc3)CC2)C1",
+    "Live": -1.4285714285714235,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.4285714285714235
+    ],
+    "Live_treated_counts": [
+      72
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.990602749
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": 19.158125406249297,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      33.49514563106795,
+      13.452914798206272,
+      10.526315789473673
+    ],
+    "UV_treated_counts": [
+      33,
+      34,
+      38
+    ],
+    "UV_control_counts": [
+      120,
+      266,
+      107
+    ],
+    "UV_published_p": [
+      2.14e-05,
+      0.061209926,
+      0.287257148
+    ],
+    "UV_dates": [
+      "2024-01-19",
+      "2024-03-15",
+      "2023-07-20"
+    ]
+  },
+  {
+    "name": "acalisib",
+    "cid": 11618268,
+    "parent_smiles": "C[C@H](Nc1ncnc2nc[nH]c12)c1nc2ccc(F)cc2c(=O)n1-c1ccccc1",
+    "Live": 6.849315068493156,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      6.849315068493156
+    ],
+    "Live_treated_counts": [
+      76
+    ],
+    "Live_control_counts": [
+      280
+    ],
+    "Live_published_p": [
+      0.107102845
+    ],
+    "Live_dates": [
+      "2023-12-14"
+    ],
+    "UV": -2.7906976744186074,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.7906976744186074
+    ],
+    "UV_treated_counts": [
+      52
+    ],
+    "UV_control_counts": [
+      142
+    ],
+    "UV_published_p": [
+      0.560884479
+    ],
+    "UV_dates": [
+      "2023-12-14"
+    ]
+  },
+  {
+    "name": "acarbose",
+    "cid": 9811704,
+    "parent_smiles": "C[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@@H](O[C@@H]([C@H](O)[C@@H](O)C=O)[C@H](O)CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1N[C@H]1C=C(CO)[C@@H](O)[C@H](O)[C@H]1O",
+    "Live": 0.33995584988962824,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      -1.9867549668874052,
+      2.6666666666666616
+    ],
+    "Live_treated_counts": [
+      59,
+      72
+    ],
+    "Live_control_counts": [
+      167,
+      288
+    ],
+    "Live_published_p": [
+      0.360750127,
+      0.888248575
+    ],
+    "Live_dates": [
+      "2024-02-01",
+      "2024-03-01"
+    ],
+    "UV": 13.892538097740399,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      -2.272727272727282,
+      30.05780346820808
+    ],
+    "UV_treated_counts": [
+      40,
+      34
+    ],
+    "UV_control_counts": [
+      49,
+      101
+    ],
+    "UV_published_p": [
+      0.598129114,
+      0.051003067
+    ],
+    "UV_dates": [
+      "2023-03-30",
+      "2023-08-03"
+    ]
+  },
+  {
+    "name": "acetaminophen",
+    "cid": 1983,
+    "parent_smiles": "CC(=O)Nc1ccc(O)cc1",
+    "Live": -1.2121212121212088,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.2121212121212088
+    ],
+    "Live_treated_counts": [
+      85
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.260041029
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": 6.278026905829592,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      6.278026905829592
+    ],
+    "UV_treated_counts": [
+      39
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.284120104
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "acetylcysteine",
+    "cid": 12035,
+    "parent_smiles": "CC(=O)N[C@@H](CS)C(=O)O",
+    "Live": -0.6451612903225823,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6451612903225823
+    ],
+    "Live_treated_counts": [
+      54
+    ],
+    "Live_control_counts": [
+      84
+    ],
+    "Live_published_p": [
+      0.948017128
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": -0.8695652173912993,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -0.8695652173912993
+    ],
+    "UV_treated_counts": [
+      53
+    ],
+    "UV_control_counts": [
+      109
+    ],
+    "UV_published_p": [
+      0.794816025
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "adezmapimod",
+    "cid": 176155,
+    "parent_smiles": "CS(=O)c1ccc(-c2nc(-c3ccc(F)cc3)c(-c3ccncc3)[nH]2)cc1",
+    "Live": 1.9480519480519431,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.9480519480519431
+    ],
+    "Live_treated_counts": [
+      66
+    ],
+    "Live_control_counts": [
+      91
+    ],
+    "Live_published_p": [
+      0.262073833
+    ],
+    "Live_dates": [
+      "2024-01-18"
+    ],
+    "UV": -26.050420168067223,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -26.050420168067223
+    ],
+    "UV_treated_counts": [
+      46
+    ],
+    "UV_control_counts": [
+      100
+    ],
+    "UV_published_p": [
+      0.061820138
+    ],
+    "UV_dates": [
+      "2024-01-18"
+    ]
+  },
+  {
+    "name": "afoxolaner",
+    "cid": 25154249,
+    "parent_smiles": "O=C(CNC(=O)c1ccc(C2=NOC(c3cc(Cl)cc(C(F)(F)F)c3)(C(F)(F)F)C2)c2ccccc12)NCC(F)(F)F",
+    "Live": 0.6802721088435382,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6802721088435382
+    ],
+    "Live_treated_counts": [
+      71
+    ],
+    "Live_control_counts": [
+      169
+    ],
+    "Live_published_p": [
+      0.228453452
+    ],
+    "Live_dates": [
+      "2023-11-30"
+    ],
+    "UV": 6.905049409793236,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      25.13368983957218,
+      2.304147465437789,
+      -6.722689075630262
+    ],
+    "UV_treated_counts": [
+      34,
+      35,
+      33
+    ],
+    "UV_control_counts": [
+      106,
+      211,
+      142
+    ],
+    "UV_published_p": [
+      0.004750184,
+      0.530036528,
+      0.276900161
+    ],
+    "UV_dates": [
+      "2023-11-30",
+      "2024-01-18",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "aicar",
+    "cid": 65110,
+    "parent_smiles": "NC(=O)c1ncn([C@@H]2O[C@H](COP(=O)(O)O)[C@@H](O)[C@H]2O)c1N",
+    "Live": 4.697986577181212,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      4.697986577181212
+    ],
+    "Live_treated_counts": [
+      67
+    ],
+    "Live_control_counts": [
+      255
+    ],
+    "Live_published_p": [
+      0.150083958
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": 7.870370370370372,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      7.870370370370372
+    ],
+    "UV_treated_counts": [
+      47
+    ],
+    "UV_control_counts": [
+      180
+    ],
+    "UV_published_p": [
+      0.635231019
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "alacepril",
+    "cid": 71992,
+    "parent_smiles": "CC(=O)SC[C@@H](C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+    "Live": -4.109589041095885,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.109589041095885
+    ],
+    "Live_treated_counts": [
+      75
+    ],
+    "Live_control_counts": [
+      280
+    ],
+    "Live_published_p": [
+      0.908033344
+    ],
+    "Live_dates": [
+      "2023-12-14"
+    ],
+    "UV": 0.0,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.0
+    ],
+    "UV_treated_counts": [
+      55
+    ],
+    "UV_control_counts": [
+      142
+    ],
+    "UV_published_p": [
+      0.057363452
+    ],
+    "UV_dates": [
+      "2023-12-14"
+    ]
+  },
+  {
+    "name": "alpelisib",
+    "cid": 56649450,
+    "parent_smiles": "Cc1nc(NC(=O)N2CCC[C@H]2C(N)=O)sc1-c1ccnc(C(C)(C)C(F)(F)F)c1",
+    "Live": -0.35430839002267844,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      0.6802721088435382,
+      -1.388888888888895
+    ],
+    "Live_treated_counts": [
+      100,
+      52
+    ],
+    "Live_control_counts": [
+      254,
+      202
+    ],
+    "Live_published_p": [
+      0.704886078,
+      0.372449553
+    ],
+    "Live_dates": [
+      "2023-10-05",
+      "2023-10-19"
+    ],
+    "UV": 7.3089447725172825,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      11.715481171548126,
+      3.7735849056603765,
+      6.4377682403433445
+    ],
+    "UV_treated_counts": [
+      39,
+      31,
+      51
+    ],
+    "UV_control_counts": [
+      188,
+      181,
+      178
+    ],
+    "UV_published_p": [
+      0.011205508,
+      0.899700236,
+      0.102840179
+    ],
+    "UV_dates": [
+      "2023-08-17",
+      "2023-10-05",
+      "2023-10-19"
+    ]
+  },
+  {
+    "name": "altrenogest",
+    "cid": 10041070,
+    "parent_smiles": "C=CC[C@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CCC4=C3C=C[C@@]21C",
+    "Live": -6.711409395973156,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.711409395973156
+    ],
+    "Live_treated_counts": [
+      65
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.017125865
+    ],
+    "Live_dates": [
+      "2023-10-20"
+    ],
+    "UV": -7.57575757575758,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -7.57575757575758
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      82
+    ],
+    "UV_published_p": [
+      0.753977556
+    ],
+    "UV_dates": [
+      "2023-10-20"
+    ]
+  },
+  {
+    "name": "amg319",
+    "cid": 68947304,
+    "parent_smiles": "C[C@H](Nc1ncnc2nc[nH]c12)c1cc2ccc(F)cc2nc1-c1ccccn1",
+    "Live": -2.0134228187919545,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.0134228187919545
+    ],
+    "Live_treated_counts": [
+      74
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.302605416
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": -9.595959595959602,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -9.595959595959602
+    ],
+    "UV_treated_counts": [
+      45
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.931237738
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "amlodipine",
+    "cid": 2162,
+    "parent_smiles": "CCOC(=O)C1=C(COCCN)NC(C)=C(C(=O)OC)C1c1ccccc1Cl",
+    "Live": 0.6756756756756799,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6756756756756799
+    ],
+    "Live_treated_counts": [
+      54
+    ],
+    "Live_control_counts": [
+      123
+    ],
+    "Live_published_p": [
+      0.758158623
+    ],
+    "Live_dates": [
+      "2023-11-02"
+    ],
+    "UV": -22.02643171806168,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -22.02643171806168
+    ],
+    "UV_treated_counts": [
+      47
+    ],
+    "UV_control_counts": [
+      128
+    ],
+    "UV_published_p": [
+      9.56e-05
+    ],
+    "UV_dates": [
+      "2023-11-02"
+    ]
+  },
+  {
+    "name": "anethole trithione",
+    "cid": 2194,
+    "parent_smiles": "COc1ccc(-c2cc(=S)ss2)cc1",
+    "Live": -0.649350649350644,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.649350649350644
+    ],
+    "Live_treated_counts": [
+      39
+    ],
+    "Live_control_counts": [
+      85
+    ],
+    "Live_published_p": [
+      0.700795773
+    ],
+    "Live_dates": [
+      "2023-12-08"
+    ],
+    "UV": -9.090909090909093,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -9.090909090909093
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      99
+    ],
+    "UV_published_p": [
+      0.309019411
+    ],
+    "UV_dates": [
+      "2023-12-08"
+    ]
+  },
+  {
+    "name": "astaxanthin",
+    "cid": 5281224,
+    "parent_smiles": "CC1=C(/C=C/C(C)=C/C=C/C(C)=C/C=C/C=C(C)/C=C/C=C(C)/C=C/C2=C(C)C(=O)[C@@H](O)CC2(C)C)C(C)(C)C[C@H](O)C1=O",
+    "Live": -0.6410256410256387,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6410256410256387
+    ],
+    "Live_treated_counts": [
+      51
+    ],
+    "Live_control_counts": [
+      122
+    ],
+    "Live_published_p": [
+      0.771175131
+    ],
+    "Live_dates": [
+      "2023-12-08"
+    ],
+    "UV": 7.098616473616487,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      -0.3861003861003742,
+      14.583333333333348
+    ],
+    "UV_treated_counts": [
+      44,
+      42
+    ],
+    "UV_control_counts": [
+      195,
+      104
+    ],
+    "UV_published_p": [
+      0.596773332,
+      0.229507273
+    ],
+    "UV_dates": [
+      "2023-06-04",
+      "2023-12-08"
+    ]
+  },
+  {
+    "name": "azd-8835",
+    "cid": 76685059,
+    "parent_smiles": "CCn1nc(C2CCN(C(=O)CCO)CC2)nc1-c1cnc(N)c(-c2nnc(C(C)(C)C)o2)n1",
+    "Live": 3.424657534246567,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      3.424657534246567
+    ],
+    "Live_treated_counts": [
+      45
+    ],
+    "Live_control_counts": [
+      280
+    ],
+    "Live_published_p": [
+      0.322251904
+    ],
+    "Live_dates": [
+      "2023-12-14"
+    ],
+    "UV": 6.729917773561038,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      19.999999999999996,
+      -7.373271889400912,
+      7.563025210084029
+    ],
+    "UV_treated_counts": [
+      62,
+      49,
+      54
+    ],
+    "UV_control_counts": [
+      142,
+      211,
+      142
+    ],
+    "UV_published_p": [
+      1.78e-06,
+      0.803397067,
+      0.018060498
+    ],
+    "UV_dates": [
+      "2023-12-14",
+      "2024-01-18",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "baicalin",
+    "cid": 64982,
+    "parent_smiles": "O=C(O)[C@H]1O[C@@H](Oc2cc3oc(-c4ccccc4)cc(=O)c3c(O)c2O)[C@H](O)[C@@H](O)[C@@H]1O",
+    "Live": -2.1428571428571463,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.1428571428571463
+    ],
+    "Live_treated_counts": [
+      67
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.678106981
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": 3.398058252427183,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      3.398058252427183
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.762149573
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "beclometasone",
+    "cid": 20469,
+    "parent_smiles": "C[C@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@@]3(Cl)[C@@H](O)C[C@]2(C)[C@@]1(O)C(=O)CO",
+    "Live": -0.6756756756756799,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6756756756756799
+    ],
+    "Live_treated_counts": [
+      43
+    ],
+    "Live_control_counts": [
+      123
+    ],
+    "Live_published_p": [
+      0.318186491
+    ],
+    "Live_dates": [
+      "2023-11-02"
+    ],
+    "UV": 3.524229074889873,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      3.524229074889873
+    ],
+    "UV_treated_counts": [
+      48
+    ],
+    "UV_control_counts": [
+      128
+    ],
+    "UV_published_p": [
+      0.214448127
+    ],
+    "UV_dates": [
+      "2023-11-02"
+    ]
+  },
+  {
+    "name": "berberine",
+    "cid": 2353,
+    "parent_smiles": "COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2",
+    "Live": 0.6493506493506551,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6493506493506551
+    ],
+    "Live_treated_counts": [
+      24
+    ],
+    "Live_control_counts": [
+      85
+    ],
+    "Live_published_p": [
+      0.611331928
+    ],
+    "Live_dates": [
+      "2023-12-08"
+    ],
+    "UV": 1.8514890282131602,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      0.8620689655172376,
+      2.840909090909083
+    ],
+    "UV_treated_counts": [
+      42,
+      53
+    ],
+    "UV_control_counts": [
+      178,
+      99
+    ],
+    "UV_published_p": [
+      0.877165253,
+      0.695854849
+    ],
+    "UV_dates": [
+      "2023-10-12",
+      "2023-12-08"
+    ]
+  },
+  {
+    "name": "bezafibrate",
+    "cid": 39042,
+    "parent_smiles": "CC(C)(Oc1ccc(CCNC(=O)c2ccc(Cl)cc2)cc1)C(=O)O",
+    "Live": -0.6711409395973145,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6711409395973145
+    ],
+    "Live_treated_counts": [
+      87
+    ],
+    "Live_control_counts": [
+      255
+    ],
+    "Live_published_p": [
+      0.947063514
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": 3.240740740740744,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      3.240740740740744
+    ],
+    "UV_treated_counts": [
+      40
+    ],
+    "UV_control_counts": [
+      180
+    ],
+    "UV_published_p": [
+      0.794829859
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "bilirubin",
+    "cid": 5280352,
+    "parent_smiles": "C=CC1=C(C)/C(=C/c2[nH]c(Cc3[nH]c(/C=C4\\NC(=O)C(C)=C4C=C)c(C)c3CCC(=O)O)c(CCC(=O)O)c2C)NC1=O",
+    "Live": -12.658227848101266,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -12.658227848101266
+    ],
+    "Live_treated_counts": [
+      47
+    ],
+    "Live_control_counts": [
+      444
+    ],
+    "Live_published_p": [
+      0.002068516
+    ],
+    "Live_dates": [
+      "2024-03-08"
+    ],
+    "UV": 4.867256637168138,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      4.867256637168138
+    ],
+    "UV_treated_counts": [
+      27
+    ],
+    "UV_control_counts": [
+      217
+    ],
+    "UV_published_p": [
+      0.696054533
+    ],
+    "UV_dates": [
+      "2024-03-08"
+    ]
+  },
+  {
+    "name": "biotin",
+    "cid": 171548,
+    "parent_smiles": "O=C(O)CCCC[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21",
+    "Live": 2.857142857142869,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.857142857142869
+    ],
+    "Live_treated_counts": [
+      46
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.224755976
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": 6.796116504854366,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      6.796116504854366
+    ],
+    "UV_treated_counts": [
+      28
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.056929296
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "bupivacaine",
+    "cid": 2474,
+    "parent_smiles": "CCCCN1CCCCC1C(=O)Nc1c(C)cccc1C",
+    "Live": -5.228758169934644,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -5.228758169934644
+    ],
+    "Live_treated_counts": [
+      58
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.114391722
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": 8.653846153846168,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      8.653846153846168
+    ],
+    "UV_treated_counts": [
+      42
+    ],
+    "UV_control_counts": [
+      91
+    ],
+    "UV_published_p": [
+      0.730293428
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "candesartan cilexetil",
+    "cid": 2540,
+    "parent_smiles": "CCOc1nc2cccc(C(=O)OC(C)OC(=O)OC3CCCCC3)c2n1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1",
+    "Live": 1.3698630136986356,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.3698630136986356
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      55
+    ],
+    "Live_published_p": [
+      0.136703539
+    ],
+    "Live_dates": [
+      "2024-02-09"
+    ],
+    "UV": 4.385964912280693,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      4.385964912280693
+    ],
+    "UV_treated_counts": [
+      29
+    ],
+    "UV_control_counts": [
+      107
+    ],
+    "UV_published_p": [
+      0.756414429
+    ],
+    "UV_dates": [
+      "2023-07-20"
+    ]
+  },
+  {
+    "name": "capsaicin",
+    "cid": 1548943,
+    "parent_smiles": "COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O",
+    "Live": -1.4285714285714235,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.4285714285714235
+    ],
+    "Live_treated_counts": [
+      34
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.747268935
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": 0.9708737864077666,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.9708737864077666
+    ],
+    "UV_treated_counts": [
+      42
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.258891149
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "carprofen",
+    "cid": 2581,
+    "parent_smiles": "CC(C(=O)O)c1ccc2c(c1)[nH]c1ccc(Cl)cc12",
+    "Live": -0.6578947368421018,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6578947368421018
+    ],
+    "Live_treated_counts": [
+      45
+    ],
+    "Live_control_counts": [
+      99
+    ],
+    "Live_published_p": [
+      0.253448472
+    ],
+    "Live_dates": [
+      "2023-11-24"
+    ],
+    "UV": -5.809128630705407,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -5.809128630705407
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      107
+    ],
+    "UV_published_p": [
+      0.194366582
+    ],
+    "UV_dates": [
+      "2023-11-24"
+    ]
+  },
+  {
+    "name": "chenodeoxycholic acid",
+    "cid": 10133,
+    "parent_smiles": "C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C",
+    "Live": -5.594405594405593,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -5.594405594405593
+    ],
+    "Live_treated_counts": [
+      51
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.082935827
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -1.333333333333342,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -1.333333333333342
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.253026945
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "chir-99021",
+    "cid": 9956119,
+    "parent_smiles": "Cc1cnc(-c2cnc(NCCNc3ccc(C#N)cn3)nc2-c2ccc(Cl)cc2Cl)[nH]1",
+    "Live": -5.063291139240511,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -5.063291139240511
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      444
+    ],
+    "Live_published_p": [
+      0.613349897
+    ],
+    "Live_dates": [
+      "2024-03-08"
+    ],
+    "UV": -18.14159292035399,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -18.14159292035399
+    ],
+    "UV_treated_counts": [
+      20
+    ],
+    "UV_control_counts": [
+      217
+    ],
+    "UV_published_p": [
+      0.518063333
+    ],
+    "UV_dates": [
+      "2024-03-08"
+    ]
+  },
+  {
+    "name": "chlorhexidine",
+    "cid": 9552079,
+    "parent_smiles": "NC(=NCCCCCCN=C(N)/N=C(\\N)Nc1ccc(Cl)cc1)/N=C(\\N)Nc1ccc(Cl)cc1",
+    "Live": -17.985611510791365,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -17.985611510791365
+    ],
+    "Live_treated_counts": [
+      50
+    ],
+    "Live_control_counts": [
+      41
+    ],
+    "Live_published_p": [
+      0.006381731
+    ],
+    "Live_dates": [
+      "2023-10-19"
+    ],
+    "UV": -47.08520179372198,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -47.08520179372198
+    ],
+    "UV_treated_counts": [
+      30
+    ],
+    "UV_control_counts": [
+      59
+    ],
+    "UV_published_p": [
+      1.37e-16
+    ],
+    "UV_dates": [
+      "2023-10-19"
+    ]
+  },
+  {
+    "name": "chlorothiazide",
+    "cid": 2720,
+    "parent_smiles": "NS(=O)(=O)c1cc2c(cc1Cl)NC=NS2(=O)=O",
+    "Live": -1.3071895424836666,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.3071895424836666
+    ],
+    "Live_treated_counts": [
+      60
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.599081395
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": 14.903846153846146,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      14.903846153846146
+    ],
+    "UV_treated_counts": [
+      63
+    ],
+    "UV_control_counts": [
+      91
+    ],
+    "UV_published_p": [
+      0.058451064
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "chlorphenesin",
+    "cid": 7697,
+    "parent_smiles": "OCC(O)COc1ccc(Cl)cc1",
+    "Live": -1.3157894736842035,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.3157894736842035
+    ],
+    "Live_treated_counts": [
+      78
+    ],
+    "Live_control_counts": [
+      71
+    ],
+    "Live_published_p": [
+      0.46358886
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": -8.558558558558548,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -8.558558558558548
+    ],
+    "UV_treated_counts": [
+      51
+    ],
+    "UV_control_counts": [
+      47
+    ],
+    "UV_published_p": [
+      0.779451288
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "cimetidine",
+    "cid": 2756,
+    "parent_smiles": "CN=C(NC#N)NCCSCc1nc[nH]c1C",
+    "Live": -4.6052631578947345,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.6052631578947345
+    ],
+    "Live_treated_counts": [
+      76
+    ],
+    "Live_control_counts": [
+      71
+    ],
+    "Live_published_p": [
+      0.137310816
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": 8.108108108108114,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      8.108108108108114
+    ],
+    "UV_treated_counts": [
+      36
+    ],
+    "UV_control_counts": [
+      47
+    ],
+    "UV_published_p": [
+      0.228248252
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "cimicoxib",
+    "cid": 213053,
+    "parent_smiles": "COc1ccc(-c2c(Cl)ncn2-c2ccc(S(N)(=O)=O)cc2)cc1F",
+    "Live": 0.6802721088435382,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6802721088435382
+    ],
+    "Live_treated_counts": [
+      46
+    ],
+    "Live_control_counts": [
+      266
+    ],
+    "Live_published_p": [
+      0.625686493
+    ],
+    "Live_dates": [
+      "2023-12-21"
+    ],
+    "UV": 10.502283105022837,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      10.502283105022837
+    ],
+    "UV_treated_counts": [
+      28
+    ],
+    "UV_control_counts": [
+      205
+    ],
+    "UV_published_p": [
+      0.195731883
+    ],
+    "UV_dates": [
+      "2023-12-21"
+    ]
+  },
+  {
+    "name": "colchicine",
+    "cid": 6167,
+    "parent_smiles": "COc1cc2c(c(OC)c1OC)-c1ccc(OC)c(=O)cc1[C@@H](NC(C)=O)CC2",
+    "Live": -0.6756756756756799,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6756756756756799
+    ],
+    "Live_treated_counts": [
+      56
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      0.532867449
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": -6.666666666666665,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -6.666666666666665
+    ],
+    "UV_treated_counts": [
+      55
+    ],
+    "UV_control_counts": [
+      151
+    ],
+    "UV_published_p": [
+      0.140396889
+    ],
+    "UV_dates": [
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "curcumin",
+    "cid": 969516,
+    "parent_smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+    "Live": -1.3698630136986245,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.3698630136986245
+    ],
+    "Live_treated_counts": [
+      66
+    ],
+    "Live_control_counts": [
+      67
+    ],
+    "Live_published_p": [
+      0.736421111
+    ],
+    "Live_dates": [
+      "2024-02-01"
+    ],
+    "UV": -8.1295131609597,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      -4.938271604938271,
+      -11.32075471698113
+    ],
+    "UV_treated_counts": [
+      45,
+      43
+    ],
+    "UV_control_counts": [
+      78,
+      37
+    ],
+    "UV_published_p": [
+      0.299537759,
+      0.209802973
+    ],
+    "UV_dates": [
+      "2023-08-10",
+      "2024-02-01"
+    ]
+  },
+  {
+    "name": "cysteamine hcl",
+    "cid": 9082,
+    "parent_smiles": "NCCS",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      50
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.536948152
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -1.777777777777767,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -1.777777777777767
+    ],
+    "UV_treated_counts": [
+      51
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.725978799
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "daidzein",
+    "cid": 5281708,
+    "parent_smiles": "O=c1c(-c2ccc(O)cc2)coc2cc(O)ccc12",
+    "Live": 10.649350649350641,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      12.857142857142856,
+      8.441558441558428
+    ],
+    "Live_treated_counts": [
+      63,
+      44
+    ],
+    "Live_control_counts": [
+      149,
+      442
+    ],
+    "Live_published_p": [
+      0.000115798,
+      0.091605572
+    ],
+    "Live_dates": [
+      "2024-01-19",
+      "2024-03-15"
+    ],
+    "UV": 6.31067961165046,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      6.31067961165046
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.93185414
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "dehydroepiandrosterone (dhea)",
+    "cid": 5881,
+    "parent_smiles": "C[C@]12CC[C@H](O)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)C(=O)CC[C@@H]12",
+    "Live": -3.0303030303030276,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.0303030303030276
+    ],
+    "Live_treated_counts": [
+      82
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.111383681
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": -8.071748878923767,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -8.071748878923767
+    ],
+    "UV_treated_counts": [
+      52
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.884320852
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "dexamethasone",
+    "cid": 5743,
+    "parent_smiles": "C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@@]3(F)[C@@H](O)C[C@]2(C)[C@@]1(O)C(=O)CO",
+    "Live": -6.578947368421051,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.578947368421051
+    ],
+    "Live_treated_counts": [
+      40
+    ],
+    "Live_control_counts": [
+      99
+    ],
+    "Live_published_p": [
+      0.044982528
+    ],
+    "Live_dates": [
+      "2023-11-24"
+    ],
+    "UV": -12.448132780082988,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -12.448132780082988
+    ],
+    "UV_treated_counts": [
+      43
+    ],
+    "UV_control_counts": [
+      107
+    ],
+    "UV_published_p": [
+      0.233841641
+    ],
+    "UV_dates": [
+      "2023-11-24"
+    ]
+  },
+  {
+    "name": "dichlorophen",
+    "cid": 3037,
+    "parent_smiles": "Oc1ccc(Cl)cc1Cc1cc(Cl)ccc1O",
+    "Live": -6.493506493506496,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.493506493506496
+    ],
+    "Live_treated_counts": [
+      37
+    ],
+    "Live_control_counts": [
+      85
+    ],
+    "Live_published_p": [
+      0.012185905
+    ],
+    "Live_dates": [
+      "2023-12-08"
+    ],
+    "UV": 2.2981337767923087,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      23.29545454545454,
+      -18.699186991869922
+    ],
+    "UV_treated_counts": [
+      66,
+      26
+    ],
+    "UV_control_counts": [
+      99,
+      102
+    ],
+    "UV_published_p": [
+      0.008119535,
+      0.052101497
+    ],
+    "UV_dates": [
+      "2023-12-08",
+      "2024-03-01"
+    ]
+  },
+  {
+    "name": "dimethyl fumarate",
+    "cid": 637568,
+    "parent_smiles": "COC(=O)/C=C/C(=O)OC",
+    "Live": 1.3986013986013957,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.3986013986013957
+    ],
+    "Live_treated_counts": [
+      52
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.434316471
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": 2.8888888888888853,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      5.777777777777771,
+      0.0
+    ],
+    "UV_treated_counts": [
+      40,
+      33
+    ],
+    "UV_control_counts": [
+      122,
+      116
+    ],
+    "UV_published_p": [
+      0.04282499,
+      0.628031869
+    ],
+    "UV_dates": [
+      "2023-11-10",
+      "2024-02-09"
+    ]
+  },
+  {
+    "name": "diphenhydramine hcl",
+    "cid": 8980,
+    "parent_smiles": "CN(C)CCOC(c1ccccc1)c1ccccc1",
+    "Live": 1.3986013986013957,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.3986013986013957
+    ],
+    "Live_treated_counts": [
+      61
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.088426037
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -5.333333333333334,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -5.333333333333334
+    ],
+    "UV_treated_counts": [
+      34
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.736597079
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "docusate sodium",
+    "cid": 23673837,
+    "parent_smiles": "CCCCC(CC)COC(=O)CC(C(=O)OCC(CC)CCCC)S(=O)(=O)O",
+    "Live": 0.6802721088435382,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6802721088435382
+    ],
+    "Live_treated_counts": [
+      46
+    ],
+    "Live_control_counts": [
+      266
+    ],
+    "Live_published_p": [
+      0.809440626
+    ],
+    "Live_dates": [
+      "2023-12-21"
+    ],
+    "UV": -6.849315068493156,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -6.849315068493156
+    ],
+    "UV_treated_counts": [
+      31
+    ],
+    "UV_control_counts": [
+      205
+    ],
+    "UV_published_p": [
+      0.563526212
+    ],
+    "UV_dates": [
+      "2023-12-21"
+    ]
+  },
+  {
+    "name": "eganelisib",
+    "cid": 91933883,
+    "parent_smiles": "C[C@H](NC(=O)c1c(N)nn2cccnc12)c1cc2cccc(C#Cc3cnn(C)c3)c2c(=O)n1-c1ccccc1",
+    "Live": 5.47945205479452,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      5.47945205479452
+    ],
+    "Live_treated_counts": [
+      60
+    ],
+    "Live_control_counts": [
+      280
+    ],
+    "Live_published_p": [
+      0.079752924
+    ],
+    "Live_dates": [
+      "2023-12-14"
+    ],
+    "UV": 1.7428096519928307,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      15.81395348837209,
+      -0.9216589861751112,
+      -9.663865546218487
+    ],
+    "UV_treated_counts": [
+      76,
+      45,
+      45
+    ],
+    "UV_control_counts": [
+      142,
+      211,
+      142
+    ],
+    "UV_published_p": [
+      1.07e-07,
+      0.299677359,
+      0.328387299
+    ],
+    "UV_dates": [
+      "2023-12-14",
+      "2024-01-18",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "empagliflozin (bi 10773)",
+    "cid": 11949646,
+    "parent_smiles": "OC[C@H]1O[C@@H](c2ccc(Cl)c(Cc3ccc(O[C@H]4CCOC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O",
+    "Live": -0.6802721088435382,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6802721088435382
+    ],
+    "Live_treated_counts": [
+      74
+    ],
+    "Live_control_counts": [
+      226
+    ],
+    "Live_published_p": [
+      0.822612523
+    ],
+    "Live_dates": [
+      "2024-02-09"
+    ],
+    "UV": 18.324607329842934,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      18.324607329842934
+    ],
+    "UV_treated_counts": [
+      54
+    ],
+    "UV_control_counts": [
+      125
+    ],
+    "UV_published_p": [
+      0.06612912
+    ],
+    "UV_dates": [
+      "2024-02-09"
+    ]
+  },
+  {
+    "name": "enflicoxib",
+    "cid": 9953093,
+    "parent_smiles": "NS(=O)(=O)c1ccc(N2N=C(C(F)(F)F)CC2c2ccc(F)cc2F)cc1",
+    "Live": -17.105263157894733,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -17.105263157894733
+    ],
+    "Live_treated_counts": [
+      79
+    ],
+    "Live_control_counts": [
+      71
+    ],
+    "Live_published_p": [
+      1.46e-05
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": -2.7027027027026973,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.7027027027026973
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      47
+    ],
+    "UV_published_p": [
+      0.114536491
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "eprobemide",
+    "cid": 65659,
+    "parent_smiles": "O=C(NCCCN1CCOCC1)c1ccc(Cl)cc1",
+    "Live": 0.6849315068493178,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6849315068493178
+    ],
+    "Live_treated_counts": [
+      111
+    ],
+    "Live_control_counts": [
+      280
+    ],
+    "Live_published_p": [
+      0.731052703
+    ],
+    "Live_dates": [
+      "2023-12-14"
+    ],
+    "UV": 0.0,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.0
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      142
+    ],
+    "UV_published_p": [
+      0.7963402
+    ],
+    "UV_dates": [
+      "2023-12-14"
+    ]
+  },
+  {
+    "name": "estriol",
+    "cid": 5756,
+    "parent_smiles": "C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1C[C@@H](O)[C@@H]2O",
+    "Live": 2.7972027972027913,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.7972027972027913
+    ],
+    "Live_treated_counts": [
+      42
+    ],
+    "Live_control_counts": [
+      78
+    ],
+    "Live_published_p": [
+      0.864717991
+    ],
+    "Live_dates": [
+      "2023-11-17"
+    ],
+    "UV": 2.7756099564610226,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      5.0193050193050315,
+      0.5319148936170137
+    ],
+    "UV_treated_counts": [
+      37,
+      55
+    ],
+    "UV_control_counts": [
+      195,
+      83
+    ],
+    "UV_published_p": [
+      0.53749218,
+      0.827541486
+    ],
+    "UV_dates": [
+      "2023-06-04",
+      "2023-11-17"
+    ]
+  },
+  {
+    "name": "everolimus (rad001)",
+    "cid": 6442177,
+    "parent_smiles": "CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](OCCO)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C",
+    "Live": -0.6756756756756799,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6756756756756799
+    ],
+    "Live_treated_counts": [
+      91
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      0.538133209
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": 4.741379310344829,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      9.482758620689658,
+      0.0
+    ],
+    "UV_treated_counts": [
+      22,
+      48
+    ],
+    "UV_control_counts": [
+      178,
+      151
+    ],
+    "UV_published_p": [
+      0.195086525,
+      0.781529385
+    ],
+    "UV_dates": [
+      "2023-10-12",
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "fasudil (ha-1077) hcl",
+    "cid": 163751,
+    "parent_smiles": "O=S(=O)(c1cccc2cnccc12)N1CCCNCC1",
+    "Live": -4.054054054054069,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.054054054054069
+    ],
+    "Live_treated_counts": [
+      75
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      0.163815832
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": 7.14285714285714,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      7.14285714285714
+    ],
+    "UV_treated_counts": [
+      47
+    ],
+    "UV_control_counts": [
+      151
+    ],
+    "UV_published_p": [
+      0.434186189
+    ],
+    "UV_dates": [
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "febantel",
+    "cid": 135449328,
+    "parent_smiles": "COCC(=O)Nc1cc(Sc2ccccc2)ccc1N=C(NC(=O)OC)NC(=O)OC",
+    "Live": 4.794520547945202,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      4.794520547945202
+    ],
+    "Live_treated_counts": [
+      111
+    ],
+    "Live_control_counts": [
+      114
+    ],
+    "Live_published_p": [
+      0.346461174
+    ],
+    "Live_dates": [
+      "2023-12-01"
+    ],
+    "UV": -2.209944751381232,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.209944751381232
+    ],
+    "UV_treated_counts": [
+      55
+    ],
+    "UV_control_counts": [
+      42
+    ],
+    "UV_published_p": [
+      0.804858512
+    ],
+    "UV_dates": [
+      "2023-12-01"
+    ]
+  },
+  {
+    "name": "fenbendazole",
+    "cid": 3334,
+    "parent_smiles": "COC(=O)Nc1nc2ccc(Sc3ccccc3)cc2[nH]1",
+    "Live": 8.004800213342811,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      8.7248322147651,
+      7.284768211920523
+    ],
+    "Live_treated_counts": [
+      76,
+      61
+    ],
+    "Live_control_counts": [
+      103,
+      296
+    ],
+    "Live_published_p": [
+      0.049971022,
+      0.024694775
+    ],
+    "Live_dates": [
+      "2023-10-20",
+      "2024-01-18"
+    ],
+    "UV": 56.19792393985943,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      62.62626262626263,
+      49.76958525345623
+    ],
+    "UV_treated_counts": [
+      41,
+      52
+    ],
+    "UV_control_counts": [
+      82,
+      211
+    ],
+    "UV_published_p": [
+      8.99e-18,
+      4.62e-17
+    ],
+    "UV_dates": [
+      "2023-10-20",
+      "2024-01-18"
+    ]
+  },
+  {
+    "name": "flavone",
+    "cid": 10680,
+    "parent_smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "Live": 1.5909090909090928,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      6.428571428571428,
+      -3.2467532467532423
+    ],
+    "Live_treated_counts": [
+      54,
+      32
+    ],
+    "Live_control_counts": [
+      149,
+      442
+    ],
+    "Live_published_p": [
+      0.000571102,
+      0.550909868
+    ],
+    "Live_dates": [
+      "2024-01-19",
+      "2024-03-15"
+    ],
+    "UV": 0.9708737864077666,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.9708737864077666
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.71503186
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "fluoxetine",
+    "cid": 3386,
+    "parent_smiles": "CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      40
+    ],
+    "Live_control_counts": [
+      266
+    ],
+    "Live_published_p": [
+      0.742566597
+    ],
+    "Live_dates": [
+      "2023-12-21"
+    ],
+    "UV": -11.87214611872145,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -11.87214611872145
+    ],
+    "UV_treated_counts": [
+      31
+    ],
+    "UV_control_counts": [
+      205
+    ],
+    "UV_published_p": [
+      0.013507249
+    ],
+    "UV_dates": [
+      "2023-12-21"
+    ]
+  },
+  {
+    "name": "fucoxanthin",
+    "cid": 5281239,
+    "parent_smiles": "CC(=O)O[C@H]1CC(C)(C)C(=C=C/C(C)=C/C=C/C(C)=C/C=C/C=C(C)/C=C/C=C(\\C)C(=O)C[C@@]23O[C@]2(C)C[C@@H](O)CC3(C)C)[C@](C)(O)C1",
+    "Live": -6.040268456375841,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.040268456375841
+    ],
+    "Live_treated_counts": [
+      53
+    ],
+    "Live_control_counts": [
+      343
+    ],
+    "Live_published_p": [
+      0.267435166
+    ],
+    "Live_dates": [
+      "2024-02-02"
+    ],
+    "UV": 5.809128630705396,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      5.809128630705396
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      173
+    ],
+    "UV_published_p": [
+      0.338932775
+    ],
+    "UV_dates": [
+      "2023-07-27"
+    ]
+  },
+  {
+    "name": "furosemide",
+    "cid": 3440,
+    "parent_smiles": "NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl",
+    "Live": -0.6535947712418388,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6535947712418388
+    ],
+    "Live_treated_counts": [
+      33
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.683125589
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": -3.8461538461538547,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -3.8461538461538547
+    ],
+    "UV_treated_counts": [
+      39
+    ],
+    "UV_control_counts": [
+      91
+    ],
+    "UV_published_p": [
+      0.925881024
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "gambogic acid",
+    "cid": 9852185,
+    "parent_smiles": "CC(C)=CCC[C@]1(C)C=Cc2c(O)c3c(c(CC=C(C)C)c2O1)O[C@]12C(=C[C@@H]4C[C@H]1C(C)(C)O[C@@]2(C/C=C(/C)C(=O)O)C4=O)C3=O",
+    "Live": -1.2987012987013102,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.2987012987013102
+    ],
+    "Live_treated_counts": [
+      56
+    ],
+    "Live_control_counts": [
+      91
+    ],
+    "Live_published_p": [
+      0.713007321
+    ],
+    "Live_dates": [
+      "2024-01-18"
+    ],
+    "UV": -20.588235294117652,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -20.588235294117652
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      100
+    ],
+    "UV_published_p": [
+      0.07776999
+    ],
+    "UV_dates": [
+      "2024-01-18"
+    ]
+  },
+  {
+    "name": "gsk1059615",
+    "cid": 23582824,
+    "parent_smiles": "O=C1NC(=O)/C(=C/c2ccc3nccc(-c4ccncc4)c3c2)S1",
+    "Live": 0.6711409395973034,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6711409395973034
+    ],
+    "Live_treated_counts": [
+      93
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.554482573
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": -19.696969696969703,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -19.696969696969703
+    ],
+    "UV_treated_counts": [
+      49
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.652048781
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "homoharringtonine",
+    "cid": 285033,
+    "parent_smiles": "COC(=O)C[C@](O)(CCCC(C)(C)O)C(=O)O[C@@H]1C(OC)=C[C@]23CCCN2CCc2cc4c(cc2[C@H]13)OCO4",
+    "Live": -11.188811188811199,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -11.188811188811199
+    ],
+    "Live_treated_counts": [
+      46
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.027242885
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -2.2222222222222254,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.2222222222222254
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.028041511
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "hydralazine hcl",
+    "cid": 9351,
+    "parent_smiles": "NNc1nncc2ccccc12",
+    "Live": 2.614379084967311,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.614379084967311
+    ],
+    "Live_treated_counts": [
+      49
+    ],
+    "Live_control_counts": [
+      104
+    ],
+    "Live_published_p": [
+      0.17225954
+    ],
+    "Live_dates": [
+      "2023-12-08"
+    ],
+    "UV": -13.541666666666652,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -13.541666666666652
+    ],
+    "UV_treated_counts": [
+      25
+    ],
+    "UV_control_counts": [
+      74
+    ],
+    "UV_published_p": [
+      0.852856502
+    ],
+    "UV_dates": [
+      "2023-12-08"
+    ]
+  },
+  {
+    "name": "iadademstat dihydrochloride",
+    "cid": 71664305,
+    "parent_smiles": "NC1CCC(N[C@@H]2C[C@H]2c2ccccc2)CC1",
+    "Live": -6.9620253164556996,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.9620253164556996
+    ],
+    "Live_treated_counts": [
+      58
+    ],
+    "Live_control_counts": [
+      444
+    ],
+    "Live_published_p": [
+      0.00706652
+    ],
+    "Live_dates": [
+      "2024-03-08"
+    ],
+    "UV": -16.371681415929217,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -16.371681415929217
+    ],
+    "UV_treated_counts": [
+      22
+    ],
+    "UV_control_counts": [
+      217
+    ],
+    "UV_published_p": [
+      0.177285886
+    ],
+    "UV_dates": [
+      "2024-03-08"
+    ]
+  },
+  {
+    "name": "iproniazid",
+    "cid": 3748,
+    "parent_smiles": "CC(C)NNC(=O)c1ccncc1",
+    "Live": 4.276072520392841,
+    "Live_trials": 3,
+    "Live_trial_effects": [
+      9.589041095890405,
+      5.96026490066226,
+      -2.7210884353741416
+    ],
+    "Live_treated_counts": [
+      100,
+      54,
+      92
+    ],
+    "Live_control_counts": [
+      280,
+      296,
+      96
+    ],
+    "Live_published_p": [
+      0.003080493,
+      0.583620245,
+      0.2099939
+    ],
+    "Live_dates": [
+      "2023-12-14",
+      "2024-01-18",
+      "2024-02-23"
+    ],
+    "UV": -8.372093023255822,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -8.372093023255822
+    ],
+    "UV_treated_counts": [
+      43
+    ],
+    "UV_control_counts": [
+      142
+    ],
+    "UV_published_p": [
+      0.396154453
+    ],
+    "UV_dates": [
+      "2023-12-14"
+    ]
+  },
+  {
+    "name": "irbesartan",
+    "cid": 3749,
+    "parent_smiles": "CCCCC1=NC2(CCCC2)C(=O)N1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1",
+    "Live": -4.054054054054069,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.054054054054069
+    ],
+    "Live_treated_counts": [
+      66
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      0.011220873
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": 9.523809523809534,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      9.523809523809534
+    ],
+    "UV_treated_counts": [
+      52
+    ],
+    "UV_control_counts": [
+      151
+    ],
+    "UV_published_p": [
+      0.45355083
+    ],
+    "UV_dates": [
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "isocarboxazid",
+    "cid": 3759,
+    "parent_smiles": "Cc1cc(C(=O)NNCc2ccccc2)no1",
+    "Live": -2.0134228187919545,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.0134228187919545
+    ],
+    "Live_treated_counts": [
+      66
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.528305988
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": -13.636363636363635,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -13.636363636363635
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.32714295
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "iwp-2",
+    "cid": 2155128,
+    "parent_smiles": "Cc1ccc2nc(NC(=O)CSc3nc4c(c(=O)n3-c3ccccc3)SCC4)sc2c1",
+    "Live": -0.6993006993007089,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6993006993007089
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      78
+    ],
+    "Live_published_p": [
+      0.429463858
+    ],
+    "Live_dates": [
+      "2023-11-17"
+    ],
+    "UV": -0.42016806722690037,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -0.42016806722690037
+    ],
+    "UV_treated_counts": [
+      30
+    ],
+    "UV_control_counts": [
+      64
+    ],
+    "UV_published_p": [
+      0.366818254
+    ],
+    "UV_dates": [
+      "2023-08-03"
+    ]
+  },
+  {
+    "name": "ketoconazole",
+    "cid": 47576,
+    "parent_smiles": "CC(=O)N1CCN(c2ccc(OC[C@@H]3CO[C@@](Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1",
+    "Live": 2.7972027972027913,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.7972027972027913
+    ],
+    "Live_treated_counts": [
+      54
+    ],
+    "Live_control_counts": [
+      78
+    ],
+    "Live_published_p": [
+      0.726017302
+    ],
+    "Live_dates": [
+      "2023-11-17"
+    ],
+    "UV": 24.20212765957447,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      25.531914893617014,
+      22.872340425531924
+    ],
+    "UV_treated_counts": [
+      40,
+      37
+    ],
+    "UV_control_counts": [
+      83,
+      233
+    ],
+    "UV_published_p": [
+      0.001895005,
+      0.005245291
+    ],
+    "UV_dates": [
+      "2023-11-17",
+      "2024-01-25"
+    ]
+  },
+  {
+    "name": "l-tryptophan",
+    "cid": 6305,
+    "parent_smiles": "N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O",
+    "Live": 4.081632653061229,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      4.081632653061229
+    ],
+    "Live_treated_counts": [
+      93
+    ],
+    "Live_control_counts": [
+      226
+    ],
+    "Live_published_p": [
+      0.274875054
+    ],
+    "Live_dates": [
+      "2024-02-09"
+    ],
+    "UV": 12.565445026178,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      12.565445026178
+    ],
+    "UV_treated_counts": [
+      34
+    ],
+    "UV_control_counts": [
+      125
+    ],
+    "UV_published_p": [
+      0.807058077
+    ],
+    "UV_dates": [
+      "2024-02-09"
+    ]
+  },
+  {
+    "name": "lactulose",
+    "cid": 11333,
+    "parent_smiles": "OC[C@H]1O[C@@H](O[C@@H]2[C@@H](CO)O[C@](O)(CO)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O",
+    "Live": -2.684563758389269,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.684563758389269
+    ],
+    "Live_treated_counts": [
+      64
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.370937832
+    ],
+    "Live_dates": [
+      "2023-10-20"
+    ],
+    "UV": -3.0303030303030387,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -3.0303030303030387
+    ],
+    "UV_treated_counts": [
+      33
+    ],
+    "UV_control_counts": [
+      82
+    ],
+    "UV_published_p": [
+      0.662897103
+    ],
+    "UV_dates": [
+      "2023-10-20"
+    ]
+  },
+  {
+    "name": "levamisole",
+    "cid": 26879,
+    "parent_smiles": "c1ccc([C@H]2CN3CCSC3=N2)cc1",
+    "Live": -3.289473684210531,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.289473684210531
+    ],
+    "Live_treated_counts": [
+      57
+    ],
+    "Live_control_counts": [
+      71
+    ],
+    "Live_published_p": [
+      0.053549678
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": -25.67567567567567,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -25.67567567567567
+    ],
+    "UV_treated_counts": [
+      29
+    ],
+    "UV_control_counts": [
+      47
+    ],
+    "UV_published_p": [
+      0.00078367
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "linoleic acid",
+    "cid": 5280450,
+    "parent_smiles": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)O",
+    "Live": 0.6993006993006867,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6993006993006867
+    ],
+    "Live_treated_counts": [
+      51
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.127962079
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -12.444444444444446,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -12.444444444444446
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.022084747
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "linperlisib",
+    "cid": 91754520,
+    "parent_smiles": "COc1ncc(-c2nc(N3CCOCC3)nc3c(CN4CCC(C(C)(C)O)CC4)cc(F)cc23)cc1NS(C)(=O)=O",
+    "Live": -4.761904761904756,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.761904761904756
+    ],
+    "Live_treated_counts": [
+      43
+    ],
+    "Live_control_counts": [
+      131
+    ],
+    "Live_published_p": [
+      0.09891046
+    ],
+    "Live_dates": [
+      "2024-03-01"
+    ],
+    "UV": -1.2195121951219523,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -1.2195121951219523
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      102
+    ],
+    "UV_published_p": [
+      0.568217546
+    ],
+    "UV_dates": [
+      "2024-03-01"
+    ]
+  },
+  {
+    "name": "lisinopril",
+    "cid": 5362119,
+    "parent_smiles": "NCCCC[C@H](N[C@@H](CCc1ccccc1)C(=O)O)C(=O)N1CCC[C@H]1C(=O)O",
+    "Live": -3.205128205128205,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.205128205128205
+    ],
+    "Live_treated_counts": [
+      61
+    ],
+    "Live_control_counts": [
+      53
+    ],
+    "Live_published_p": [
+      0.692610862
+    ],
+    "Live_dates": [
+      "2023-08-31"
+    ],
+    "UV": -1.3851477740366658,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      0.411522633744843,
+      -3.1818181818181746
+    ],
+    "UV_treated_counts": [
+      49,
+      44
+    ],
+    "UV_control_counts": [
+      78,
+      38
+    ],
+    "UV_published_p": [
+      0.443386365,
+      0.675416527
+    ],
+    "UV_dates": [
+      "2023-08-10",
+      "2023-08-31"
+    ]
+  },
+  {
+    "name": "loperamide hcl",
+    "cid": 71420,
+    "parent_smiles": "CN(C)C(=O)C(CCN1CCC(O)(c2ccc(Cl)cc2)CC1)(c1ccccc1)c1ccccc1",
+    "Live": 2.4242424242424176,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.4242424242424176
+    ],
+    "Live_treated_counts": [
+      92
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.227583021
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": 0.8968609865470878,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.8968609865470878
+    ],
+    "UV_treated_counts": [
+      28
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.880996847
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "lotilaner",
+    "cid": 76959255,
+    "parent_smiles": "Cc1cc(C2=NO[C@@](c3cc(Cl)c(Cl)c(Cl)c3)(C(F)(F)F)C2)sc1C(=O)NCC(=O)NCC(F)(F)F",
+    "Live": 28.70773788776578,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      30.263157894736857,
+      27.15231788079471
+    ],
+    "Live_treated_counts": [
+      48,
+      45
+    ],
+    "Live_control_counts": [
+      99,
+      296
+    ],
+    "Live_published_p": [
+      9.02e-07,
+      2.04e-08
+    ],
+    "Live_dates": [
+      "2023-11-24",
+      "2024-01-18"
+    ],
+    "UV": -18.672199170124482,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -18.672199170124482
+    ],
+    "UV_treated_counts": [
+      38
+    ],
+    "UV_control_counts": [
+      107
+    ],
+    "UV_published_p": [
+      1.26e-05
+    ],
+    "UV_dates": [
+      "2023-11-24"
+    ]
+  },
+  {
+    "name": "lufenuron",
+    "cid": 71777,
+    "parent_smiles": "O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(OC(F)(F)C(F)C(F)(F)F)cc1Cl",
+    "Live": 4.575163398692816,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      4.575163398692816
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.576190889
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": 7.211538461538458,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      7.211538461538458
+    ],
+    "UV_treated_counts": [
+      55
+    ],
+    "UV_control_counts": [
+      91
+    ],
+    "UV_published_p": [
+      0.71227189
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "lutein",
+    "cid": 5281243,
+    "parent_smiles": "CC1=C[C@H](O)CC(C)(C)[C@H]1/C=C/C(C)=C/C=C/C(C)=C/C=C/C=C(C)/C=C/C=C(C)/C=C/C1=C(C)C[C@@H](O)CC1(C)C",
+    "Live": -4.761904761904756,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.761904761904756
+    ],
+    "Live_treated_counts": [
+      81
+    ],
+    "Live_control_counts": [
+      226
+    ],
+    "Live_published_p": [
+      0.072565317
+    ],
+    "Live_dates": [
+      "2024-02-09"
+    ],
+    "UV": 15.706806282722518,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      15.706806282722518
+    ],
+    "UV_treated_counts": [
+      51
+    ],
+    "UV_control_counts": [
+      125
+    ],
+    "UV_published_p": [
+      0.092531802
+    ],
+    "UV_dates": [
+      "2024-02-09"
+    ]
+  },
+  {
+    "name": "maropitant",
+    "cid": 204108,
+    "parent_smiles": "COc1ccc(C(C)(C)C)cc1CN[C@H]1C2CCN(CC2)[C@H]1C(c1ccccc1)c1ccccc1",
+    "Live": 0.3953562777092079,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      -1.3071895424836666,
+      2.0979020979020824
+    ],
+    "Live_treated_counts": [
+      51,
+      35
+    ],
+    "Live_control_counts": [
+      103,
+      78
+    ],
+    "Live_published_p": [
+      0.570834169,
+      0.582035127
+    ],
+    "Live_dates": [
+      "2023-10-26",
+      "2023-11-17"
+    ],
+    "UV": -8.807283142389533,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      -14.423076923076927,
+      -3.191489361702138
+    ],
+    "UV_treated_counts": [
+      29,
+      35
+    ],
+    "UV_control_counts": [
+      91,
+      83
+    ],
+    "UV_published_p": [
+      0.097943344,
+      0.135365914
+    ],
+    "UV_dates": [
+      "2023-10-26",
+      "2023-11-17"
+    ]
+  },
+  {
+    "name": "mavacoxib",
+    "cid": 9843089,
+    "parent_smiles": "NS(=O)(=O)c1ccc(-n2nc(C(F)(F)F)cc2-c2ccc(F)cc2)cc1",
+    "Live": 1.9736842105263275,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.9736842105263275
+    ],
+    "Live_treated_counts": [
+      44
+    ],
+    "Live_control_counts": [
+      99
+    ],
+    "Live_published_p": [
+      0.512414291
+    ],
+    "Live_dates": [
+      "2023-11-24"
+    ],
+    "UV": 1.6597510373443924,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      1.6597510373443924
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      107
+    ],
+    "UV_published_p": [
+      0.789942031
+    ],
+    "UV_dates": [
+      "2023-11-24"
+    ]
+  },
+  {
+    "name": "meclizine dihydrochloride",
+    "cid": 64713,
+    "parent_smiles": "Cc1cccc(CN2CCN(C(c3ccccc3)c3ccc(Cl)cc3)CC2)c1",
+    "Live": -1.3698630136986245,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.3698630136986245
+    ],
+    "Live_treated_counts": [
+      59
+    ],
+    "Live_control_counts": [
+      55
+    ],
+    "Live_published_p": [
+      0.463734305
+    ],
+    "Live_dates": [
+      "2024-02-09"
+    ],
+    "UV": 13.99999999999999,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      13.99999999999999
+    ],
+    "UV_treated_counts": [
+      24
+    ],
+    "UV_control_counts": [
+      216
+    ],
+    "UV_published_p": [
+      0.249715291
+    ],
+    "UV_dates": [
+      "2023-06-11"
+    ]
+  },
+  {
+    "name": "medetomidine",
+    "cid": 68602,
+    "parent_smiles": "Cc1cccc(C(C)c2cnc[nH]2)c1C",
+    "Live": -16.33986928104575,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -16.33986928104575
+    ],
+    "Live_treated_counts": [
+      47
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.004235955
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": -8.173076923076916,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -8.173076923076916
+    ],
+    "UV_treated_counts": [
+      43
+    ],
+    "UV_control_counts": [
+      91
+    ],
+    "UV_published_p": [
+      0.063559705
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "metergoline",
+    "cid": 28693,
+    "parent_smiles": "CN1C[C@H](CNC(=O)OCc2ccccc2)C[C@@H]2c3cccc4c3c(cn4C)C[C@H]21",
+    "Live": -9.150326797385622,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -9.150326797385622
+    ],
+    "Live_treated_counts": [
+      56
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.001444018
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": 11.538461538461542,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      11.538461538461542
+    ],
+    "UV_treated_counts": [
+      48
+    ],
+    "UV_control_counts": [
+      91
+    ],
+    "UV_published_p": [
+      0.147036201
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "methimazole",
+    "cid": 1349907,
+    "parent_smiles": "Cn1cc[nH]c1=S",
+    "Live": -2.0134228187919545,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.0134228187919545
+    ],
+    "Live_treated_counts": [
+      53
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.517625866
+    ],
+    "Live_dates": [
+      "2023-10-20"
+    ],
+    "UV": -8.585858585858585,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -8.585858585858585
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      82
+    ],
+    "UV_published_p": [
+      0.778246715
+    ],
+    "UV_dates": [
+      "2023-10-20"
+    ]
+  },
+  {
+    "name": "methionine",
+    "cid": 6137,
+    "parent_smiles": "CSCC[C@H](N)C(=O)O",
+    "Live": 1.9607843137254832,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.9607843137254832
+    ],
+    "Live_treated_counts": [
+      85
+    ],
+    "Live_control_counts": [
+      104
+    ],
+    "Live_published_p": [
+      0.379775055
+    ],
+    "Live_dates": [
+      "2023-12-08"
+    ],
+    "UV": -16.666666666666664,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -16.666666666666664
+    ],
+    "UV_treated_counts": [
+      38
+    ],
+    "UV_control_counts": [
+      74
+    ],
+    "UV_published_p": [
+      0.004890518
+    ],
+    "UV_dates": [
+      "2023-12-08"
+    ]
+  },
+  {
+    "name": "methylprednisolone acetate",
+    "cid": 5877,
+    "parent_smiles": "CC(=O)OCC(=O)[C@@]1(O)CC[C@H]2[C@@H]3C[C@H](C)C4=CC(=O)C=C[C@]4(C)[C@H]3[C@@H](O)C[C@@]21C",
+    "Live": -0.6578947368421018,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6578947368421018
+    ],
+    "Live_treated_counts": [
+      80
+    ],
+    "Live_control_counts": [
+      71
+    ],
+    "Live_published_p": [
+      0.176054762
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": -8.108108108108114,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -8.108108108108114
+    ],
+    "UV_treated_counts": [
+      33
+    ],
+    "UV_control_counts": [
+      47
+    ],
+    "UV_published_p": [
+      0.781145209
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "metoclopramide",
+    "cid": 4168,
+    "parent_smiles": "CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC",
+    "Live": -2.4242424242424176,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.4242424242424176
+    ],
+    "Live_treated_counts": [
+      70
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.078376918
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": 10.313901345291487,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      10.313901345291487
+    ],
+    "UV_treated_counts": [
+      43
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.177653734
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "miconazole",
+    "cid": 4189,
+    "parent_smiles": "Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1",
+    "Live": 11.188811188811187,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      11.188811188811187
+    ],
+    "Live_treated_counts": [
+      46
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.002893672
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": 23.017730496453904,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      9.33333333333335,
+      36.70212765957446
+    ],
+    "UV_treated_counts": [
+      30,
+      34
+    ],
+    "UV_control_counts": [
+      122,
+      233
+    ],
+    "UV_published_p": [
+      0.002306233,
+      1.38e-06
+    ],
+    "UV_dates": [
+      "2023-11-10",
+      "2024-01-25"
+    ]
+  },
+  {
+    "name": "mifepristone",
+    "cid": 55245,
+    "parent_smiles": "CC#C[C@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CCC4=C3[C@@H](c3ccc(N(C)C)cc3)C[C@@]21C",
+    "Live": 4.697986577181212,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      4.697986577181212
+    ],
+    "Live_treated_counts": [
+      50
+    ],
+    "Live_control_counts": [
+      343
+    ],
+    "Live_published_p": [
+      0.623264903
+    ],
+    "Live_dates": [
+      "2024-02-02"
+    ],
+    "UV": 12.268960474468859,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      10.460251046025103,
+      14.077669902912614
+    ],
+    "UV_treated_counts": [
+      40,
+      33
+    ],
+    "UV_control_counts": [
+      188,
+      116
+    ],
+    "UV_published_p": [
+      0.030295972,
+      0.333957991
+    ],
+    "UV_dates": [
+      "2023-08-17",
+      "2024-02-09"
+    ]
+  },
+  {
+    "name": "mln2238",
+    "cid": 25183872,
+    "parent_smiles": "CC(C)C[C@H](NC(=O)CNC(=O)c1cc(Cl)ccc1Cl)B(O)O",
+    "Live": -14.1891891891892,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -14.1891891891892
+    ],
+    "Live_treated_counts": [
+      89
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      8.06e-08
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": -44.76190476190476,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -44.76190476190476
+    ],
+    "UV_treated_counts": [
+      50
+    ],
+    "UV_control_counts": [
+      151
+    ],
+    "UV_published_p": [
+      2.32e-16
+    ],
+    "UV_dates": [
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "moclobemide",
+    "cid": 4235,
+    "parent_smiles": "O=C(NCCN1CCOCC1)c1ccc(Cl)cc1",
+    "Live": -2.684563758389269,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.684563758389269
+    ],
+    "Live_treated_counts": [
+      58
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.030967427
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": 17.17171717171717,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      17.17171717171717
+    ],
+    "UV_treated_counts": [
+      51
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.064243297
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "montelukast sodium",
+    "cid": 23663996,
+    "parent_smiles": "CC(C)(O)c1ccccc1CC[C@@H](SCC1(CC(=O)O)CC1)c1cccc(/C=C/c2ccc3ccc(Cl)cc3n2)c1",
+    "Live": 3.4965034965035002,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      3.4965034965035002
+    ],
+    "Live_treated_counts": [
+      79
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.166306478
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": 0.0,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.0
+    ],
+    "UV_treated_counts": [
+      33
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.932822117
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "moxidectin",
+    "cid": 9832912,
+    "parent_smiles": "CO/N=C1\\C[C@]2(C[C@@H]3C[C@@H](C/C=C(\\C)C[C@@H](C)/C=C/C=C4\\CO[C@@H]5[C@H](O)C(C)=C[C@@H](C(=O)O3)[C@]45O)O2)O[C@H](/C(C)=C/C(C)C)[C@H]1C",
+    "Live": -76.19047619047619,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -76.19047619047619
+    ],
+    "Live_treated_counts": [
+      16
+    ],
+    "Live_control_counts": [
+      169
+    ],
+    "Live_published_p": [
+      2.52e-44
+    ],
+    "Live_dates": [
+      "2023-11-30"
+    ],
+    "UV": -60.42780748663101,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -60.42780748663101
+    ],
+    "UV_treated_counts": [
+      9
+    ],
+    "UV_control_counts": [
+      106
+    ],
+    "UV_published_p": [
+      0.003541733
+    ],
+    "UV_dates": [
+      "2023-11-30"
+    ]
+  },
+  {
+    "name": "msdc 0160",
+    "cid": 10429242,
+    "parent_smiles": "CCc1ccc(C(=O)COc2ccc(CC3SC(=O)NC3=O)cc2)nc1",
+    "Live": -2.564102564102566,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.564102564102566
+    ],
+    "Live_treated_counts": [
+      44
+    ],
+    "Live_control_counts": [
+      122
+    ],
+    "Live_published_p": [
+      0.106766255
+    ],
+    "Live_dates": [
+      "2023-12-08"
+    ],
+    "UV": -9.895833333333325,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -9.895833333333325
+    ],
+    "UV_treated_counts": [
+      47
+    ],
+    "UV_control_counts": [
+      104
+    ],
+    "UV_published_p": [
+      0.47188009
+    ],
+    "UV_dates": [
+      "2023-12-08"
+    ]
+  },
+  {
+    "name": "mycophenolic acid",
+    "cid": 446541,
+    "parent_smiles": "COc1c(C)c2c(c(O)c1C/C=C(\\C)CCC(=O)O)C(=O)OC2",
+    "Live": 0.60606060606061,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.60606060606061
+    ],
+    "Live_treated_counts": [
+      45
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.545733833
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": -4.484304932735428,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -4.484304932735428
+    ],
+    "UV_treated_counts": [
+      50
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.843940322
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "n-acetyl-d-glucosamine",
+    "cid": 439174,
+    "parent_smiles": "CC(=O)N[C@H]1C(O)O[C@H](CO)[C@@H](O)[C@@H]1O",
+    "Live": 0.7142857142857117,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.7142857142857117
+    ],
+    "Live_treated_counts": [
+      33
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.47507015
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": -11.165048543689327,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -11.165048543689327
+    ],
+    "UV_treated_counts": [
+      36
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.304058427
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "naltrexone hcl",
+    "cid": 5485201,
+    "parent_smiles": "O=C1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5c4[C@@]2(CCN3CC2CC2)[C@H]1O5",
+    "Live": 2.0979020979020824,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.0979020979020824
+    ],
+    "Live_treated_counts": [
+      45
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.501170654
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -15.111111111111109,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -15.111111111111109
+    ],
+    "UV_treated_counts": [
+      42
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.192854957
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "nebivolol",
+    "cid": 71301,
+    "parent_smiles": "OC(CNCC(O)C1CCc2cc(F)ccc2O1)C1CCc2cc(F)ccc2O1",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      93
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.856727464
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": -7.623318385650224,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -7.623318385650224
+    ],
+    "UV_treated_counts": [
+      35
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.507605481
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "nemiralisib",
+    "cid": 49784002,
+    "parent_smiles": "CC(C)N1CCN(Cc2cnc(-c3cc(-c4cccc5[nH]ccc45)cc4[nH]ncc34)o2)CC1",
+    "Live": -0.6802721088435382,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6802721088435382
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      131
+    ],
+    "Live_published_p": [
+      0.922193184
+    ],
+    "Live_dates": [
+      "2024-03-01"
+    ],
+    "UV": -31.70731707317074,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -31.70731707317074
+    ],
+    "UV_treated_counts": [
+      27
+    ],
+    "UV_control_counts": [
+      102
+    ],
+    "UV_published_p": [
+      0.007284278
+    ],
+    "UV_dates": [
+      "2024-03-01"
+    ]
+  },
+  {
+    "name": "niacin",
+    "cid": 938,
+    "parent_smiles": "O=C(O)c1cccnc1",
+    "Live": 0.6451612903225712,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6451612903225712
+    ],
+    "Live_treated_counts": [
+      40
+    ],
+    "Live_control_counts": [
+      84
+    ],
+    "Live_published_p": [
+      0.975626775
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": 1.7391304347825987,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      1.7391304347825987
+    ],
+    "UV_treated_counts": [
+      43
+    ],
+    "UV_control_counts": [
+      109
+    ],
+    "UV_published_p": [
+      0.923471981
+    ],
+    "UV_dates": [
+      "2023-10-26"
+    ]
+  },
+  {
+    "name": "nicotinamide mononucleotide",
+    "cid": 14180,
+    "parent_smiles": "NC(=O)c1ccc[n+]([C@@H]2O[C@H](COP(=O)([O-])O)[C@@H](O)[C@H]2O)c1",
+    "Live": -8.609271523178796,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -8.609271523178796
+    ],
+    "Live_treated_counts": [
+      70
+    ],
+    "Live_control_counts": [
+      92
+    ],
+    "Live_published_p": [
+      0.057290604
+    ],
+    "Live_dates": [
+      "2023-10-20"
+    ],
+    "UV": 9.80392156862746,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      9.80392156862746
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      89
+    ],
+    "UV_published_p": [
+      0.13582367
+    ],
+    "UV_dates": [
+      "2023-10-20"
+    ]
+  },
+  {
+    "name": "nitenpyram",
+    "cid": 3034287,
+    "parent_smiles": "CCN(Cc1ccc(Cl)nc1)/C(=C/[N+](=O)[O-])NC",
+    "Live": -9.090909090909093,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -9.090909090909093
+    ],
+    "Live_treated_counts": [
+      64
+    ],
+    "Live_control_counts": [
+      78
+    ],
+    "Live_published_p": [
+      0.018853901
+    ],
+    "Live_dates": [
+      "2023-11-17"
+    ],
+    "UV": -2.659574468085102,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.659574468085102
+    ],
+    "UV_treated_counts": [
+      48
+    ],
+    "UV_control_counts": [
+      83
+    ],
+    "UV_published_p": [
+      0.426448272
+    ],
+    "UV_dates": [
+      "2023-11-17"
+    ]
+  },
+  {
+    "name": "nitroflurbiprofen",
+    "cid": 119387,
+    "parent_smiles": "CC(C(=O)OCCCCO[N+](=O)[O-])c1ccc(-c2ccccc2)c(F)c1",
+    "Live": 3.424657534246567,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      3.424657534246567
+    ],
+    "Live_treated_counts": [
+      67
+    ],
+    "Live_control_counts": [
+      55
+    ],
+    "Live_published_p": [
+      0.47972899
+    ],
+    "Live_dates": [
+      "2024-02-09"
+    ],
+    "UV": -1.3244894543019803,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      5.603448275862077,
+      -8.252427184466038
+    ],
+    "UV_treated_counts": [
+      36,
+      38
+    ],
+    "UV_control_counts": [
+      178,
+      116
+    ],
+    "UV_published_p": [
+      0.246869146,
+      0.973226503
+    ],
+    "UV_dates": [
+      "2023-10-12",
+      "2024-02-09"
+    ]
+  },
+  {
+    "name": "oclacitinib",
+    "cid": 44631938,
+    "parent_smiles": "CNS(=O)(=O)CC1CCC(N(C)c2ncnc3[nH]ccc23)CC1",
+    "Live": 1.3605442176870763,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.3605442176870763
+    ],
+    "Live_treated_counts": [
+      46
+    ],
+    "Live_control_counts": [
+      266
+    ],
+    "Live_published_p": [
+      0.497603752
+    ],
+    "Live_dates": [
+      "2023-12-21"
+    ],
+    "UV": 5.022831050228316,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      5.022831050228316
+    ],
+    "UV_treated_counts": [
+      48
+    ],
+    "UV_control_counts": [
+      205
+    ],
+    "UV_published_p": [
+      0.775752835
+    ],
+    "UV_dates": [
+      "2023-12-21"
+    ]
+  },
+  {
+    "name": "oleuropein",
+    "cid": 5281544,
+    "parent_smiles": "C/C=C1/[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)OC=C(C(=O)OC)[C@H]1CC(=O)OCCc1ccc(O)c(O)c1",
+    "Live": 5.557694776023619,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      13.83647798742138,
+      -2.7210884353741416
+    ],
+    "Live_treated_counts": [
+      41,
+      48
+    ],
+    "Live_control_counts": [
+      263,
+      96
+    ],
+    "Live_published_p": [
+      0.018133436,
+      0.182508697
+    ],
+    "Live_dates": [
+      "2024-01-11",
+      "2024-02-23"
+    ],
+    "UV": 2.0746887966804906,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      2.0746887966804906
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      173
+    ],
+    "UV_published_p": [
+      0.570800797
+    ],
+    "UV_dates": [
+      "2023-07-27"
+    ]
+  },
+  {
+    "name": "osthole",
+    "cid": 10228,
+    "parent_smiles": "COc1ccc2ccc(=O)oc2c1CC=C(C)C",
+    "Live": -6.2937062937062915,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.2937062937062915
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.007074195
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": 6.666666666666665,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      6.666666666666665
+    ],
+    "UV_treated_counts": [
+      30
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.321585194
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "oxfendazole",
+    "cid": 40854,
+    "parent_smiles": "COC(=O)Nc1nc2ccc(S(=O)c3ccccc3)cc2[nH]1",
+    "Live": -4.545454545454552,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.545454545454552
+    ],
+    "Live_treated_counts": [
+      59
+    ],
+    "Live_control_counts": [
+      113
+    ],
+    "Live_published_p": [
+      0.025093274
+    ],
+    "Live_dates": [
+      "2023-11-16"
+    ],
+    "UV": -26.728110599078335,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -26.728110599078335
+    ],
+    "UV_treated_counts": [
+      63
+    ],
+    "UV_control_counts": [
+      65
+    ],
+    "UV_published_p": [
+      1.56e-05
+    ],
+    "UV_dates": [
+      "2023-11-16"
+    ]
+  },
+  {
+    "name": "phenylbutazone",
+    "cid": 4781,
+    "parent_smiles": "CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O",
+    "Live": 4.081632653061229,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      4.081632653061229
+    ],
+    "Live_treated_counts": [
+      69
+    ],
+    "Live_control_counts": [
+      169
+    ],
+    "Live_published_p": [
+      0.208345916
+    ],
+    "Live_dates": [
+      "2023-11-30"
+    ],
+    "UV": -0.7144735688612238,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      8.196721311475418,
+      -9.625668449197866
+    ],
+    "UV_treated_counts": [
+      44,
+      55
+    ],
+    "UV_control_counts": [
+      307,
+      106
+    ],
+    "UV_published_p": [
+      0.31761597,
+      0.290889914
+    ],
+    "UV_dates": [
+      "2023-05-28",
+      "2023-11-30"
+    ]
+  },
+  {
+    "name": "phloroglucinol",
+    "cid": 359,
+    "parent_smiles": "Oc1cc(O)cc(O)c1",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      51
+    ],
+    "Live_control_counts": [
+      291
+    ],
+    "Live_published_p": [
+      0.620897543
+    ],
+    "Live_dates": [
+      "2024-02-08"
+    ],
+    "UV": 4.672897196261672,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      4.672897196261672
+    ],
+    "UV_treated_counts": [
+      47
+    ],
+    "UV_control_counts": [
+      242
+    ],
+    "UV_published_p": [
+      0.205135917
+    ],
+    "UV_dates": [
+      "2024-02-08"
+    ]
+  },
+  {
+    "name": "pi-103",
+    "cid": 9884685,
+    "parent_smiles": "Oc1cccc(-c2nc(N3CCOCC3)c3oc4ncccc4c3n2)c1",
+    "Live": -6.040268456375841,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.040268456375841
+    ],
+    "Live_treated_counts": [
+      66
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.030521401
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": -27.27272727272727,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -27.27272727272727
+    ],
+    "UV_treated_counts": [
+      24
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.000591923
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "pictilisib",
+    "cid": 17755052,
+    "parent_smiles": "CS(=O)(=O)N1CCN(Cc2cc3nc(-c4cccc5[nH]ncc45)nc(N4CCOCC4)c3s2)CC1",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      80
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.538837015
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": -17.171717171717184,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -17.171717171717184
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.027621071
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "pioglitazone hydrochloride",
+    "cid": 60560,
+    "parent_smiles": "CCc1ccc(CCOc2ccc(CC3SC(=O)NC3=O)cc2)nc1",
+    "Live": 6.756756756756754,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      6.756756756756754
+    ],
+    "Live_treated_counts": [
+      23
+    ],
+    "Live_control_counts": [
+      43
+    ],
+    "Live_published_p": [
+      0.653137806
+    ],
+    "Live_dates": [
+      "2023-08-03"
+    ],
+    "UV": 13.541192291192298,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      20.463320463320468,
+      9.583333333333343,
+      10.576923076923084
+    ],
+    "UV_treated_counts": [
+      54,
+      48,
+      40
+    ],
+    "UV_control_counts": [
+      195,
+      36,
+      43
+    ],
+    "UV_published_p": [
+      0.001522472,
+      0.152833319,
+      0.489261454
+    ],
+    "UV_dates": [
+      "2023-06-04",
+      "2023-08-03",
+      "2023-08-10"
+    ]
+  },
+  {
+    "name": "pirlindole",
+    "cid": 68802,
+    "parent_smiles": "Cc1ccc2c(c1)c1c3n2CCNC3CCC1",
+    "Live": -3.424657534246578,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.424657534246578
+    ],
+    "Live_treated_counts": [
+      56
+    ],
+    "Live_control_counts": [
+      280
+    ],
+    "Live_published_p": [
+      0.438537541
+    ],
+    "Live_dates": [
+      "2023-12-14"
+    ],
+    "UV": 0.5445899289948578,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      12.558139534883717,
+      -14.28571428571428,
+      3.3613445378151363
+    ],
+    "UV_treated_counts": [
+      47,
+      38,
+      37
+    ],
+    "UV_control_counts": [
+      142,
+      211,
+      142
+    ],
+    "UV_published_p": [
+      0.017265432,
+      0.008944684,
+      0.253902633
+    ],
+    "UV_dates": [
+      "2023-12-14",
+      "2024-01-18",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "prednisolone",
+    "cid": 5755,
+    "parent_smiles": "C[C@]12C=CC(=O)C=C1CC[C@@H]1[C@@H]2[C@@H](O)C[C@@]2(C)[C@H]1CC[C@]2(O)C(=O)CO",
+    "Live": -3.40601994222346,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      -5.442176870748295,
+      -1.3698630136986245
+    ],
+    "Live_treated_counts": [
+      59,
+      116
+    ],
+    "Live_control_counts": [
+      169,
+      114
+    ],
+    "Live_published_p": [
+      0.047021643,
+      0.800650666
+    ],
+    "Live_dates": [
+      "2023-11-30",
+      "2023-12-01"
+    ],
+    "UV": -4.527727715898012,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      -10.160427807486627,
+      1.104972375690605
+    ],
+    "UV_treated_counts": [
+      43,
+      49
+    ],
+    "UV_control_counts": [
+      106,
+      42
+    ],
+    "UV_published_p": [
+      0.489557013,
+      0.27306966
+    ],
+    "UV_dates": [
+      "2023-11-30",
+      "2023-12-01"
+    ]
+  },
+  {
+    "name": "prednisone",
+    "cid": 5865,
+    "parent_smiles": "C[C@]12C=CC(=O)C=C1CC[C@@H]1[C@@H]2C(=O)C[C@@]2(C)[C@H]1CC[C@]2(O)C(=O)CO",
+    "Live": -2.7972027972028024,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.7972027972028024
+    ],
+    "Live_treated_counts": [
+      38
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.712722172
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -13.33333333333333,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -13.33333333333333
+    ],
+    "UV_treated_counts": [
+      39
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.354328776
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "prifinium bromide",
+    "cid": 20749,
+    "parent_smiles": "CC[N+]1(CC)CCC(=C(c2ccccc2)c2ccccc2)C1C",
+    "Live": 2.0408163265306145,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.0408163265306145
+    ],
+    "Live_treated_counts": [
+      52
+    ],
+    "Live_control_counts": [
+      266
+    ],
+    "Live_published_p": [
+      0.368803805
+    ],
+    "Live_dates": [
+      "2023-12-21"
+    ],
+    "UV": 10.045662100456632,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      10.045662100456632
+    ],
+    "UV_treated_counts": [
+      42
+    ],
+    "UV_control_counts": [
+      205
+    ],
+    "UV_published_p": [
+      0.358709839
+    ],
+    "UV_dates": [
+      "2023-12-21"
+    ]
+  },
+  {
+    "name": "promethazine hcl",
+    "cid": 6014,
+    "parent_smiles": "CC(CN1c2ccccc2Sc2ccccc21)N(C)C",
+    "Live": -3.0303030303030276,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.0303030303030276
+    ],
+    "Live_treated_counts": [
+      57
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.046456326
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": -10.313901345291487,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -10.313901345291487
+    ],
+    "UV_treated_counts": [
+      47
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.621643374
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "propentofylline",
+    "cid": 4938,
+    "parent_smiles": "CCCn1cnc2c1c(=O)n(CCCCC(C)=O)c(=O)n2C",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      59
+    ],
+    "Live_control_counts": [
+      291
+    ],
+    "Live_published_p": [
+      0.998849759
+    ],
+    "Live_dates": [
+      "2024-02-08"
+    ],
+    "UV": -0.4672897196261627,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -0.4672897196261627
+    ],
+    "UV_treated_counts": [
+      39
+    ],
+    "UV_control_counts": [
+      242
+    ],
+    "UV_published_p": [
+      0.072506076
+    ],
+    "UV_dates": [
+      "2024-02-08"
+    ]
+  },
+  {
+    "name": "propofol",
+    "cid": 4943,
+    "parent_smiles": "CC(C)c1cccc(C(C)C)c1O",
+    "Live": -3.2467532467532423,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.2467532467532423
+    ],
+    "Live_treated_counts": [
+      77
+    ],
+    "Live_control_counts": [
+      113
+    ],
+    "Live_published_p": [
+      0.599371597
+    ],
+    "Live_dates": [
+      "2023-11-16"
+    ],
+    "UV": 14.285714285714302,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      14.285714285714302
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      65
+    ],
+    "UV_published_p": [
+      0.065016476
+    ],
+    "UV_dates": [
+      "2023-11-16"
+    ]
+  },
+  {
+    "name": "pterostilbene",
+    "cid": 5281727,
+    "parent_smiles": "COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1",
+    "Live": -0.6849315068493178,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6849315068493178
+    ],
+    "Live_treated_counts": [
+      81
+    ],
+    "Live_control_counts": [
+      208
+    ],
+    "Live_published_p": [
+      0.107890343
+    ],
+    "Live_dates": [
+      "2024-02-01"
+    ],
+    "UV": 13.08411214953271,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      13.08411214953271
+    ],
+    "UV_treated_counts": [
+      43
+    ],
+    "UV_control_counts": [
+      141
+    ],
+    "UV_published_p": [
+      0.050758685
+    ],
+    "UV_dates": [
+      "2024-02-01"
+    ]
+  },
+  {
+    "name": "quercetin",
+    "cid": 5280343,
+    "parent_smiles": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+    "Live": 2.857142857142869,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.857142857142869
+    ],
+    "Live_treated_counts": [
+      50
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.659653076
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": 6.981470866608227,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      4.721030042918439,
+      23.78640776699028,
+      -7.5630252100840405
+    ],
+    "UV_treated_counts": [
+      39,
+      46,
+      44
+    ],
+    "UV_control_counts": [
+      220,
+      120,
+      142
+    ],
+    "UV_published_p": [
+      0.058018749,
+      0.001498525,
+      0.377172602
+    ],
+    "UV_dates": [
+      "2023-08-17",
+      "2024-01-19",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "ramipril",
+    "cid": 5362129,
+    "parent_smiles": "CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1[C@H](C(=O)O)C[C@@H]2CCC[C@@H]21",
+    "Live": -0.6849315068493178,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6849315068493178
+    ],
+    "Live_treated_counts": [
+      112
+    ],
+    "Live_control_counts": [
+      114
+    ],
+    "Live_published_p": [
+      0.699483703
+    ],
+    "Live_dates": [
+      "2023-12-01"
+    ],
+    "UV": 7.335306248680173,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      26.51933701657456,
+      -8.294930875576046,
+      3.7815126050420034
+    ],
+    "UV_treated_counts": [
+      63,
+      43,
+      31
+    ],
+    "UV_control_counts": [
+      42,
+      211,
+      142
+    ],
+    "UV_published_p": [
+      0.014145351,
+      0.327497238,
+      0.774300486
+    ],
+    "UV_dates": [
+      "2023-12-01",
+      "2024-01-18",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "rasagiline",
+    "cid": 3052776,
+    "parent_smiles": "C#CCN[C@@H]1CCc2ccccc21",
+    "Live": -2.0408163265306034,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.0408163265306034
+    ],
+    "Live_treated_counts": [
+      63
+    ],
+    "Live_control_counts": [
+      254
+    ],
+    "Live_published_p": [
+      0.933270726
+    ],
+    "Live_dates": [
+      "2023-10-05"
+    ],
+    "UV": 2.2364996746909616,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      1.8867924528301883,
+      2.586206896551735
+    ],
+    "UV_treated_counts": [
+      65,
+      38
+    ],
+    "UV_control_counts": [
+      181,
+      178
+    ],
+    "UV_published_p": [
+      0.200926535,
+      0.206392783
+    ],
+    "UV_dates": [
+      "2023-10-05",
+      "2023-10-12"
+    ]
+  },
+  {
+    "name": "rosmarinic acid",
+    "cid": 5281792,
+    "parent_smiles": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)O",
+    "Live": -2.0134228187919545,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.0134228187919545
+    ],
+    "Live_treated_counts": [
+      55
+    ],
+    "Live_control_counts": [
+      343
+    ],
+    "Live_published_p": [
+      0.427887288
+    ],
+    "Live_dates": [
+      "2024-02-02"
+    ],
+    "UV": 6.330574566289987,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      15.573770491803284,
+      -2.912621359223311
+    ],
+    "UV_treated_counts": [
+      53,
+      46
+    ],
+    "UV_control_counts": [
+      307,
+      116
+    ],
+    "UV_published_p": [
+      0.024485463,
+      0.926176442
+    ],
+    "UV_dates": [
+      "2023-05-28",
+      "2024-02-09"
+    ]
+  },
+  {
+    "name": "rosuvastatin",
+    "cid": 446157,
+    "parent_smiles": "CC(C)c1nc(N(C)S(C)(=O)=O)nc(-c2ccc(F)cc2)c1/C=C/[C@@H](O)C[C@@H](O)CC(=O)O",
+    "Live": -2.0270270270270285,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.0270270270270285
+    ],
+    "Live_treated_counts": [
+      70
+    ],
+    "Live_control_counts": [
+      194
+    ],
+    "Live_published_p": [
+      0.706473189
+    ],
+    "Live_dates": [
+      "2023-11-09"
+    ],
+    "UV": -3.809523809523818,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -3.809523809523818
+    ],
+    "UV_treated_counts": [
+      48
+    ],
+    "UV_control_counts": [
+      151
+    ],
+    "UV_published_p": [
+      0.648854201
+    ],
+    "UV_dates": [
+      "2023-11-09"
+    ]
+  },
+  {
+    "name": "safinamide",
+    "cid": 131682,
+    "parent_smiles": "C[C@H](NCc1ccc(OCc2cccc(F)c2)cc1)C(N)=O",
+    "Live": -1.7006802721088454,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      -3.401360544217691,
+      0.0
+    ],
+    "Live_treated_counts": [
+      54,
+      58
+    ],
+    "Live_control_counts": [
+      254,
+      202
+    ],
+    "Live_published_p": [
+      0.695614673,
+      0.911528757
+    ],
+    "Live_dates": [
+      "2023-10-05",
+      "2023-10-19"
+    ],
+    "UV": 5.832456069317349,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      10.377358490566024,
+      1.2875536480686733
+    ],
+    "UV_treated_counts": [
+      44,
+      46
+    ],
+    "UV_control_counts": [
+      181,
+      178
+    ],
+    "UV_published_p": [
+      0.312366744,
+      0.606443959
+    ],
+    "UV_dates": [
+      "2023-10-05",
+      "2023-10-19"
+    ]
+  },
+  {
+    "name": "samotolisib",
+    "cid": 57519748,
+    "parent_smiles": "CO[C@@H](C)Cn1c(=O)n(C)c2cnc3ccc(-c4cncc(C(C)(C)O)c4)cc3c21",
+    "Live": 0.7031576729999545,
+    "Live_trials": 3,
+    "Live_trial_effects": [
+      4.794520547945202,
+      -1.3245033112582738,
+      -1.3605442176870652
+    ],
+    "Live_treated_counts": [
+      113,
+      85,
+      101
+    ],
+    "Live_control_counts": [
+      280,
+      296,
+      96
+    ],
+    "Live_published_p": [
+      0.009239404,
+      0.419049777,
+      0.59024624
+    ],
+    "Live_dates": [
+      "2023-12-14",
+      "2024-01-18",
+      "2024-02-23"
+    ],
+    "UV": 0.46511627906977715,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.46511627906977715
+    ],
+    "UV_treated_counts": [
+      44
+    ],
+    "UV_control_counts": [
+      142
+    ],
+    "UV_published_p": [
+      0.28627425
+    ],
+    "UV_dates": [
+      "2023-12-14"
+    ]
+  },
+  {
+    "name": "scopolamine butylbromide",
+    "cid": 6852391,
+    "parent_smiles": "CCCC[N+]1(C)[C@@H]2CC(OC(=O)[C@H](CO)c3ccccc3)C[C@H]1[C@@H]1O[C@@H]12",
+    "Live": -4.195804195804209,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.195804195804209
+    ],
+    "Live_treated_counts": [
+      53
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.131218799
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -2.2222222222222254,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.2222222222222254
+    ],
+    "UV_treated_counts": [
+      54
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.468050071
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "selegiline",
+    "cid": 26757,
+    "parent_smiles": "C#CCN(C)[C@H](C)Cc1ccccc1",
+    "Live": -0.8989974314359106,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      -2.4691358024691246,
+      0.6711409395973034
+    ],
+    "Live_treated_counts": [
+      38,
+      60
+    ],
+    "Live_control_counts": [
+      46,
+      105
+    ],
+    "Live_published_p": [
+      0.262740173,
+      0.703375649
+    ],
+    "Live_dates": [
+      "2023-08-24",
+      "2023-11-16"
+    ],
+    "UV": -9.251101321585898,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -9.251101321585898
+    ],
+    "UV_treated_counts": [
+      46
+    ],
+    "UV_control_counts": [
+      52
+    ],
+    "UV_published_p": [
+      0.06848674
+    ],
+    "UV_dates": [
+      "2023-03-09"
+    ]
+  },
+  {
+    "name": "seletalisib",
+    "cid": 56928390,
+    "parent_smiles": "[O-][n+]1cccc(-c2nc3c(Cl)cccc3cc2[C@@H](Nc2ncnc3cccnc23)C(F)(F)F)c1",
+    "Live": -1.3605442176870652,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.3605442176870652
+    ],
+    "Live_treated_counts": [
+      60
+    ],
+    "Live_control_counts": [
+      131
+    ],
+    "Live_published_p": [
+      0.2359582
+    ],
+    "Live_dates": [
+      "2024-03-01"
+    ],
+    "UV": -4.471544715447163,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -4.471544715447163
+    ],
+    "UV_treated_counts": [
+      24
+    ],
+    "UV_control_counts": [
+      102
+    ],
+    "UV_published_p": [
+      0.77265299
+    ],
+    "UV_dates": [
+      "2024-03-01"
+    ]
+  },
+  {
+    "name": "serabelisib",
+    "cid": 70798655,
+    "parent_smiles": "Nc1nc2cc(-c3ccc4ncc(C(=O)N5CCOCC5)n4c3)ccc2o1",
+    "Live": -3.401360544217691,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.401360544217691
+    ],
+    "Live_treated_counts": [
+      39
+    ],
+    "Live_control_counts": [
+      131
+    ],
+    "Live_published_p": [
+      0.213441532
+    ],
+    "Live_dates": [
+      "2024-03-01"
+    ],
+    "UV": -2.4390243902439046,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.4390243902439046
+    ],
+    "UV_treated_counts": [
+      40
+    ],
+    "UV_control_counts": [
+      102
+    ],
+    "UV_published_p": [
+      0.686471427
+    ],
+    "UV_dates": [
+      "2024-03-01"
+    ]
+  },
+  {
+    "name": "sildenafil",
+    "cid": 135398744,
+    "parent_smiles": "CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12",
+    "Live": 4.697986577181212,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      4.697986577181212
+    ],
+    "Live_treated_counts": [
+      52
+    ],
+    "Live_control_counts": [
+      255
+    ],
+    "Live_published_p": [
+      0.260935914
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": 7.870370370370372,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      7.870370370370372
+    ],
+    "UV_treated_counts": [
+      51
+    ],
+    "UV_control_counts": [
+      180
+    ],
+    "UV_published_p": [
+      0.510766613
+    ],
+    "UV_dates": [
+      "2023-10-27"
+    ]
+  },
+  {
+    "name": "sodium 4-phenylbutyrate",
+    "cid": 5258,
+    "parent_smiles": "O=C(O)CCCc1ccccc1",
+    "Live": -0.02631578947367985,
+    "Live_trials": 2,
+    "Live_trial_effects": [
+      3.9473684210526327,
+      -3.9999999999999925
+    ],
+    "Live_treated_counts": [
+      55,
+      49
+    ],
+    "Live_control_counts": [
+      64,
+      288
+    ],
+    "Live_published_p": [
+      0.660404974,
+      0.443224815
+    ],
+    "Live_dates": [
+      "2023-08-17",
+      "2024-03-01"
+    ],
+    "UV": 8.830961221122113,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      6.770833333333348,
+      10.89108910891088
+    ],
+    "UV_treated_counts": [
+      54,
+      29
+    ],
+    "UV_control_counts": [
+      40,
+      71
+    ],
+    "UV_published_p": [
+      0.925138333,
+      0.653211556
+    ],
+    "UV_dates": [
+      "2023-08-17",
+      "2024-03-01"
+    ]
+  },
+  {
+    "name": "sodium butyrate",
+    "cid": 5222465,
+    "parent_smiles": "CCCC(=O)O",
+    "Live": 1.4285714285714235,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      1.4285714285714235
+    ],
+    "Live_treated_counts": [
+      44
+    ],
+    "Live_control_counts": [
+      135
+    ],
+    "Live_published_p": [
+      0.349383185
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -11.926605504587162,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -11.926605504587162
+    ],
+    "UV_treated_counts": [
+      51
+    ],
+    "UV_control_counts": [
+      95
+    ],
+    "UV_published_p": [
+      0.605373804
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "sonolisib",
+    "cid": 9849735,
+    "parent_smiles": "C=CCN(/C=C1/C(=O)O[C@H](COC)[C@@]2(C)C1=C(O)C(=O)C1=C2[C@H](OC(C)=O)C[C@]2(C)C(=O)CC[C@@H]12)CC=C",
+    "Live": -4.026845637583887,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -4.026845637583887
+    ],
+    "Live_treated_counts": [
+      58
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.339526537
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": -1.5151515151515138,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -1.5151515151515138
+    ],
+    "UV_treated_counts": [
+      29
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.445967911
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "spironolactone",
+    "cid": 5833,
+    "parent_smiles": "CC(=O)S[C@@H]1CC2=CC(=O)CC[C@]2(C)[C@H]2CC[C@@]3(C)[C@@H](CC[C@@]34CCC(=O)O4)[C@H]12",
+    "Live": -1.3986013986014068,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.3986013986014068
+    ],
+    "Live_treated_counts": [
+      43
+    ],
+    "Live_control_counts": [
+      78
+    ],
+    "Live_published_p": [
+      0.581255766
+    ],
+    "Live_dates": [
+      "2023-11-17"
+    ],
+    "UV": 0.5319148936170137,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.5319148936170137
+    ],
+    "UV_treated_counts": [
+      48
+    ],
+    "UV_control_counts": [
+      83
+    ],
+    "UV_published_p": [
+      0.688981762
+    ],
+    "UV_dates": [
+      "2023-11-17"
+    ]
+  },
+  {
+    "name": "srt 2104",
+    "cid": 25108829,
+    "parent_smiles": "Cc1nc(-c2cccnc2)sc1C(=O)Nc1ccccc1-c1cn2c(CN3CCOCC3)csc2n1",
+    "Live": -3.289473684210531,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.289473684210531
+    ],
+    "Live_treated_counts": [
+      46
+    ],
+    "Live_control_counts": [
+      106
+    ],
+    "Live_published_p": [
+      0.197441698
+    ],
+    "Live_dates": [
+      "2024-03-08"
+    ],
+    "UV": 11.16071428571428,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      11.16071428571428
+    ],
+    "UV_treated_counts": [
+      23
+    ],
+    "UV_control_counts": [
+      49
+    ],
+    "UV_published_p": [
+      0.235012215
+    ],
+    "UV_dates": [
+      "2024-03-08"
+    ]
+  },
+  {
+    "name": "sulfabrom",
+    "cid": 8310,
+    "parent_smiles": "Cc1nc(NS(=O)(=O)c2ccc(N)cc2)nc(C)c1Br",
+    "Live": -1.3071895424836666,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.3071895424836666
+    ],
+    "Live_treated_counts": [
+      58
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.944307502
+    ],
+    "Live_dates": [
+      "2023-10-26"
+    ],
+    "UV": 1.4920484322761383,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      12.5,
+      -0.4608294930875445,
+      -7.5630252100840405
+    ],
+    "UV_treated_counts": [
+      40,
+      39,
+      30
+    ],
+    "UV_control_counts": [
+      91,
+      211,
+      142
+    ],
+    "UV_published_p": [
+      0.020312723,
+      0.573279121,
+      0.376525796
+    ],
+    "UV_dates": [
+      "2023-10-26",
+      "2024-01-18",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "sulfadimethoxine",
+    "cid": 5323,
+    "parent_smiles": "COc1cc(NS(=O)(=O)c2ccc(N)cc2)nc(OC)n1",
+    "Live": 3.369327784157324,
+    "Live_trials": 3,
+    "Live_trial_effects": [
+      10.07194244604317,
+      -1.3245033112582738,
+      1.3605442176870763
+    ],
+    "Live_treated_counts": [
+      86,
+      36,
+      44
+    ],
+    "Live_control_counts": [
+      41,
+      296,
+      96
+    ],
+    "Live_published_p": [
+      0.037400136,
+      0.578585743,
+      0.969111417
+    ],
+    "Live_dates": [
+      "2023-10-19",
+      "2024-01-18",
+      "2024-02-23"
+    ],
+    "UV": 0.0,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.0
+    ],
+    "UV_treated_counts": [
+      54
+    ],
+    "UV_control_counts": [
+      59
+    ],
+    "UV_published_p": [
+      0.449074379
+    ],
+    "UV_dates": [
+      "2023-10-19"
+    ]
+  },
+  {
+    "name": "sulfamerazine",
+    "cid": 5325,
+    "parent_smiles": "Cc1ccnc(NS(=O)(=O)c2ccc(N)cc2)n1",
+    "Live": -0.649350649350644,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.649350649350644
+    ],
+    "Live_treated_counts": [
+      67
+    ],
+    "Live_control_counts": [
+      113
+    ],
+    "Live_published_p": [
+      0.73890722
+    ],
+    "Live_dates": [
+      "2023-11-16"
+    ],
+    "UV": -1.1249661154784505,
+    "UV_trials": 3,
+    "UV_trial_effects": [
+      24.884792626728114,
+      -5.990783410138256,
+      -22.26890756302521
+    ],
+    "UV_treated_counts": [
+      29,
+      31,
+      28
+    ],
+    "UV_control_counts": [
+      65,
+      211,
+      142
+    ],
+    "UV_published_p": [
+      0.004061288,
+      0.629138525,
+      0.029287938
+    ],
+    "UV_dates": [
+      "2023-11-16",
+      "2024-01-18",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "sulfapyridine",
+    "cid": 5336,
+    "parent_smiles": "Nc1ccc(S(=O)(=O)Nc2ccccn2)cc1",
+    "Live": 3.378378378378377,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      3.378378378378377
+    ],
+    "Live_treated_counts": [
+      79
+    ],
+    "Live_control_counts": [
+      74
+    ],
+    "Live_published_p": [
+      0.094054358
+    ],
+    "Live_dates": [
+      "2024-01-25"
+    ],
+    "UV": -4.787234042553202,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -4.787234042553202
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      233
+    ],
+    "UV_published_p": [
+      0.529544366
+    ],
+    "UV_dates": [
+      "2024-01-25"
+    ]
+  },
+  {
+    "name": "tadalafil",
+    "cid": 110635,
+    "parent_smiles": "CN1CC(=O)N2[C@H](c3ccc4c(c3)OCO4)c3[nH]c4ccccc4c3C[C@@H]2C1=O",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      68
+    ],
+    "Live_control_counts": [
+      255
+    ],
+    "Live_published_p": [
+      0.90786684
+    ],
+    "Live_dates": [
+      "2023-10-27"
+    ],
+    "UV": 9.860333022097711,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      8.79629629629628,
+      10.924369747899142
+    ],
+    "UV_treated_counts": [
+      55,
+      42
+    ],
+    "UV_control_counts": [
+      180,
+      142
+    ],
+    "UV_published_p": [
+      0.014839087,
+      0.008506422
+    ],
+    "UV_dates": [
+      "2023-10-27",
+      "2024-02-23"
+    ]
+  },
+  {
+    "name": "taurine",
+    "cid": 1123,
+    "parent_smiles": "NCCS(=O)(=O)O",
+    "Live": -3.9735099337748325,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.9735099337748325
+    ],
+    "Live_treated_counts": [
+      72
+    ],
+    "Live_control_counts": [
+      92
+    ],
+    "Live_published_p": [
+      0.520420209
+    ],
+    "Live_dates": [
+      "2023-10-20"
+    ],
+    "UV": 0.0,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      0.0
+    ],
+    "UV_treated_counts": [
+      38
+    ],
+    "UV_control_counts": [
+      89
+    ],
+    "UV_published_p": [
+      0.697657855
+    ],
+    "UV_dates": [
+      "2023-10-20"
+    ]
+  },
+  {
+    "name": "tenalisib",
+    "cid": 86291103,
+    "parent_smiles": "CC[C@H](Nc1ncnc2nc[nH]c12)c1oc2ccccc2c(=O)c1-c1cccc(F)c1",
+    "Live": -5.479452054794509,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -5.479452054794509
+    ],
+    "Live_treated_counts": [
+      58
+    ],
+    "Live_control_counts": [
+      280
+    ],
+    "Live_published_p": [
+      0.078053027
+    ],
+    "Live_dates": [
+      "2023-12-14"
+    ],
+    "UV": 6.976744186046502,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      6.976744186046502
+    ],
+    "UV_treated_counts": [
+      40
+    ],
+    "UV_control_counts": [
+      142
+    ],
+    "UV_published_p": [
+      0.063907289
+    ],
+    "UV_dates": [
+      "2023-12-14"
+    ]
+  },
+  {
+    "name": "tepoxalin",
+    "cid": 59757,
+    "parent_smiles": "COc1ccc(-n2nc(CCC(=O)N(C)O)cc2-c2ccc(Cl)cc2)cc1",
+    "Live": -1.34228187919464,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -1.34228187919464
+    ],
+    "Live_treated_counts": [
+      90
+    ],
+    "Live_control_counts": [
+      103
+    ],
+    "Live_published_p": [
+      0.551928794
+    ],
+    "Live_dates": [
+      "2023-10-20"
+    ],
+    "UV": -1.0101010101010055,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -1.0101010101010055
+    ],
+    "UV_treated_counts": [
+      42
+    ],
+    "UV_control_counts": [
+      82
+    ],
+    "UV_published_p": [
+      0.302381796
+    ],
+    "UV_dates": [
+      "2023-10-20"
+    ]
+  },
+  {
+    "name": "tg100-115",
+    "cid": 10427712,
+    "parent_smiles": "Nc1nc(N)c2nc(-c3cccc(O)c3)c(-c3cccc(O)c3)nc2n1",
+    "Live": 2.0134228187919323,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      2.0134228187919323
+    ],
+    "Live_treated_counts": [
+      60
+    ],
+    "Live_control_counts": [
+      302
+    ],
+    "Live_published_p": [
+      0.835489843
+    ],
+    "Live_dates": [
+      "2024-02-22"
+    ],
+    "UV": -13.636363636363635,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -13.636363636363635
+    ],
+    "UV_treated_counts": [
+      46
+    ],
+    "UV_control_counts": [
+      161
+    ],
+    "UV_published_p": [
+      0.436849915
+    ],
+    "UV_dates": [
+      "2024-02-22"
+    ]
+  },
+  {
+    "name": "theophylline",
+    "cid": 2153,
+    "parent_smiles": "Cn1c(=O)c2[nH]cnc2n(C)c1=O",
+    "Live": -3.401360544217691,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -3.401360544217691
+    ],
+    "Live_treated_counts": [
+      34
+    ],
+    "Live_control_counts": [
+      169
+    ],
+    "Live_published_p": [
+      0.2476194
+    ],
+    "Live_dates": [
+      "2023-11-30"
+    ],
+    "UV": 18.181818181818187,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      18.181818181818187
+    ],
+    "UV_treated_counts": [
+      19
+    ],
+    "UV_control_counts": [
+      106
+    ],
+    "UV_published_p": [
+      0.388455998
+    ],
+    "UV_dates": [
+      "2023-11-30"
+    ]
+  },
+  {
+    "name": "thymidine",
+    "cid": 5789,
+    "parent_smiles": "Cc1cn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)[nH]c1=O",
+    "Live": 0.7142857142857117,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.7142857142857117
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.75323556
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": 2.9126213592232997,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      2.9126213592232997
+    ],
+    "UV_treated_counts": [
+      41
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.847319015
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "thymoquinone",
+    "cid": 10281,
+    "parent_smiles": "CC1=CC(=O)C(C(C)C)=CC1=O",
+    "Live": -0.6849315068493178,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6849315068493178
+    ],
+    "Live_treated_counts": [
+      59
+    ],
+    "Live_control_counts": [
+      208
+    ],
+    "Live_published_p": [
+      0.303370011
+    ],
+    "Live_dates": [
+      "2024-02-01"
+    ],
+    "UV": 15.201584175013627,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      8.878504672897215,
+      21.52466367713004
+    ],
+    "UV_treated_counts": [
+      45,
+      35
+    ],
+    "UV_control_counts": [
+      141,
+      266
+    ],
+    "UV_published_p": [
+      0.011515356,
+      0.36847188
+    ],
+    "UV_dates": [
+      "2024-02-01",
+      "2024-03-15"
+    ]
+  },
+  {
+    "name": "tolfenamic acid",
+    "cid": 610479,
+    "parent_smiles": "Cc1c(Cl)cccc1Nc1ccccc1C(=O)O",
+    "Live": -8.391608391608397,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -8.391608391608397
+    ],
+    "Live_treated_counts": [
+      39
+    ],
+    "Live_control_counts": [
+      78
+    ],
+    "Live_published_p": [
+      0.01126736
+    ],
+    "Live_dates": [
+      "2023-11-17"
+    ],
+    "UV": 8.51063829787233,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      8.51063829787233
+    ],
+    "UV_treated_counts": [
+      59
+    ],
+    "UV_control_counts": [
+      83
+    ],
+    "UV_published_p": [
+      0.871282223
+    ],
+    "UV_dates": [
+      "2023-11-17"
+    ]
+  },
+  {
+    "name": "torsemide",
+    "cid": 41781,
+    "parent_smiles": "Cc1cccc(Nc2ccncc2S(=O)(=O)NC(=O)NC(C)C)c1",
+    "Live": -6.122448979591832,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.122448979591832
+    ],
+    "Live_treated_counts": [
+      44
+    ],
+    "Live_control_counts": [
+      169
+    ],
+    "Live_published_p": [
+      0.010170909
+    ],
+    "Live_dates": [
+      "2023-11-30"
+    ],
+    "UV": -5.88235294117646,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -5.88235294117646
+    ],
+    "UV_treated_counts": [
+      46
+    ],
+    "UV_control_counts": [
+      106
+    ],
+    "UV_published_p": [
+      0.519587075
+    ],
+    "UV_dates": [
+      "2023-11-30"
+    ]
+  },
+  {
+    "name": "tppu",
+    "cid": 44142782,
+    "parent_smiles": "CCC(=O)N1CCC(NC(=O)Nc2ccc(OC(F)(F)F)cc2)CC1",
+    "Live": 0.0,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.0
+    ],
+    "Live_treated_counts": [
+      59
+    ],
+    "Live_control_counts": [
+      115
+    ],
+    "Live_published_p": [
+      0.936815525
+    ],
+    "Live_dates": [
+      "2024-02-16"
+    ],
+    "UV": 5.150214592274671,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      5.150214592274671
+    ],
+    "UV_treated_counts": [
+      49
+    ],
+    "UV_control_counts": [
+      77
+    ],
+    "UV_published_p": [
+      0.253195194
+    ],
+    "UV_dates": [
+      "2024-02-16"
+    ]
+  },
+  {
+    "name": "trametinib",
+    "cid": 11707110,
+    "parent_smiles": "CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1",
+    "Live": 0.6666666666666599,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      0.6666666666666599
+    ],
+    "Live_treated_counts": [
+      37
+    ],
+    "Live_control_counts": [
+      288
+    ],
+    "Live_published_p": [
+      0.562799956
+    ],
+    "Live_dates": [
+      "2024-03-01"
+    ],
+    "UV": -16.88037198816401,
+    "UV_trials": 2,
+    "UV_trial_effects": [
+      -29.78723404255319,
+      -3.9735099337748325
+    ],
+    "UV_treated_counts": [
+      27,
+      17
+    ],
+    "UV_control_counts": [
+      40,
+      33
+    ],
+    "UV_published_p": [
+      3.35e-05,
+      0.237610381
+    ],
+    "UV_dates": [
+      "2023-03-23",
+      "2023-09-01"
+    ]
+  },
+  {
+    "name": "trandolapril",
+    "cid": 5484727,
+    "parent_smiles": "CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1[C@H](C(=O)O)C[C@H]2CCCC[C@@H]21",
+    "Live": 3.391311467282488,
+    "Live_trials": 3,
+    "Live_trial_effects": [
+      6.164383561643838,
+      2.6490066225165476,
+      1.3605442176870763
+    ],
+    "Live_treated_counts": [
+      67,
+      57,
+      75
+    ],
+    "Live_control_counts": [
+      280,
+      296,
+      96
+    ],
+    "Live_published_p": [
+      0.009518507,
+      0.507334659,
+      0.275732306
+    ],
+    "Live_dates": [
+      "2023-12-14",
+      "2024-01-18",
+      "2024-02-23"
+    ],
+    "UV": -4.1860465116279055,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -4.1860465116279055
+    ],
+    "UV_treated_counts": [
+      50
+    ],
+    "UV_control_counts": [
+      142
+    ],
+    "UV_published_p": [
+      0.525728854
+    ],
+    "UV_dates": [
+      "2023-12-14"
+    ]
+  },
+  {
+    "name": "valproic acid",
+    "cid": 3121,
+    "parent_smiles": "CCCC(CCC)C(=O)O",
+    "Live": 3.8961038961038863,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      3.8961038961038863
+    ],
+    "Live_treated_counts": [
+      44
+    ],
+    "Live_control_counts": [
+      442
+    ],
+    "Live_published_p": [
+      0.255798789
+    ],
+    "Live_dates": [
+      "2024-03-15"
+    ],
+    "UV": 9.865470852017943,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      9.865470852017943
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      266
+    ],
+    "UV_published_p": [
+      0.074417747
+    ],
+    "UV_dates": [
+      "2024-03-15"
+    ]
+  },
+  {
+    "name": "valsartan",
+    "cid": 60846,
+    "parent_smiles": "CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)[C@H](C(=O)O)C(C)C",
+    "Live": -6.2937062937062915,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -6.2937062937062915
+    ],
+    "Live_treated_counts": [
+      44
+    ],
+    "Live_control_counts": [
+      150
+    ],
+    "Live_published_p": [
+      0.126152273
+    ],
+    "Live_dates": [
+      "2023-11-10"
+    ],
+    "UV": -1.777777777777767,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -1.777777777777767
+    ],
+    "UV_treated_counts": [
+      37
+    ],
+    "UV_control_counts": [
+      122
+    ],
+    "UV_published_p": [
+      0.218436562
+    ],
+    "UV_dates": [
+      "2023-11-10"
+    ]
+  },
+  {
+    "name": "vanillin",
+    "cid": 1183,
+    "parent_smiles": "COc1cc(C=O)ccc1O",
+    "Live": -2.4242424242424176,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.4242424242424176
+    ],
+    "Live_treated_counts": [
+      66
+    ],
+    "Live_control_counts": [
+      281
+    ],
+    "Live_published_p": [
+      0.17963135
+    ],
+    "Live_dates": [
+      "2023-12-07"
+    ],
+    "UV": 3.139013452914785,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      3.139013452914785
+    ],
+    "UV_treated_counts": [
+      58
+    ],
+    "UV_control_counts": [
+      162
+    ],
+    "UV_published_p": [
+      0.537422578
+    ],
+    "UV_dates": [
+      "2023-12-07"
+    ]
+  },
+  {
+    "name": "xanthine",
+    "cid": 1188,
+    "parent_smiles": "O=c1[nH]c(=O)c2[nH]cnc2[nH]1",
+    "Live": -2.857142857142858,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -2.857142857142858
+    ],
+    "Live_treated_counts": [
+      48
+    ],
+    "Live_control_counts": [
+      149
+    ],
+    "Live_published_p": [
+      0.895846494
+    ],
+    "Live_dates": [
+      "2024-01-19"
+    ],
+    "UV": 2.9126213592232997,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      2.9126213592232997
+    ],
+    "UV_treated_counts": [
+      39
+    ],
+    "UV_control_counts": [
+      120
+    ],
+    "UV_published_p": [
+      0.809334177
+    ],
+    "UV_dates": [
+      "2024-01-19"
+    ]
+  },
+  {
+    "name": "zuranolone",
+    "cid": 86294073,
+    "parent_smiles": "C[C@@]1(O)CC[C@H]2[C@H](CC[C@@H]3[C@@H]2CC[C@]2(C)[C@@H](C(=O)Cn4cc(C#N)cn4)CC[C@@H]32)C1",
+    "Live": -0.6802721088435382,
+    "Live_trials": 1,
+    "Live_trial_effects": [
+      -0.6802721088435382
+    ],
+    "Live_treated_counts": [
+      59
+    ],
+    "Live_control_counts": [
+      266
+    ],
+    "Live_published_p": [
+      0.633324096
+    ],
+    "Live_dates": [
+      "2023-12-21"
+    ],
+    "UV": -2.2831050228310557,
+    "UV_trials": 1,
+    "UV_trial_effects": [
+      -2.2831050228310557
+    ],
+    "UV_treated_counts": [
+      29
+    ],
+    "UV_control_counts": [
+      205
+    ],
+    "UV_published_p": [
+      0.343960545
+    ],
+    "UV_dates": [
+      "2023-12-21"
+    ]
+  }
+]

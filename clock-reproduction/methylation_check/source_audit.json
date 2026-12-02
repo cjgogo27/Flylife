@@ -1,0 +1,58 @@
+{
+  "clock_sites": 391,
+  "assayed_sites": 391,
+  "complete_sites": 391,
+  "absent_sites": [],
+  "partial_sites": [],
+  "out_of_range": [
+    {
+      "probe": "cg09183146",
+      "column": "S9",
+      "processed_beta": -0.0313747748730653
+    },
+    {
+      "probe": "cg09183146",
+      "column": "S11",
+      "processed_beta": -0.0175349616263856
+    },
+    {
+      "probe": "cg09183146",
+      "column": "S10",
+      "processed_beta": -0.0242920742498372
+    },
+    {
+      "probe": "cg09183146",
+      "column": "S12",
+      "processed_beta": -0.000665630246840299
+    }
+  ],
+  "groups": [
+    {
+      "donor": "M55",
+      "paired_slides": 2,
+      "age_as_deposited": -8.138826971065857,
+      "age_clipped": -8.167604024747984,
+      "age_flagged_probe_fixed_half": -8.167604024747984
+    },
+    {
+      "donor": "M68",
+      "paired_slides": 2,
+      "age_as_deposited": 2.9111785788245186,
+      "age_clipped": 2.9111785788245186,
+      "age_flagged_probe_fixed_half": 2.9241379812246002
+    },
+    {
+      "donor": "M79",
+      "paired_slides": 2,
+      "age_as_deposited": -7.903351660335904,
+      "age_clipped": -7.903351660335904,
+      "age_flagged_probe_fixed_half": -7.905502165095125
+    }
+  ],
+  "GEO_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE326nnn/GSE326022/suppl/GSE326022_S9-S20_Processed.txt.gz",
+  "series_accession": "GSE326022",
+  "source_mapping": "S number inferred from GEO Series_sample_id ordinal; matched by S label, not stored matrix column position",
+  "coefficient_sha256": "e3cbc2cf7600ceeb8b00bc12d52833bcfad70565c8421a5173150c6f861fea31",
+  "processed_matrix_rows": 938387,
+  "processed_matrix_sha256": "790cab72a755946e1d8b81b321177a3336797237f026e14144d6580c028700f0"
+}

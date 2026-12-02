@@ -1,0 +1,9 @@
+{
+  "name": "docusate sodium",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/docusate%20sodium/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 23673837,
+  "MolecularFormula": "C20H37NaO7S",
+  "SMILES": "CCCCC(CC)COC(=O)CC(C(=O)OCC(CC)CCCC)S(=O)(=O)[O-].[Na+]",
+  "InChIKey": "APSBXTVYXVQYAB-UHFFFAOYSA-M"
+}

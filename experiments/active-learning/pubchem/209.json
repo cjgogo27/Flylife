@@ -1,0 +1,9 @@
+{
+  "name": "torsemide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/torsemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 41781,
+  "MolecularFormula": "C16H20N4O3S",
+  "SMILES": "CC1=CC(=CC=C1)NC2=C(C=NC=C2)S(=O)(=O)NC(=O)NC(C)C",
+  "InChIKey": "NGBFQHCMQULJNZ-UHFFFAOYSA-N"
+}

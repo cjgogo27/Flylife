@@ -1,0 +1,9 @@
+{
+  "name": "melatonin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/melatonin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 896,
+  "MolecularFormula": "C13H16N2O2",
+  "SMILES": "CC(=O)NCCC1=CNC2=C1C=C(C=C2)OC",
+  "InChIKey": "DRLFMBDRBRZALE-UHFFFAOYSA-N"
+}

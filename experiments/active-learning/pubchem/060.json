@@ -1,0 +1,9 @@
+{
+  "name": "enflicoxib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/enflicoxib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9953093,
+  "MolecularFormula": "C16H12F5N3O2S",
+  "SMILES": "C1C(N(N=C1C(F)(F)F)C2=CC=C(C=C2)S(=O)(=O)N)C3=C(C=C(C=C3)F)F",
+  "InChIKey": "ZZMJXWXXMAAPLI-UHFFFAOYSA-N"
+}

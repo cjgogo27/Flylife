@@ -1,0 +1,17 @@
+{
+  "method": "Gaussian restricted maximum likelihood, residual iid, diagonal independent random intercept and slope, all Fig 6d supplied longitudinal rows",
+  "n_observations": 293,
+  "n_mice": 19,
+  "fixed_effects": {
+    "intercept": 2.869313631512757,
+    "week": 0.08267613442784369,
+    "SRSF1": -0.05086193575571857,
+    "week:SRSF1": -0.03490588776032602
+  },
+  "GFP_week_slope": 0.08267613442784369,
+  "SRSF1_week_slope": 0.04777024666751767,
+  "relative_slope_reduction": 0.42220028792940767,
+  "random_intercept_variance": 1.3951024038839137,
+  "random_slope_variance": 0.001277906741856781,
+  "residual_variance": 0.3568908742121982
+}

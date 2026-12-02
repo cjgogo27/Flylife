@@ -1,0 +1,3 @@
+Comparison of the three public figure sheets to Data/all_metadata.csv before fitting any model. Counts are records across artifacts and may repeat the same sample.
+{('2d', True): 51, ('3a', True): 76, ('S4', True): 480}
+Unmatched records: {}

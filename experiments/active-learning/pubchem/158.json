@@ -1,0 +1,9 @@
+{
+  "name": "prifinium bromide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/prifinium%20bromide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 20749,
+  "MolecularFormula": "C22H28BrN",
+  "SMILES": "CC[N+]1(CCC(=C(C2=CC=CC=C2)C3=CC=CC=C3)C1C)CC.[Br-]",
+  "InChIKey": "UCGJZJXOPSNTGZ-UHFFFAOYSA-M"
+}

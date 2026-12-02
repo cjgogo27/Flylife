@@ -1,0 +1,9 @@
+{
+  "name": "pirlindole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pirlindole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 68802,
+  "MolecularFormula": "C15H18N2",
+  "SMILES": "CC1=CC2=C(C=C1)N3CCNC4C3=C2CCC4",
+  "InChIKey": "IWVRVEIKCBFZNF-UHFFFAOYSA-N"
+}

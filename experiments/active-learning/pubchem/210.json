@@ -1,0 +1,9 @@
+{
+  "name": "tppu",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tppu/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 44142782,
+  "MolecularFormula": "C16H20F3N3O3",
+  "SMILES": "CCC(=O)N1CCC(CC1)NC(=O)NC2=CC=C(C=C2)OC(F)(F)F",
+  "InChIKey": "AAJMQTLFRTZCJK-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "alacepril",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/alacepril/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 71992,
+  "MolecularFormula": "C20H26N2O5S",
+  "SMILES": "C[C@H](CSC(=O)C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC2=CC=CC=C2)C(=O)O",
+  "InChIKey": "FHHHOYXPRDYHEZ-COXVUDFISA-N"
+}

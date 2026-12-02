@@ -1,0 +1,9 @@
+{
+  "name": "anethole trithione",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/anethole%20trithione/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2194,
+  "MolecularFormula": "C10H8OS3",
+  "SMILES": "COC1=CC=C(C=C1)C2=CC(=S)SS2",
+  "InChIKey": "KYLIZBIRMBGUOP-UHFFFAOYSA-N"
+}

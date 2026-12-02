@@ -1,0 +1,2016 @@
+[
+  {
+    "name": "(-)-epicatechin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/%28-%29-epicatechin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 72276,
+    "MolecularFormula": "C15H14O6",
+    "SMILES": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+    "InChIKey": "PFTAWBLQPZVEMU-UKRRQHHQSA-N"
+  },
+  {
+    "name": "17-estradiol",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/17-estradiol/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5757,
+    "MolecularFormula": "C18H24O2",
+    "SMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=C3C=CC(=C4)O",
+    "InChIKey": "VOXZDWNPVJITMN-ZBRFXRBCSA-N"
+  },
+  {
+    "name": "5-azacytidine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/5-azacytidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9444,
+    "MolecularFormula": "C8H12N4O5",
+    "SMILES": "C1=NC(=NC(=O)N1[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O)N",
+    "InChIKey": "NMUSYJAQQFHJEW-KVTDHHQDSA-N"
+  },
+  {
+    "name": "abiraterone acetate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/abiraterone%20acetate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9821849,
+    "MolecularFormula": "C26H33NO2",
+    "SMILES": "CC(=O)O[C@H]1CC[C@@]2([C@H]3CC[C@]4([C@H]([C@@H]3CC=C2C1)CC=C4C5=CN=CC=C5)C)C",
+    "InChIKey": "UVIQSJCZCSLXRZ-UBUQANBQSA-N"
+  },
+  {
+    "name": "abt-263 (navitoclax)",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/abt-263%20%28navitoclax%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 24978538,
+    "MolecularFormula": "C47H55ClF3N5O6S3",
+    "SMILES": "CC1(CCC(=C(C1)CN2CCN(CC2)C3=CC=C(C=C3)C(=O)NS(=O)(=O)C4=CC(=C(C=C4)N[C@H](CCN5CCOCC5)CSC6=CC=CC=C6)S(=O)(=O)C(F)(F)F)C7=CC=C(C=C7)Cl)C",
+    "InChIKey": "JLYAXFNOILIKPP-KXQOOQHDSA-N"
+  },
+  {
+    "name": "acalisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acalisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 11618268,
+    "MolecularFormula": "C21H16FN7O",
+    "SMILES": "C[C@@H](C1=NC2=C(C=C(C=C2)F)C(=O)N1C3=CC=CC=C3)NC4=NC=NC5=C4NC=N5",
+    "InChIKey": "DOCINCLJNAXZQF-LBPRGKRZSA-N"
+  },
+  {
+    "name": "acarbose",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acarbose/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9811704,
+    "MolecularFormula": "C25H43NO18",
+    "SMILES": "C[C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@H](O[C@@H]([C@@H]([C@H]2O)O)O[C@H]([C@@H](CO)O)[C@@H]([C@H](C=O)O)O)CO)O)O)N[C@H]3C=C([C@H]([C@@H]([C@H]3O)O)O)CO",
+    "InChIKey": "CEMXHAPUFJOOSV-XGWNLRGSSA-N"
+  },
+  {
+    "name": "acetaminophen",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetaminophen/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1983,
+    "MolecularFormula": "C8H9NO2",
+    "SMILES": "CC(=O)NC1=CC=C(C=C1)O",
+    "InChIKey": "RZVAJINKPMORJF-UHFFFAOYSA-N"
+  },
+  {
+    "name": "acetylcysteine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetylcysteine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 12035,
+    "MolecularFormula": "C5H9NO3S",
+    "SMILES": "CC(=O)N[C@@H](CS)C(=O)O",
+    "InChIKey": "PWKSKIMOESPYIA-BYPYZUCNSA-N"
+  },
+  {
+    "name": "adezmapimod",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/adezmapimod/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 176155,
+    "MolecularFormula": "C21H16FN3OS",
+    "SMILES": "CS(=O)C1=CC=C(C=C1)C2=NC(=C(N2)C3=CC=NC=C3)C4=CC=C(C=C4)F",
+    "InChIKey": "CDMGBJANTYXAIV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "afoxolaner",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/afoxolaner/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 25154249,
+    "MolecularFormula": "C26H17ClF9N3O3",
+    "SMILES": "C1C(=NOC1(C2=CC(=CC(=C2)Cl)C(F)(F)F)C(F)(F)F)C3=CC=C(C4=CC=CC=C43)C(=O)NCC(=O)NCC(F)(F)F",
+    "InChIKey": "OXDDDHGGRFRLEE-UHFFFAOYSA-N"
+  },
+  {
+    "name": "aicar",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/aicar/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 65110,
+    "MolecularFormula": "C9H15N4O8P",
+    "SMILES": "C1=NC(=C(N1[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O)N)C(=O)N",
+    "InChIKey": "NOTGFIUVDGNKRI-UUOKFMHZSA-N"
+  },
+  {
+    "name": "alacepril",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/alacepril/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 71992,
+    "MolecularFormula": "C20H26N2O5S",
+    "SMILES": "C[C@H](CSC(=O)C)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC2=CC=CC=C2)C(=O)O",
+    "InChIKey": "FHHHOYXPRDYHEZ-COXVUDFISA-N"
+  },
+  {
+    "name": "alpelisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/alpelisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 56649450,
+    "MolecularFormula": "C19H22F3N5O2S",
+    "SMILES": "CC1=C(SC(=N1)NC(=O)N2CCC[C@H]2C(=O)N)C3=CC(=NC=C3)C(C)(C)C(F)(F)F",
+    "InChIKey": "STUWGJZDJHPWGZ-LBPRGKRZSA-N"
+  },
+  {
+    "name": "altrenogest",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/altrenogest/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10041070,
+    "MolecularFormula": "C21H26O2",
+    "SMILES": "C[C@]12C=CC3=C4CCC(=O)C=C4CC[C@H]3[C@@H]1CC[C@]2(CC=C)O",
+    "InChIKey": "VWAUPFMBXBWEQY-ANULTFPQSA-N"
+  },
+  {
+    "name": "amg319",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/amg319/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 68947304,
+    "MolecularFormula": "C21H16FN7",
+    "SMILES": "C[C@@H](C1=C(N=C2C=C(C=CC2=C1)F)C3=CC=CC=N3)NC4=NC=NC5=C4NC=N5",
+    "InChIKey": "KWRYMZHCQIOOEB-LBPRGKRZSA-N"
+  },
+  {
+    "name": "aminophylline",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/aminophylline/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9433,
+    "MolecularFormula": "C16H24N10O4",
+    "SMILES": "CN1C2=C(C(=O)N(C1=O)C)NC=N2.CN1C2=C(C(=O)N(C1=O)C)NC=N2.C(CN)N",
+    "InChIKey": "FQPFAHBPWDRTLU-UHFFFAOYSA-N"
+  },
+  {
+    "name": "amlodipine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/amlodipine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2162,
+    "MolecularFormula": "C20H25ClN2O5",
+    "SMILES": "CCOC(=O)C1=C(NC(=C(C1C2=CC=CC=C2Cl)C(=O)OC)C)COCCN",
+    "InChIKey": "HTIQEAQVCYTUBX-UHFFFAOYSA-N"
+  },
+  {
+    "name": "anethole trithione",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/anethole%20trithione/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2194,
+    "MolecularFormula": "C10H8OS3",
+    "SMILES": "COC1=CC=C(C=C1)C2=CC(=S)SS2",
+    "InChIKey": "KYLIZBIRMBGUOP-UHFFFAOYSA-N"
+  },
+  {
+    "name": "astaxanthin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/astaxanthin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281224,
+    "MolecularFormula": "C40H52O4",
+    "SMILES": "CC1=C(C(C[C@@H](C1=O)O)(C)C)/C=C/C(=C/C=C/C(=C/C=C/C=C(/C=C/C=C(/C=C/C2=C(C(=O)[C@H](CC2(C)C)O)C)\\C)\\C)/C)/C",
+    "InChIKey": "MQZIGYBFDRPAKN-UWFIBFSHSA-N"
+  },
+  {
+    "name": "azd-8835",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/azd-8835/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 76685059,
+    "MolecularFormula": "C22H31N9O3",
+    "SMILES": "CCN1C(=NC(=N1)C2CCN(CC2)C(=O)CCO)C3=CN=C(C(=N3)C4=NN=C(O4)C(C)(C)C)N",
+    "InChIKey": "ZGRDYKFVDCFJCZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "bacitracin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bacitracin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10909430,
+    "MolecularFormula": "C66H103N17O16S",
+    "SMILES": "CC[C@H](C)[C@H]1C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)NCCCC[C@@H](C(=O)N[C@@H](C(=O)N1)CCCN)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]2CSC(=N2)[C@H]([C@@H](C)CC)N)CC(=O)N)CC(=O)O)CC3=CN=CN3)CC4=CC=CC=C4",
+    "InChIKey": "CLKOFPXJLQSYAH-ABRJDSQDSA-N"
+  },
+  {
+    "name": "baicalin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/baicalin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 64982,
+    "MolecularFormula": "C21H18O11",
+    "SMILES": "C1=CC=C(C=C1)C2=CC(=O)C3=C(C(=C(C=C3O2)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)C(=O)O)O)O)O)O)O",
+    "InChIKey": "IKIIZLYTISPENI-ZFORQUDYSA-N"
+  },
+  {
+    "name": "beclometasone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/beclometasone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 20469,
+    "MolecularFormula": "C22H29ClO5",
+    "SMILES": "C[C@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CO)O)C)O)Cl)C",
+    "InChIKey": "NBMKJKDGKREAPL-DVTGEIKXSA-N"
+  },
+  {
+    "name": "benazepril (hydrochloride)",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/benazepril%20%28hydrochloride%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ambiguous"
+  },
+  {
+    "name": "berberine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/berberine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2353,
+    "MolecularFormula": "C20H18NO4+",
+    "SMILES": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+    "InChIKey": "YBHILYKTIRIUTE-UHFFFAOYSA-N"
+  },
+  {
+    "name": "bezafibrate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bezafibrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 39042,
+    "MolecularFormula": "C19H20ClNO4",
+    "SMILES": "CC(C)(C(=O)O)OC1=CC=C(C=C1)CCNC(=O)C2=CC=C(C=C2)Cl",
+    "InChIKey": "IIBYAHWJQTYFKB-UHFFFAOYSA-N"
+  },
+  {
+    "name": "bilirubin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bilirubin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5280352,
+    "MolecularFormula": "C33H36N4O6",
+    "SMILES": "CC1=C(NC(=C1CCC(=O)O)CC2=C(C(=C(N2)/C=C\\3/C(=C(C(=O)N3)C)C=C)C)CCC(=O)O)/C=C\\4/C(=C(C(=O)N4)C=C)C",
+    "InChIKey": "BPYKTIZUTYGOLE-IFADSCNNSA-N"
+  },
+  {
+    "name": "biotin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/biotin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 171548,
+    "MolecularFormula": "C10H16N2O3S",
+    "SMILES": "C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2",
+    "InChIKey": "YBJHBAHKTGYVGT-ZKWXMUAHSA-N"
+  },
+  {
+    "name": "bupivacaine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bupivacaine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2474,
+    "MolecularFormula": "C18H28N2O",
+    "SMILES": "CCCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C",
+    "InChIKey": "LEBVLXFERQHONN-UHFFFAOYSA-N"
+  },
+  {
+    "name": "butylated hydroxytoluene",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/butylated%20hydroxytoluene/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "not_found"
+  },
+  {
+    "name": "canagliflozin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/canagliflozin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 24812758,
+    "MolecularFormula": "C24H25FO5S",
+    "SMILES": "CC1=C(C=C(C=C1)[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)CC3=CC=C(S3)C4=CC=C(C=C4)F",
+    "InChIKey": "XTNGUQKDFGDXSJ-ZXGKGEBGSA-N"
+  },
+  {
+    "name": "candesartan cilexetil",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/candesartan%20cilexetil/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2540,
+    "MolecularFormula": "C33H34N6O6",
+    "SMILES": "CCOC1=NC2=CC=CC(=C2N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5)C(=O)OC(C)OC(=O)OC6CCCCC6",
+    "InChIKey": "GHOSNRCGJFBJIB-UHFFFAOYSA-N"
+  },
+  {
+    "name": "capsaicin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/capsaicin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1548943,
+    "MolecularFormula": "C18H27NO3",
+    "SMILES": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+    "InChIKey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N"
+  },
+  {
+    "name": "carprofen",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/carprofen/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2581,
+    "MolecularFormula": "C15H12ClNO2",
+    "SMILES": "CC(C1=CC2=C(C=C1)C3=C(N2)C=CC(=C3)Cl)C(=O)O",
+    "InChIKey": "PUXBGTOOZJQSKH-UHFFFAOYSA-N"
+  },
+  {
+    "name": "chenodeoxycholic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chenodeoxycholic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10133,
+    "MolecularFormula": "C24H40O4",
+    "SMILES": "C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)C",
+    "InChIKey": "RUDATBOHQWOJDD-BSWAIDMHSA-N"
+  },
+  {
+    "name": "chir-99021",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chir-99021/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9956119,
+    "MolecularFormula": "C22H18Cl2N8",
+    "SMILES": "CC1=CN=C(N1)C2=CN=C(N=C2C3=C(C=C(C=C3)Cl)Cl)NCCNC4=NC=C(C=C4)C#N",
+    "InChIKey": "AQGNHMOJWBZFQQ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "chloramphenicol",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chloramphenicol/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5959,
+    "MolecularFormula": "C11H12Cl2N2O5",
+    "SMILES": "C1=CC(=CC=C1[C@H]([C@@H](CO)NC(=O)C(Cl)Cl)O)[N+](=O)[O-]",
+    "InChIKey": "WIIZWVCIJKGZOK-RKDXNWHRSA-N"
+  },
+  {
+    "name": "chlorhexidine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorhexidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9552079,
+    "MolecularFormula": "C22H30Cl2N10",
+    "SMILES": "C1=CC(=CC=C1N/C(=N/C(=NCCCCCCN=C(/N=C(/NC2=CC=C(C=C2)Cl)\\N)N)N)/N)Cl",
+    "InChIKey": "GHXZTYHSJHQHIJ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "chlorothiazide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorothiazide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2720,
+    "MolecularFormula": "C7H6ClN3O4S2",
+    "SMILES": "C1=C2C(=CC(=C1Cl)S(=O)(=O)N)S(=O)(=O)N=CN2",
+    "InChIKey": "JBMKAUGHUNFTOL-UHFFFAOYSA-N"
+  },
+  {
+    "name": "chlorphenesin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorphenesin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 7697,
+    "MolecularFormula": "C9H11ClO3",
+    "SMILES": "C1=CC(=CC=C1OCC(CO)O)Cl",
+    "InChIKey": "MXOAEAUPQDYUQM-UHFFFAOYSA-N"
+  },
+  {
+    "name": "cimetidine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/cimetidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2756,
+    "MolecularFormula": "C10H16N6S",
+    "SMILES": "CC1=C(N=CN1)CSCCNC(=NC)NC#N",
+    "InChIKey": "AQIXAKUUQRKLND-UHFFFAOYSA-N"
+  },
+  {
+    "name": "cimicoxib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/cimicoxib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 213053,
+    "MolecularFormula": "C16H13ClFN3O3S",
+    "SMILES": "COC1=C(C=C(C=C1)C2=C(N=CN2C3=CC=C(C=C3)S(=O)(=O)N)Cl)F",
+    "InChIKey": "KYXDNECMRLFQMZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "colchicine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/colchicine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 6167,
+    "MolecularFormula": "C22H25NO6",
+    "SMILES": "CC(=O)N[C@H]1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC",
+    "InChIKey": "IAKHMKGGTNLKSZ-INIZCTEOSA-N"
+  },
+  {
+    "name": "curcumin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/curcumin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 969516,
+    "MolecularFormula": "C21H20O6",
+    "SMILES": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+    "InChIKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N"
+  },
+  {
+    "name": "cysteamine hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/cysteamine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9082,
+    "MolecularFormula": "C2H8ClNS",
+    "SMILES": "C(CS)N.Cl",
+    "InChIKey": "OGMADIBCHLQMIP-UHFFFAOYSA-N"
+  },
+  {
+    "name": "daidzein",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/daidzein/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281708,
+    "MolecularFormula": "C15H10O4",
+    "SMILES": "C1=CC(=CC=C1C2=COC3=C(C2=O)C=CC(=C3)O)O",
+    "InChIKey": "ZQSIJRDFPHDXIC-UHFFFAOYSA-N"
+  },
+  {
+    "name": "dasatinib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dasatinib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3062316,
+    "MolecularFormula": "C22H26ClN7O2S",
+    "SMILES": "CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO",
+    "InChIKey": "ZBNZXTGUTAYRHI-UHFFFAOYSA-N"
+  },
+  {
+    "name": "decitabine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/decitabine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 451668,
+    "MolecularFormula": "C8H12N4O4",
+    "SMILES": "C1[C@@H]([C@H](O[C@H]1N2C=NC(=NC2=O)N)CO)O",
+    "InChIKey": "XAUDJQYHKZQPEU-KVQBGUIXSA-N"
+  },
+  {
+    "name": "dehydroepiandrosterone (dhea)",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dehydroepiandrosterone%20%28dhea%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5881,
+    "MolecularFormula": "C19H28O2",
+    "SMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CC=C4[C@@]3(CC[C@@H](C4)O)C",
+    "InChIKey": "FMGSKLZLMKYGDP-USOAJAOKSA-N"
+  },
+  {
+    "name": "dexamethasone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dexamethasone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5743,
+    "MolecularFormula": "C22H29FO5",
+    "SMILES": "C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CO)O)C)O)F)C",
+    "InChIKey": "UREBDLICKHMUKA-CXSFZGCWSA-N"
+  },
+  {
+    "name": "dichlorophen",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dichlorophen/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3037,
+    "MolecularFormula": "C13H10Cl2O2",
+    "SMILES": "C1=CC(=C(C=C1Cl)CC2=C(C=CC(=C2)Cl)O)O",
+    "InChIKey": "MDNWOSOZYLHTCG-UHFFFAOYSA-N"
+  },
+  {
+    "name": "dimenhydrinate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dimenhydrinate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10660,
+    "MolecularFormula": "C24H28ClN5O3",
+    "SMILES": "CN1C2=C(C(=O)N(C1=O)C)NC(=N2)Cl.CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2",
+    "InChIKey": "NFLLKCVHYJRNRH-UHFFFAOYSA-N"
+  },
+  {
+    "name": "dimethyl fumarate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dimethyl%20fumarate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 637568,
+    "MolecularFormula": "C6H8O4",
+    "SMILES": "COC(=O)/C=C/C(=O)OC",
+    "InChIKey": "LDCRTTXIJACKKU-ONEGZZNKSA-N"
+  },
+  {
+    "name": "dinitrophenol",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dinitrophenol/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1493,
+    "MolecularFormula": "C6H4N2O5",
+    "SMILES": "C1=CC(=C(C=C1[N+](=O)[O-])[N+](=O)[O-])O",
+    "InChIKey": "UFBJCMHMOXMLKC-UHFFFAOYSA-N"
+  },
+  {
+    "name": "diphenhydramine hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/diphenhydramine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 8980,
+    "MolecularFormula": "C17H22ClNO",
+    "SMILES": "CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2.Cl",
+    "InChIKey": "PCHPORCSPXIHLZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "docusate sodium",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/docusate%20sodium/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 23673837,
+    "MolecularFormula": "C20H37NaO7S",
+    "SMILES": "CCCCC(CC)COC(=O)CC(C(=O)OCC(CC)CCCC)S(=O)(=O)[O-].[Na+]",
+    "InChIKey": "APSBXTVYXVQYAB-UHFFFAOYSA-M"
+  },
+  {
+    "name": "eganelisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/eganelisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 91933883,
+    "MolecularFormula": "C30H24N8O2",
+    "SMILES": "C[C@@H](C1=CC2=C(C(=CC=C2)C#CC3=CN(N=C3)C)C(=O)N1C4=CC=CC=C4)NC(=O)C5=C6N=CC=CN6N=C5N",
+    "InChIKey": "XUMALORDVCFWKV-IBGZPJMESA-N"
+  },
+  {
+    "name": "empagliflozin (bi 10773)",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/empagliflozin%20%28bi%2010773%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 11949646,
+    "MolecularFormula": "C23H27ClO7",
+    "SMILES": "C1COC[C@H]1OC2=CC=C(C=C2)CC3=C(C=CC(=C3)[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)Cl",
+    "InChIKey": "OBWASQILIWPZMG-QZMOQZSNSA-N"
+  },
+  {
+    "name": "enapril maleate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/enapril%20maleate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "not_found"
+  },
+  {
+    "name": "enflicoxib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/enflicoxib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9953093,
+    "MolecularFormula": "C16H12F5N3O2S",
+    "SMILES": "C1C(N(N=C1C(F)(F)F)C2=CC=C(C=C2)S(=O)(=O)N)C3=C(C=C(C=C3)F)F",
+    "InChIKey": "ZZMJXWXXMAAPLI-UHFFFAOYSA-N"
+  },
+  {
+    "name": "eprobemide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/eprobemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 65659,
+    "MolecularFormula": "C14H19ClN2O2",
+    "SMILES": "C1COCCN1CCCNC(=O)C2=CC=C(C=C2)Cl",
+    "InChIKey": "YYFGRAGNYHYWEZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "epz004777",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/epz004777/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 56962336,
+    "MolecularFormula": "C28H41N7O4",
+    "SMILES": "CC(C)N(CCCNC(=O)NC1=CC=C(C=C1)C(C)(C)C)C[C@@H]2[C@H]([C@H]([C@@H](O2)N3C=CC4=C(N=CN=C43)N)O)O",
+    "InChIKey": "WXRGFPHDRFQODR-ICLZECGLSA-N"
+  },
+  {
+    "name": "estriol",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/estriol/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5756,
+    "MolecularFormula": "C18H24O3",
+    "SMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1C[C@H]([C@@H]2O)O)CCC4=C3C=CC(=C4)O",
+    "InChIKey": "PROQIPRRNZUXQM-ZXXIGWHRSA-N"
+  },
+  {
+    "name": "everolimus (rad001)",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/everolimus%20%28rad001%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ambiguous"
+  },
+  {
+    "name": "fasudil (ha-1077) hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fasudil%20%28ha-1077%29%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 163751,
+    "MolecularFormula": "C14H18ClN3O2S",
+    "SMILES": "C1CNCCN(C1)S(=O)(=O)C2=CC=CC3=C2C=CN=C3.Cl",
+    "InChIKey": "LFVPBERIVUNMGV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "febantel",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/febantel/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 135449328,
+    "MolecularFormula": "C20H22N4O6S",
+    "SMILES": "COCC(=O)NC1=C(C=CC(=C1)SC2=CC=CC=C2)N=C(NC(=O)OC)NC(=O)OC",
+    "InChIKey": "HMCCXLBXIJMERM-UHFFFAOYSA-N"
+  },
+  {
+    "name": "fenbendazole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fenbendazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3334,
+    "MolecularFormula": "C15H13N3O2S",
+    "SMILES": "COC(=O)NC1=NC2=C(N1)C=C(C=C2)SC3=CC=CC=C3",
+    "InChIKey": "HDDSHPAODJUKPD-UHFFFAOYSA-N"
+  },
+  {
+    "name": "fisetin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fisetin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281614,
+    "MolecularFormula": "C15H10O6",
+    "SMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(O2)C=C(C=C3)O)O)O)O",
+    "InChIKey": "XHEFDIBZLJXQHF-UHFFFAOYSA-N"
+  },
+  {
+    "name": "flavone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/flavone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10680,
+    "MolecularFormula": "C15H10O2",
+    "SMILES": "C1=CC=C(C=C1)C2=CC(=O)C3=CC=CC=C3O2",
+    "InChIKey": "VHBFFQKBGNRLFZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "fluoxetine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fluoxetine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3386,
+    "MolecularFormula": "C17H18F3NO",
+    "SMILES": "CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F",
+    "InChIKey": "RTHCYVBBDHJXIQ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "fucoidan",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fucoidan/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "not_found"
+  },
+  {
+    "name": "fucoxanthin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fucoxanthin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281239,
+    "MolecularFormula": "C42H58O6",
+    "SMILES": "C/C(=C\\C=C\\C=C(/C)\\C=C\\C=C(/C)\\C(=O)C[C@]12[C@](O1)(C[C@H](CC2(C)C)O)C)/C=C/C=C(\\C)/C=C=C3[C@](C[C@H](CC3(C)C)OC(=O)C)(C)O",
+    "InChIKey": "SJWWTRQNNRNTPU-ABBNZJFMSA-N"
+  },
+  {
+    "name": "furosemide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/furosemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3440,
+    "MolecularFormula": "C12H11ClN2O5S",
+    "SMILES": "C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl",
+    "InChIKey": "ZZUFCTLCJUWOSV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "gambogic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/gambogic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9852185,
+    "MolecularFormula": "C38H44O8",
+    "SMILES": "CC(=CCC[C@@]1(C=CC2=C(C3=C(C(=C2O1)CC=C(C)C)O[C@@]45[C@H]6C[C@@H](C=C4C3=O)C(=O)[C@@]5(OC6(C)C)C/C=C(/C)\\C(=O)O)O)C)C",
+    "InChIKey": "GEZHEQNLKAOMCA-RRZNCOCZSA-N"
+  },
+  {
+    "name": "geldanamycin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/geldanamycin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5288382,
+    "MolecularFormula": "C29H40N2O9",
+    "SMILES": "C[C@H]1C[C@@H]([C@@H]([C@H](/C=C(/[C@@H]([C@H](/C=C\\C=C(\\C(=O)NC2=CC(=O)C(=C(C1)C2=O)OC)/C)OC)OC(=O)N)\\C)C)O)OC",
+    "InChIKey": "QTQAWLPCGQOSGP-KSRBKZBZSA-N"
+  },
+  {
+    "name": "gsk1059615",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/gsk1059615/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 23582824,
+    "MolecularFormula": "C18H11N3O2S",
+    "SMILES": "C1=CC2=NC=CC(=C2C=C1/C=C\\3/C(=O)NC(=O)S3)C4=CC=NC=C4",
+    "InChIKey": "QDITZBLZQQZVEE-YBEGLDIGSA-N"
+  },
+  {
+    "name": "halofuginone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/halofuginone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 456390,
+    "MolecularFormula": "C16H17BrClN3O3",
+    "SMILES": "C1C[C@@H]([C@H](NC1)CC(=O)CN2C=NC3=CC(=C(C=C3C2=O)Cl)Br)O",
+    "InChIKey": "LVASCWIMLIKXLA-CABCVRRESA-N"
+  },
+  {
+    "name": "homoharringtonine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/homoharringtonine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 285033,
+    "MolecularFormula": "C29H39NO9",
+    "SMILES": "CC(C)(CCC[C@@](CC(=O)OC)(C(=O)O[C@H]1[C@H]2C3=CC4=C(C=C3CCN5[C@@]2(CCC5)C=C1OC)OCO4)O)O",
+    "InChIKey": "HYFHYPWGAURHIV-JFIAXGOJSA-N"
+  },
+  {
+    "name": "hyaluronic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hyaluronic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "not_found"
+  },
+  {
+    "name": "hydralazine hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hydralazine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9351,
+    "MolecularFormula": "C8H9ClN4",
+    "SMILES": "C1=CC=C2C(=C1)C=NN=C2NN.Cl",
+    "InChIKey": "ZUXNZUWOTSUBMN-UHFFFAOYSA-N"
+  },
+  {
+    "name": "hydrocortisone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hydrocortisone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5754,
+    "MolecularFormula": "C21H30O5",
+    "SMILES": "C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2[C@H](C[C@]4([C@H]3CC[C@@]4(C(=O)CO)O)C)O",
+    "InChIKey": "JYGXADMDTFJGBT-VWUMJDOOSA-N"
+  },
+  {
+    "name": "hyoscyamine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hyoscyamine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ambiguous"
+  },
+  {
+    "name": "iadademstat dihydrochloride",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iadademstat%20dihydrochloride/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 71664305,
+    "MolecularFormula": "C15H24Cl2N2",
+    "SMILES": "C1CC(CCC1N)N[C@@H]2C[C@H]2C3=CC=CC=C3.Cl.Cl",
+    "InChIKey": "UCINOBZMLCREGM-RNNUGBGQSA-N"
+  },
+  {
+    "name": "idelalisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/idelalisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 11625818,
+    "MolecularFormula": "C22H18FN7O",
+    "SMILES": "CC[C@@H](C1=NC2=C(C(=CC=C2)F)C(=O)N1C3=CC=CC=C3)NC4=NC=NC5=C4NC=N5",
+    "InChIKey": "IFSDAJWBUCMOAH-HNNXBMFYSA-N"
+  },
+  {
+    "name": "inulin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/inulin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "not_found"
+  },
+  {
+    "name": "iproniazid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iproniazid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3748,
+    "MolecularFormula": "C9H13N3O",
+    "SMILES": "CC(C)NNC(=O)C1=CC=NC=C1",
+    "InChIKey": "NYMGNSNKLVNMIA-UHFFFAOYSA-N"
+  },
+  {
+    "name": "irbesartan",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/irbesartan/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3749,
+    "MolecularFormula": "C25H28N6O",
+    "SMILES": "CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5",
+    "InChIKey": "YOSHYTLCDANDAN-UHFFFAOYSA-N"
+  },
+  {
+    "name": "isocarboxazid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/isocarboxazid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3759,
+    "MolecularFormula": "C12H13N3O2",
+    "SMILES": "CC1=CC(=NO1)C(=O)NNCC2=CC=CC=C2",
+    "InChIKey": "XKFPYPQQHFEXRZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "ivermectin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ivermectin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "not_found"
+  },
+  {
+    "name": "iwp-2",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iwp-2/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2155128,
+    "MolecularFormula": "C22H18N4O2S3",
+    "SMILES": "CC1=CC2=C(C=C1)N=C(S2)NC(=O)CSC3=NC4=C(C(=O)N3C5=CC=CC=C5)SCC4",
+    "InChIKey": "WRKPZSMRWPJJDH-UHFFFAOYSA-N"
+  },
+  {
+    "name": "iwr-1",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iwr-1/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ambiguous"
+  },
+  {
+    "name": "jnk-in-8",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/jnk-in-8/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 57340686,
+    "MolecularFormula": "C29H29N7O2",
+    "SMILES": "CC1=C(C=CC(=C1)NC(=O)C2=CC(=CC=C2)NC(=O)/C=C/CN(C)C)NC3=NC=CC(=N3)C4=CN=CC=C4",
+    "InChIKey": "GJFCSAPFHAXMSF-UXBLZVDNSA-N"
+  },
+  {
+    "name": "ketoconazole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ketoconazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 47576,
+    "MolecularFormula": "C26H28Cl2N4O4",
+    "SMILES": "CC(=O)N1CCN(CC1)C2=CC=C(C=C2)OC[C@@H]3CO[C@@](O3)(CN4C=CN=C4)C5=C(C=C(C=C5)Cl)Cl",
+    "InChIKey": "XMAYWYJOQHXEEK-ZEQKJWHPSA-N"
+  },
+  {
+    "name": "l-citrulline",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/l-citrulline/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9750,
+    "MolecularFormula": "C6H13N3O3",
+    "SMILES": "C(C[C@@H](C(=O)O)N)CNC(=O)N",
+    "InChIKey": "RHGKLRLOHDJJDR-BYPYZUCNSA-N"
+  },
+  {
+    "name": "l-theanine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/l-theanine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 439378,
+    "MolecularFormula": "C7H14N2O3",
+    "SMILES": "CCNC(=O)CC[C@@H](C(=O)O)N",
+    "InChIKey": "DATAGRPVKZEWHA-YFKPBYRVSA-N"
+  },
+  {
+    "name": "l-thyroxine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/l-thyroxine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5819,
+    "MolecularFormula": "C15H11I4NO4",
+    "SMILES": "C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)C[C@@H](C(=O)O)N",
+    "InChIKey": "XUIIKFGFIJCVMT-LBPRGKRZSA-N"
+  },
+  {
+    "name": "l-tryptophan",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/l-tryptophan/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 6305,
+    "MolecularFormula": "C11H12N2O2",
+    "SMILES": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+    "InChIKey": "QIVBCDIJIAJPQS-VIFPVBQESA-N"
+  },
+  {
+    "name": "lactulose",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/lactulose/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 11333,
+    "MolecularFormula": "C12H22O11",
+    "SMILES": "C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@@]([C@H]2O)(CO)O)CO)O)O)O)O",
+    "InChIKey": "JCQLYHFGKNRPGE-FCVZTGTOSA-N"
+  },
+  {
+    "name": "levamisole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levamisole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 26879,
+    "MolecularFormula": "C11H12N2S",
+    "SMILES": "C1CSC2=N[C@H](CN21)C3=CC=CC=C3",
+    "InChIKey": "HLFSDGLLUJUHTE-SNVBAGLBSA-N"
+  },
+  {
+    "name": "levothyroxine sodium",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levothyroxine%20sodium/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 23666112,
+    "MolecularFormula": "C15H10I4NNaO4",
+    "SMILES": "C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)C[C@@H](C(=O)[O-])N.[Na+]",
+    "InChIKey": "YDTFRJLNMPSCFM-YDALLXLXSA-M"
+  },
+  {
+    "name": "linoleic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/linoleic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5280450,
+    "MolecularFormula": "C18H32O2",
+    "SMILES": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)O",
+    "InChIKey": "OYHQOLUKZRVURQ-HZJYTTRNSA-N"
+  },
+  {
+    "name": "linperlisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/linperlisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 91754520,
+    "MolecularFormula": "C28H37FN6O5S",
+    "SMILES": "CC(C)(C1CCN(CC1)CC2=C3C(=CC(=C2)F)C(=NC(=N3)N4CCOCC4)C5=CC(=C(N=C5)OC)NS(=O)(=O)C)O",
+    "InChIKey": "NVWKNQGHVMMAJW-UHFFFAOYSA-N"
+  },
+  {
+    "name": "lisinopril",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/lisinopril/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5362119,
+    "MolecularFormula": "C21H31N3O5",
+    "SMILES": "C1C[C@H](N(C1)C(=O)[C@H](CCCCN)N[C@@H](CCC2=CC=CC=C2)C(=O)O)C(=O)O",
+    "InChIKey": "RLAWWYSOJDYHDC-BZSNNMDCSA-N"
+  },
+  {
+    "name": "loperamide hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/loperamide%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 71420,
+    "MolecularFormula": "C29H34Cl2N2O2",
+    "SMILES": "CN(C)C(=O)C(CCN1CCC(CC1)(C2=CC=C(C=C2)Cl)O)(C3=CC=CC=C3)C4=CC=CC=C4.Cl",
+    "InChIKey": "PGYPOBZJRVSMDS-UHFFFAOYSA-N"
+  },
+  {
+    "name": "lotilaner",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/lotilaner/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 76959255,
+    "MolecularFormula": "C20H14Cl3F6N3O3S",
+    "SMILES": "CC1=C(SC(=C1)C2=NO[C@@](C2)(C3=CC(=C(C(=C3)Cl)Cl)Cl)C(F)(F)F)C(=O)NCC(=O)NCC(F)(F)F",
+    "InChIKey": "HDKWFBCPLKNOCK-SFHVURJKSA-N"
+  },
+  {
+    "name": "lufenuron",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/lufenuron/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 71777,
+    "MolecularFormula": "C17H8Cl2F8N2O3",
+    "SMILES": "C1=CC(=C(C(=C1)F)C(=O)NC(=O)NC2=CC(=C(C=C2Cl)OC(C(C(F)(F)F)F)(F)F)Cl)F",
+    "InChIKey": "PWPJGUXAGUPAHP-UHFFFAOYSA-N"
+  },
+  {
+    "name": "lutein",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/lutein/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281243,
+    "MolecularFormula": "C40H56O2",
+    "SMILES": "CC1=C(C(C[C@@H](C1)O)(C)C)/C=C/C(=C/C=C/C(=C/C=C/C=C(\\C)/C=C/C=C(\\C)/C=C/[C@H]2C(=C[C@@H](CC2(C)C)O)C)/C)/C",
+    "InChIKey": "KBPHJBAIARWVSC-RGZFRNHPSA-N"
+  },
+  {
+    "name": "maropitant",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/maropitant/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 204108,
+    "MolecularFormula": "C32H40N2O",
+    "SMILES": "CC(C)(C)C1=CC(=C(C=C1)OC)CN[C@@H]2[C@@H](N3CCC2CC3)C(C4=CC=CC=C4)C5=CC=CC=C5",
+    "InChIKey": "OMPCVMLFFSQFIX-CONSDPRKSA-N"
+  },
+  {
+    "name": "mavacoxib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mavacoxib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9843089,
+    "MolecularFormula": "C16H11F4N3O2S",
+    "SMILES": "C1=CC(=CC=C1C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F)F",
+    "InChIKey": "TTZNQDOUNXBMJV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "meclizine dihydrochloride",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/meclizine%20dihydrochloride/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 64713,
+    "MolecularFormula": "C25H29Cl3N2",
+    "SMILES": "CC1=CC(=CC=C1)CN2CCN(CC2)C(C3=CC=CC=C3)C4=CC=C(C=C4)Cl.Cl.Cl",
+    "InChIKey": "VCTHNOIYJIXQLV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "medetomidine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/medetomidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 68602,
+    "MolecularFormula": "C13H16N2",
+    "SMILES": "CC1=C(C(=CC=C1)C(C)C2=CN=CN2)C",
+    "InChIKey": "CUHVIMMYOGQXCV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "melatonin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/melatonin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 896,
+    "MolecularFormula": "C13H16N2O2",
+    "SMILES": "CC(=O)NCCC1=CNC2=C1C=C(C=C2)OC",
+    "InChIKey": "DRLFMBDRBRZALE-UHFFFAOYSA-N"
+  },
+  {
+    "name": "metergoline",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/metergoline/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 28693,
+    "MolecularFormula": "C25H29N3O2",
+    "SMILES": "CN1C[C@@H](C[C@H]2[C@H]1CC3=CN(C4=CC=CC2=C34)C)CNC(=O)OCC5=CC=CC=C5",
+    "InChIKey": "WZHJKEUHNJHDLS-QTGUNEKASA-N"
+  },
+  {
+    "name": "methimazole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methimazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1349907,
+    "MolecularFormula": "C4H6N2S",
+    "SMILES": "CN1C=CNC1=S",
+    "InChIKey": "PMRYVIKBURPHAH-UHFFFAOYSA-N"
+  },
+  {
+    "name": "methionine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methionine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 6137,
+    "MolecularFormula": "C5H11NO2S",
+    "SMILES": "CSCC[C@@H](C(=O)O)N",
+    "InChIKey": "FFEARJCKVFRZRR-BYPYZUCNSA-N"
+  },
+  {
+    "name": "methotrexate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methotrexate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 126941,
+    "MolecularFormula": "C20H22N8O5",
+    "SMILES": "CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+    "InChIKey": "FBOZXECLQNJBKD-ZDUSSCGKSA-N"
+  },
+  {
+    "name": "methylprednisolone acetate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methylprednisolone%20acetate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5877,
+    "MolecularFormula": "C24H32O6",
+    "SMILES": "C[C@H]1C[C@H]2[C@@H]3CC[C@@]([C@]3(C[C@@H]([C@@H]2[C@@]4(C1=CC(=O)C=C4)C)O)C)(C(=O)COC(=O)C)O",
+    "InChIKey": "PLBHSZGDDKCEHR-LFYFAGGJSA-N"
+  },
+  {
+    "name": "metoclopramide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/metoclopramide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4168,
+    "MolecularFormula": "C14H22ClN3O2",
+    "SMILES": "CCN(CC)CCNC(=O)C1=CC(=C(C=C1OC)N)Cl",
+    "InChIKey": "TTWJBBZEZQICBI-UHFFFAOYSA-N"
+  },
+  {
+    "name": "mianserin hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mianserin%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 68551,
+    "MolecularFormula": "C18H21ClN2",
+    "SMILES": "CN1CCN2C(C1)C3=CC=CC=C3CC4=CC=CC=C42.Cl",
+    "InChIKey": "YNPFMWCWRVTGKJ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "miconazole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/miconazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4189,
+    "MolecularFormula": "C18H14Cl4N2O",
+    "SMILES": "C1=CC(=C(C=C1Cl)Cl)COC(CN2C=CN=C2)C3=C(C=C(C=C3)Cl)Cl",
+    "InChIKey": "BYBLEWFAAKGYCD-UHFFFAOYSA-N"
+  },
+  {
+    "name": "mifepristone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mifepristone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 55245,
+    "MolecularFormula": "C29H35NO2",
+    "SMILES": "CC#C[C@@]1(CC[C@@H]2[C@@]1(C[C@@H](C3=C4CCC(=O)C=C4CC[C@@H]23)C5=CC=C(C=C5)N(C)C)C)O",
+    "InChIKey": "VKHAHZOOUSRJNA-GCNJZUOMSA-N"
+  },
+  {
+    "name": "milbemycin oxime",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/milbemycin%20oxime/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 20056431,
+    "MolecularFormula": "C63H88N2O14",
+    "SMILES": "CC[C@@H]1[C@H](CC[C@@]2(O1)C[C@@H]3C[C@H](O2)C/C=C(/C[C@H](/C=C/C=C/4\\CO[C@H]\\5[C@@]4([C@@H](C=C(/C5=N/O)C)C(=O)O3)O)C)\\C)C.C[C@H]1CC[C@]2(C[C@@H]3C[C@H](O2)C/C=C(/C[C@H](/C=C/C=C/4\\CO[C@H]\\5[C@@]4([C@@H](C=C(/C5=N/O)C)C(=O)O3)O)C)\\C)O[C@@H]1C",
+    "InChIKey": "CKVMAPHTVCTEMM-ALPQRHTBSA-N"
+  },
+  {
+    "name": "mln2238",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mln2238/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 25183872,
+    "MolecularFormula": "C14H19BCl2N2O4",
+    "SMILES": "B([C@H](CC(C)C)NC(=O)CNC(=O)C1=C(C=CC(=C1)Cl)Cl)(O)O",
+    "InChIKey": "MXAYKZJJDUDWDS-LBPRGKRZSA-N"
+  },
+  {
+    "name": "moclobemide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/moclobemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4235,
+    "MolecularFormula": "C13H17ClN2O2",
+    "SMILES": "C1COCCN1CCNC(=O)C2=CC=C(C=C2)Cl",
+    "InChIKey": "YHXISWVBGDMDLQ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "montelukast sodium",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/montelukast%20sodium/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 23663996,
+    "MolecularFormula": "C35H35ClNNaO3S",
+    "SMILES": "CC(C)(C1=CC=CC=C1CC[C@H](C2=CC=CC(=C2)/C=C/C3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5(CC5)CC(=O)[O-])O.[Na+]",
+    "InChIKey": "LBFBRXGCXUHRJY-HKHDRNBDSA-M"
+  },
+  {
+    "name": "moxidectin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/moxidectin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9832912,
+    "MolecularFormula": "C37H53NO8",
+    "SMILES": "C[C@@H]\\1C/C(=C/C[C@@H]2C[C@@H](C[C@@]3(O2)C/C(=N\\OC)/[C@@H]([C@H](O3)/C(=C/C(C)C)/C)C)OC(=O)[C@@H]4C=C([C@H]([C@@H]5[C@]4(/C(=C/C=C1)/CO5)O)O)C)/C",
+    "InChIKey": "YZBLFMPOMVTDJY-LSGXYNIPSA-N"
+  },
+  {
+    "name": "msdc 0160",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/msdc%200160/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10429242,
+    "MolecularFormula": "C19H18N2O4S",
+    "SMILES": "CCC1=CN=C(C=C1)C(=O)COC2=CC=C(C=C2)CC3C(=O)NC(=O)S3",
+    "InChIKey": "IRNJSRAGRIZIHD-UHFFFAOYSA-N"
+  },
+  {
+    "name": "mycophenolic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mycophenolic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 446541,
+    "MolecularFormula": "C17H20O6",
+    "SMILES": "CC1=C2COC(=O)C2=C(C(=C1OC)C/C=C(\\C)/CCC(=O)O)O",
+    "InChIKey": "HPNSFSBZBAHARI-RUDMXATFSA-N"
+  },
+  {
+    "name": "n-acetyl-d-glucosamine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/n-acetyl-d-glucosamine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 439174,
+    "MolecularFormula": "C8H15NO6",
+    "SMILES": "CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](OC1O)CO)O)O",
+    "InChIKey": "OVRNDRQMDRJTHS-RTRLPJTCSA-N"
+  },
+  {
+    "name": "nad+",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nad%2B/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ambiguous"
+  },
+  {
+    "name": "naltrexone hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/naltrexone%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5485201,
+    "MolecularFormula": "C20H24ClNO4",
+    "SMILES": "C1CC1CN2CC[C@]34[C@@H]5C(=O)CC[C@]3([C@H]2CC6=C4C(=C(C=C6)O)O5)O.Cl",
+    "InChIKey": "RHBRMCOKKKZVRY-ITLPAZOVSA-N"
+  },
+  {
+    "name": "nebivolol",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nebivolol/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 71301,
+    "MolecularFormula": "C22H25F2NO4",
+    "SMILES": "C1CC2=C(C=CC(=C2)F)OC1C(CNCC(C3CCC4=C(O3)C=CC(=C4)F)O)O",
+    "InChIKey": "KOHIRBRYDXPAMZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "nemiralisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nemiralisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 49784002,
+    "MolecularFormula": "C26H28N6O",
+    "SMILES": "CC(C)N1CCN(CC1)CC2=CN=C(O2)C3=C4C=NNC4=CC(=C3)C5=C6C=CNC6=CC=C5",
+    "InChIKey": "MCIDWGZGWVSZMK-UHFFFAOYSA-N"
+  },
+  {
+    "name": "niacin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/niacin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 938,
+    "MolecularFormula": "C6H5NO2",
+    "SMILES": "C1=CC(=CN=C1)C(=O)O",
+    "InChIKey": "PVNIIMVLHYAWGP-UHFFFAOYSA-N"
+  },
+  {
+    "name": "nicotinamide mononucleotide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nicotinamide%20mononucleotide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 14180,
+    "MolecularFormula": "C11H15N2O8P",
+    "SMILES": "C1=CC(=C[N+](=C1)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)[O-])O)O)C(=O)N",
+    "InChIKey": "DAYLJWODMCOQEW-TURQNECASA-N"
+  },
+  {
+    "name": "nitenpyram",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nitenpyram/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3034287,
+    "MolecularFormula": "C11H15ClN4O2",
+    "SMILES": "CCN(CC1=CN=C(C=C1)Cl)/C(=C/[N+](=O)[O-])/NC",
+    "InChIKey": "CFRPSFYHXJZSBI-DHZHZOJOSA-N"
+  },
+  {
+    "name": "nitroflurbiprofen",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nitroflurbiprofen/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 119387,
+    "MolecularFormula": "C19H20FNO5",
+    "SMILES": "CC(C1=CC(=C(C=C1)C2=CC=CC=C2)F)C(=O)OCCCCO[N+](=O)[O-]",
+    "InChIKey": "DLWSRGHNJVLJAH-UHFFFAOYSA-N"
+  },
+  {
+    "name": "obeticholic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/obeticholic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 447715,
+    "MolecularFormula": "C26H44O4",
+    "SMILES": "CC[C@@H]1[C@@H]2C[C@@H](CC[C@@]2([C@H]3CC[C@]4([C@H]([C@@H]3[C@@H]1O)CC[C@@H]4[C@H](C)CCC(=O)O)C)C)O",
+    "InChIKey": "ZXERDUOLZKYMJM-ZWECCWDJSA-N"
+  },
+  {
+    "name": "oclacitinib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oclacitinib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 44631938,
+    "MolecularFormula": "C15H23N5O2S",
+    "SMILES": "CNS(=O)(=O)CC1CCC(CC1)N(C)C2=NC=NC3=C2C=CN3",
+    "InChIKey": "HJWLJNBZVZDLAQ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "octoclothepin maleate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/octoclothepin%20maleate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 11957654,
+    "MolecularFormula": "C23H25ClN2O4S",
+    "SMILES": "CN1CCN(CC1)C2CC3=CC=CC=C3SC4=C2C=C(C=C4)Cl.C(=C\\C(=O)O)\\C(=O)O",
+    "InChIKey": "GWKBZIADWSOIQV-BTJKTKAUSA-N"
+  },
+  {
+    "name": "oleuropein",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oleuropein/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281544,
+    "MolecularFormula": "C25H32O13",
+    "SMILES": "C/C=C/1\\[C@@H](C(=CO[C@H]1O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)C(=O)OC)CC(=O)OCCC3=CC(=C(C=C3)O)O",
+    "InChIKey": "RFWGABANNQMHMZ-ZCHJGGQASA-N"
+  },
+  {
+    "name": "osthole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/osthole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10228,
+    "MolecularFormula": "C15H16O3",
+    "SMILES": "CC(=CCC1=C(C=CC2=C1OC(=O)C=C2)OC)C",
+    "InChIKey": "MBRLOUHOWLUMFF-UHFFFAOYSA-N"
+  },
+  {
+    "name": "oxantel pamoate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oxantel%20pamoate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281086,
+    "MolecularFormula": "C36H32N2O7",
+    "SMILES": "CN1CCCN=C1/C=C/C2=CC(=CC=C2)O.C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O",
+    "InChIKey": "CCOAINFUFGBHBA-UETGHTDLSA-N"
+  },
+  {
+    "name": "oxfendazole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oxfendazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 40854,
+    "MolecularFormula": "C15H13N3O3S",
+    "SMILES": "COC(=O)NC1=NC2=C(N1)C=C(C=C2)S(=O)C3=CC=CC=C3",
+    "InChIKey": "BEZZFPOZAYTVHN-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pd98059",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pd98059/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4713,
+    "MolecularFormula": "C16H13NO3",
+    "SMILES": "COC1=CC=CC(=C1N)C2=CC(=O)C3=CC=CC=C3O2",
+    "InChIKey": "QFWCYNPOPKQOKV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pectin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pectin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 441476,
+    "MolecularFormula": "C6H10O7",
+    "SMILES": "[C@@H]1([C@H]([C@H](O[C@H]([C@@H]1O)O)C(=O)O)O)O",
+    "InChIKey": "AEMOLEFTQBMNLQ-DTEWXJGMSA-N"
+  },
+  {
+    "name": "phenylbutazone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/phenylbutazone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4781,
+    "MolecularFormula": "C19H20N2O2",
+    "SMILES": "CCCCC1C(=O)N(N(C1=O)C2=CC=CC=C2)C3=CC=CC=C3",
+    "InChIKey": "VYMDGNCVAMGZFE-UHFFFAOYSA-N"
+  },
+  {
+    "name": "phenytoin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/phenytoin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1775,
+    "MolecularFormula": "C15H12N2O2",
+    "SMILES": "C1=CC=C(C=C1)C2(C(=O)NC(=O)N2)C3=CC=CC=C3",
+    "InChIKey": "CXOFVDLJLONNDW-UHFFFAOYSA-N"
+  },
+  {
+    "name": "phloroglucinol",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/phloroglucinol/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 359,
+    "MolecularFormula": "C6H6O3",
+    "SMILES": "C1=C(C=C(C=C1O)O)O",
+    "InChIKey": "QCDYQQDYXPDABM-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pi-103",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pi-103/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9884685,
+    "MolecularFormula": "C19H16N4O3",
+    "SMILES": "C1COCCN1C2=NC(=NC3=C2OC4=C3C=CC=N4)C5=CC(=CC=C5)O",
+    "InChIKey": "TUVCWJQQGGETHL-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pictilisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pictilisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 17755052,
+    "MolecularFormula": "C23H27N7O3S2",
+    "SMILES": "CS(=O)(=O)N1CCN(CC1)CC2=CC3=C(S2)C(=NC(=N3)C4=C5C=NNC5=CC=C4)N6CCOCC6",
+    "InChIKey": "LHNIIDJUOCFXAP-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pioglitazone hydrochloride",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pioglitazone%20hydrochloride/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 60560,
+    "MolecularFormula": "C19H21ClN2O3S",
+    "SMILES": "CCC1=CN=C(C=C1)CCOC2=CC=C(C=C2)CC3C(=O)NC(=O)S3.Cl",
+    "InChIKey": "GHUUBYQTCDQWRA-UHFFFAOYSA-N"
+  },
+  {
+    "name": "piperazine citrate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/piperazine%20citrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 15595021,
+    "MolecularFormula": "C24H46N6O14",
+    "SMILES": "C1CNCCN1.C1CNCCN1.C1CNCCN1.C(C(=O)O)C(CC(=O)O)(C(=O)O)O.C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+    "InChIKey": "JDDHUROHDHPVIO-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pirlindole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pirlindole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 68802,
+    "MolecularFormula": "C15H18N2",
+    "SMILES": "CC1=CC2=C(C=C1)N3CCNC4C3=C2CCC4",
+    "InChIKey": "IWVRVEIKCBFZNF-UHFFFAOYSA-N"
+  },
+  {
+    "name": "potassium bromide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/potassium%20bromide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 253877,
+    "MolecularFormula": "BrK",
+    "SMILES": "[K+].[Br-]",
+    "InChIKey": "IOLCXVTUBQKXJR-UHFFFAOYSA-M"
+  },
+  {
+    "name": "prednisolone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/prednisolone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5755,
+    "MolecularFormula": "C21H28O5",
+    "SMILES": "C[C@]12C[C@@H]([C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C)O",
+    "InChIKey": "OIGNJSKKLXVSLS-VWUMJDOOSA-N"
+  },
+  {
+    "name": "prednisone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/prednisone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5865,
+    "MolecularFormula": "C21H26O5",
+    "SMILES": "C[C@]12CC(=O)[C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C",
+    "InChIKey": "XOFYZVNMUHMLCC-ZPOLXVRWSA-N"
+  },
+  {
+    "name": "prifinium bromide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/prifinium%20bromide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 20749,
+    "MolecularFormula": "C22H28BrN",
+    "SMILES": "CC[N+]1(CCC(=C(C2=CC=CC=C2)C3=CC=CC=C3)C1C)CC.[Br-]",
+    "InChIKey": "UCGJZJXOPSNTGZ-UHFFFAOYSA-M"
+  },
+  {
+    "name": "promethazine hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/promethazine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 6014,
+    "MolecularFormula": "C17H21ClN2S",
+    "SMILES": "CC(CN1C2=CC=CC=C2SC3=CC=CC=C31)N(C)C.Cl",
+    "InChIKey": "XXPDBLUZJRXNNZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "propentofylline",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/propentofylline/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4938,
+    "MolecularFormula": "C15H22N4O3",
+    "SMILES": "CCCN1C=NC2=C1C(=O)N(C(=O)N2C)CCCCC(=O)C",
+    "InChIKey": "RBQOQRRFDPXAGN-UHFFFAOYSA-N"
+  },
+  {
+    "name": "propofol",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/propofol/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4943,
+    "MolecularFormula": "C12H18O",
+    "SMILES": "CC(C)C1=C(C(=CC=C1)C(C)C)O",
+    "InChIKey": "OLBCVFGFOZPWHH-UHFFFAOYSA-N"
+  },
+  {
+    "name": "propyl gallate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/propyl%20gallate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 4947,
+    "MolecularFormula": "C10H12O5",
+    "SMILES": "CCCOC(=O)C1=CC(=C(C(=C1)O)O)O",
+    "InChIKey": "ZTHYODDOHIVTJV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pterostilbene",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pterostilbene/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281727,
+    "MolecularFormula": "C16H16O3",
+    "SMILES": "COC1=CC(=CC(=C1)/C=C/C2=CC=C(C=C2)O)OC",
+    "InChIKey": "VLEUZFDZJKSGMX-ONEGZZNKSA-N"
+  },
+  {
+    "name": "pulrodemstat benzenesulfonate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pulrodemstat%20benzenesulfonate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 129096972,
+    "MolecularFormula": "C30H29F2N5O5S",
+    "SMILES": "CN1C(=O)C(=C(N=C1N2CCC(CC2)N)C3=CC(=C(C=C3)C#N)F)C4=CC(=C(C=C4)OC)F.C1=CC=C(C=C1)S(=O)(=O)O",
+    "InChIKey": "AWZCBGWZNHQCIZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "pyrantel pamoate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pyrantel%20pamoate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281033,
+    "MolecularFormula": "C34H30N2O6S",
+    "SMILES": "CN1CCCN=C1/C=C/C2=CC=CS2.C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O",
+    "InChIKey": "AQXXZDYPVDOQEE-MXDQRGINSA-N"
+  },
+  {
+    "name": "quercetin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/quercetin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5280343,
+    "MolecularFormula": "C15H10O7",
+    "SMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+    "InChIKey": "REFJWTPEDVJJIY-UHFFFAOYSA-N"
+  },
+  {
+    "name": "ramipril",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ramipril/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5362129,
+    "MolecularFormula": "C23H32N2O5",
+    "SMILES": "CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@@H](C)C(=O)N2[C@H]3CCC[C@H]3C[C@H]2C(=O)O",
+    "InChIKey": "HDACQVRGBOVJII-JBDAPHQKSA-N"
+  },
+  {
+    "name": "rasagiline",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/rasagiline/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3052776,
+    "MolecularFormula": "C12H13N",
+    "SMILES": "C#CCN[C@@H]1CCC2=CC=CC=C12",
+    "InChIKey": "RUOKEQAAGRXIBM-GFCCVEGCSA-N"
+  },
+  {
+    "name": "reserpine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/reserpine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5770,
+    "MolecularFormula": "C33H40N2O9",
+    "SMILES": "CO[C@H]1[C@@H](C[C@@H]2CN3CCC4=C([C@H]3C[C@@H]2[C@@H]1C(=O)OC)NC5=C4C=CC(=C5)OC)OC(=O)C6=CC(=C(C(=C6)OC)OC)OC",
+    "InChIKey": "QEVHRUUCFGRFIF-MDEJGZGSSA-N"
+  },
+  {
+    "name": "rosmarinic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/rosmarinic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5281792,
+    "MolecularFormula": "C18H16O8",
+    "SMILES": "C1=CC(=C(C=C1C[C@H](C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O",
+    "InChIKey": "DOUMFZQKYFQNTF-WUTVXBCWSA-N"
+  },
+  {
+    "name": "rosuvastatin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/rosuvastatin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 446157,
+    "MolecularFormula": "C22H28FN3O6S",
+    "SMILES": "CC(C)C1=NC(=NC(=C1/C=C/[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C",
+    "InChIKey": "BPRHUIZQVSMCRT-VEUZHWNKSA-N"
+  },
+  {
+    "name": "safinamide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/safinamide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 131682,
+    "MolecularFormula": "C17H19FN2O2",
+    "SMILES": "C[C@@H](C(=O)N)NCC1=CC=C(C=C1)OCC2=CC(=CC=C2)F",
+    "InChIKey": "NEMGRZFTLSKBAP-LBPRGKRZSA-N"
+  },
+  {
+    "name": "sag",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sag/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5284330,
+    "MolecularFormula": "C28H28ClN3OS",
+    "SMILES": "CNC1CCC(CC1)N(CC2=CC(=CC=C2)C3=CC=NC=C3)C(=O)C4=C(C5=CC=CC=C5S4)Cl",
+    "InChIKey": "VFSUUTYAEQOIMW-UHFFFAOYSA-N"
+  },
+  {
+    "name": "samotolisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/samotolisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 57519748,
+    "MolecularFormula": "C23H26N4O3",
+    "SMILES": "C[C@@H](CN1C2=C3C=C(C=CC3=NC=C2N(C1=O)C)C4=CC(=CN=C4)C(C)(C)O)OC",
+    "InChIKey": "ACCFLVVUVBJNGT-AWEZNQCLSA-N"
+  },
+  {
+    "name": "scopolamine butylbromide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/scopolamine%20butylbromide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 6852391,
+    "MolecularFormula": "C21H30BrNO4",
+    "SMILES": "CCCC[N+]1([C@@H]2CC(C[C@H]1[C@H]3[C@@H]2O3)OC(=O)[C@H](CO)C4=CC=CC=C4)C.[Br-]",
+    "InChIKey": "HOZOZZFCZRXYEK-HNHWXVNLSA-M"
+  },
+  {
+    "name": "selegiline",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/selegiline/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 26757,
+    "MolecularFormula": "C13H17N",
+    "SMILES": "C[C@H](CC1=CC=CC=C1)N(C)CC#C",
+    "InChIKey": "MEZLKOACVSPNER-GFCCVEGCSA-N"
+  },
+  {
+    "name": "seletalisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/seletalisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 56928390,
+    "MolecularFormula": "C23H14ClF3N6O",
+    "SMILES": "C1=CC2=CC(=C(N=C2C(=C1)Cl)C3=C[N+](=CC=C3)[O-])[C@H](C(F)(F)F)NC4=NC=NC5=C4N=CC=C5",
+    "InChIKey": "LNLJHGXOFYUARS-OAQYLSRUSA-N"
+  },
+  {
+    "name": "serabelisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/serabelisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 70798655,
+    "MolecularFormula": "C19H17N5O3",
+    "SMILES": "C1COCCN1C(=O)C2=CN=C3N2C=C(C=C3)C4=CC5=C(C=C4)OC(=N5)N",
+    "InChIKey": "BLGWHBSBBJNKJO-UHFFFAOYSA-N"
+  },
+  {
+    "name": "sgc-cbp30",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sgc-cbp30/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 72201027,
+    "MolecularFormula": "C28H33ClN4O3",
+    "SMILES": "CC1=C(C(=NO1)C)C2=CC3=C(C=C2)N(C(=N3)CCC4=CC(=C(C=C4)OC)Cl)C[C@H](C)N5CCOCC5",
+    "InChIKey": "GEPYBHCJBORHCE-SFHVURJKSA-N"
+  },
+  {
+    "name": "sgc0946",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sgc0946/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 56962337,
+    "MolecularFormula": "C28H40BrN7O4",
+    "SMILES": "CC(C)N(CCCNC(=O)NC1=CC=C(C=C1)C(C)(C)C)C[C@@H]2[C@H]([C@H]([C@@H](O2)N3C=C(C4=C(N=CN=C43)N)Br)O)O",
+    "InChIKey": "IQCKJUKAQJINMK-HUBRGWSESA-N"
+  },
+  {
+    "name": "sildenafil",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sildenafil/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 135398744,
+    "MolecularFormula": "C22H30N6O4S",
+    "SMILES": "CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C",
+    "InChIKey": "BNRNXUUZRGQAQC-UHFFFAOYSA-N"
+  },
+  {
+    "name": "sodium 4-phenylbutyrate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%204-phenylbutyrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5258,
+    "MolecularFormula": "C10H11NaO2",
+    "SMILES": "C1=CC=C(C=C1)CCCC(=O)[O-].[Na+]",
+    "InChIKey": "VPZRWNZGLKXFOE-UHFFFAOYSA-M"
+  },
+  {
+    "name": "sodium butyrate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%20butyrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5222465,
+    "MolecularFormula": "C4H7NaO2",
+    "SMILES": "CCCC(=O)[O-].[Na+]",
+    "InChIKey": "MFBOGIVSZKQAPD-UHFFFAOYSA-M"
+  },
+  {
+    "name": "sodium hydrogen sulfide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%20hydrogen%20sulfide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 28015,
+    "MolecularFormula": "HNaS",
+    "SMILES": "[Na+].[SH-]",
+    "InChIKey": "HYHCSLBZRBJJCH-UHFFFAOYSA-M"
+  },
+  {
+    "name": "sodium thiosulfate",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%20thiosulfate/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 24477,
+    "MolecularFormula": "Na2O3S2",
+    "SMILES": "[O-]S(=O)(=S)[O-].[Na+].[Na+]",
+    "InChIKey": "AKHNMLFCWUSKQB-UHFFFAOYSA-L"
+  },
+  {
+    "name": "sonolisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sonolisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 9849735,
+    "MolecularFormula": "C29H35NO8",
+    "SMILES": "CC(=O)O[C@@H]1C[C@]2([C@@H](CCC2=O)C3=C1[C@]4([C@H](OC(=O)/C(=C/N(CC=C)CC=C)/C4=C(C3=O)O)COC)C)C",
+    "InChIKey": "QIUASFSNWYMDFS-NILGECQDSA-N"
+  },
+  {
+    "name": "spermidine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/spermidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1102,
+    "MolecularFormula": "C7H19N3",
+    "SMILES": "C(CCNCCCN)CN",
+    "InChIKey": "ATHGHQPFGPMSJY-UHFFFAOYSA-N"
+  },
+  {
+    "name": "spinosad",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/spinosad/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 17754356,
+    "MolecularFormula": "C83H132N2O20",
+    "SMILES": "CC[C@H]1CCC[C@@H]([C@H](C(=O)C2=C[C@H]3[C@@H]4C[C@@H](C[C@H]4C=C[C@H]3[C@@H]2CC(=O)O1)O[C@H]5[C@@H]([C@@H]([C@H]([C@@H](O5)C)OC)OC)OC)C)O[C@H]6CC[C@@H]([C@H](O6)C)N(C)C.CC[C@H]1CCC[C@@H]([C@H](C(=O)C2=C[C@H]3[C@@H]4C[C@@H](C[C@H]4C(=C[C@H]3[C@@H]2CC(=O)O1)C)O[C@H]5[C@@H]([C@@H]([C@H]([C@@H](O5)C)OC)OC)OC)C)O[C@H]6CC[C@@H]([C@H](O6)C)N(C)C",
+    "InChIKey": "JFLRKDZMHNBDQS-SGSTVUCESA-N"
+  },
+  {
+    "name": "spironolactone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/spironolactone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5833,
+    "MolecularFormula": "C24H32O4S",
+    "SMILES": "CC(=O)S[C@@H]1CC2=CC(=O)CC[C@@]2([C@@H]3[C@@H]1[C@@H]4CC[C@]5([C@]4(CC3)C)CCC(=O)O5)C",
+    "InChIKey": "LXMSZDCAJNLERA-ZHYRCANASA-N"
+  },
+  {
+    "name": "srt 1720",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/srt%201720/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 24180125,
+    "MolecularFormula": "C25H23N7OS",
+    "SMILES": "C1CN(CCN1)CC2=CSC3=NC(=CN23)C4=CC=CC=C4NC(=O)C5=NC6=CC=CC=C6N=C5",
+    "InChIKey": "IASPBORHOMBZMY-UHFFFAOYSA-N"
+  },
+  {
+    "name": "srt 2104",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/srt%202104/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 25108829,
+    "MolecularFormula": "C26H24N6O2S2",
+    "SMILES": "CC1=C(SC(=N1)C2=CN=CC=C2)C(=O)NC3=CC=CC=C3C4=CN5C(=CSC5=N4)CN6CCOCC6",
+    "InChIKey": "LAMQVIQMVKWXOC-UHFFFAOYSA-N"
+  },
+  {
+    "name": "sulfabrom",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfabrom/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 8310,
+    "MolecularFormula": "C12H13BrN4O2S",
+    "SMILES": "CC1=C(C(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C)Br",
+    "InChIKey": "KWXCNODTHBHSIQ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "sulfadimethoxine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfadimethoxine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5323,
+    "MolecularFormula": "C12H14N4O4S",
+    "SMILES": "COC1=NC(=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N)OC",
+    "InChIKey": "ZZORFUFYDOWNEF-UHFFFAOYSA-N"
+  },
+  {
+    "name": "sulfamerazine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfamerazine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5325,
+    "MolecularFormula": "C11H12N4O2S",
+    "SMILES": "CC1=NC(=NC=C1)NS(=O)(=O)C2=CC=C(C=C2)N",
+    "InChIKey": "QPPBRPIAZZHUNT-UHFFFAOYSA-N"
+  },
+  {
+    "name": "sulfamethoxazole",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfamethoxazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "error": "HTTPSConnectionPool(host='pubchem.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /rest/pug/compound/name/sulfamethoxazole/property/SMILES,InChIKey,MolecularFormula/JSON (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))",
+    "CID": 5329,
+    "MolecularFormula": "C10H11N3O3S",
+    "SMILES": "CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N",
+    "InChIKey": "JLKIGFTWXXRPMT-UHFFFAOYSA-N"
+  },
+  {
+    "name": "sulfapyridine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfapyridine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5336,
+    "MolecularFormula": "C11H11N3O2S",
+    "SMILES": "C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N",
+    "InChIKey": "GECHUMIMRBOMGK-UHFFFAOYSA-N"
+  },
+  {
+    "name": "tadalafil",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tadalafil/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 110635,
+    "MolecularFormula": "C22H19N3O4",
+    "SMILES": "CN1CC(=O)N2[C@@H](C1=O)CC3=C([C@H]2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36",
+    "InChIKey": "WOXKDUGGOYFFRN-IIBYNOLFSA-N"
+  },
+  {
+    "name": "tanespimycin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tanespimycin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 6505803,
+    "MolecularFormula": "C31H43N3O8",
+    "SMILES": "C[C@H]1C[C@@H]([C@@H]([C@H](/C=C(/[C@@H]([C@H](/C=C\\C=C(\\C(=O)NC2=CC(=O)C(=C(C1)C2=O)NCC=C)/C)OC)OC(=O)N)\\C)C)O)OC",
+    "InChIKey": "AYUNIORJHRXIBJ-TXHRRWQRSA-N"
+  },
+  {
+    "name": "taurine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/taurine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1123,
+    "MolecularFormula": "C2H7NO3S",
+    "SMILES": "C(CS(=O)(=O)O)N",
+    "InChIKey": "XOAAWQZATWQOTB-UHFFFAOYSA-N"
+  },
+  {
+    "name": "tenalisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tenalisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 86291103,
+    "MolecularFormula": "C23H18FN5O2",
+    "SMILES": "CC[C@@H](C1=C(C(=O)C2=CC=CC=C2O1)C3=CC(=CC=C3)F)NC4=NC=NC5=C4NC=N5",
+    "InChIKey": "HDXDQPRPFRKGKZ-INIZCTEOSA-N"
+  },
+  {
+    "name": "tepoxalin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tepoxalin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 59757,
+    "MolecularFormula": "C20H20ClN3O3",
+    "SMILES": "CN(C(=O)CCC1=NN(C(=C1)C2=CC=C(C=C2)Cl)C3=CC=C(C=C3)OC)O",
+    "InChIKey": "XYKWNRUXCOIMFZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "tg100-115",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tg100-115/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10427712,
+    "MolecularFormula": "C18H14N6O2",
+    "SMILES": "C1=CC(=CC(=C1)O)C2=NC3=C(N=C(N=C3N=C2C4=CC(=CC=C4)O)N)N",
+    "InChIKey": "UJIAQDJKSXQLIT-UHFFFAOYSA-N"
+  },
+  {
+    "name": "theophylline",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/theophylline/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2153,
+    "MolecularFormula": "C7H8N4O2",
+    "SMILES": "CN1C2=C(C(=O)N(C1=O)C)NC=N2",
+    "InChIKey": "ZFXYFBGIUFBOJW-UHFFFAOYSA-N"
+  },
+  {
+    "name": "thioflavin t",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/thioflavin%20t/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 16953,
+    "MolecularFormula": "C17H19ClN2S",
+    "SMILES": "CC1=CC2=C(C=C1)[N+](=C(S2)C3=CC=C(C=C3)N(C)C)C.[Cl-]",
+    "InChIKey": "JADVWWSKYZXRGX-UHFFFAOYSA-M"
+  },
+  {
+    "name": "thioridazine hcl",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/thioridazine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 66062,
+    "MolecularFormula": "C21H27ClN2S2",
+    "SMILES": "CN1CCCCC1CCN2C3=CC=CC=C3SC4=C2C=C(C=C4)SC.Cl",
+    "InChIKey": "NZFNXWQNBYZDAQ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "thymidine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/thymidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5789,
+    "MolecularFormula": "C10H14N2O5",
+    "SMILES": "CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)CO)O",
+    "InChIKey": "IQFYYKKMVGJFEH-XLPZGREQSA-N"
+  },
+  {
+    "name": "thymoquinone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/thymoquinone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 10281,
+    "MolecularFormula": "C10H12O2",
+    "SMILES": "CC1=CC(=O)C(=CC1=O)C(C)C",
+    "InChIKey": "KEQHJBNSCLWCAE-UHFFFAOYSA-N"
+  },
+  {
+    "name": "tolfenamic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tolfenamic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 610479,
+    "MolecularFormula": "C14H12ClNO2",
+    "SMILES": "CC1=C(C=CC=C1Cl)NC2=CC=CC=C2C(=O)O",
+    "InChIKey": "YEZNLOUZAIOMLT-UHFFFAOYSA-N"
+  },
+  {
+    "name": "torsemide",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/torsemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 41781,
+    "MolecularFormula": "C16H20N4O3S",
+    "SMILES": "CC1=CC(=CC=C1)NC2=C(C=NC=C2)S(=O)(=O)NC(=O)NC(C)C",
+    "InChIKey": "NGBFQHCMQULJNZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "tppu",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tppu/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 44142782,
+    "MolecularFormula": "C16H20F3N3O3",
+    "SMILES": "CCC(=O)N1CCC(CC1)NC(=O)NC2=CC=C(C=C2)OC(F)(F)F",
+    "InChIKey": "AAJMQTLFRTZCJK-UHFFFAOYSA-N"
+  },
+  {
+    "name": "trametinib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/trametinib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 11707110,
+    "MolecularFormula": "C26H23FIN5O4",
+    "SMILES": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5",
+    "InChIKey": "LIRYPHYGHXZJBZ-UHFFFAOYSA-N"
+  },
+  {
+    "name": "trandolapril",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/trandolapril/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5484727,
+    "MolecularFormula": "C24H34N2O5",
+    "SMILES": "CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@@H](C)C(=O)N2[C@H]3CCCC[C@@H]3C[C@H]2C(=O)O",
+    "InChIKey": "VXFJYXUZANRPDJ-WTNASJBWSA-N"
+  },
+  {
+    "name": "trichostatin a",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/trichostatin%20a/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 444732,
+    "MolecularFormula": "C17H22N2O3",
+    "SMILES": "C[C@H](/C=C(\\C)/C=C/C(=O)NO)C(=O)C1=CC=C(C=C1)N(C)C",
+    "InChIKey": "RTKIYFITIVXBLE-QEQCGCAPSA-N"
+  },
+  {
+    "name": "trolox",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/trolox/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 40634,
+    "MolecularFormula": "C14H18O4",
+    "SMILES": "CC1=C(C2=C(CCC(O2)(C)C(=O)O)C(=C1O)C)C",
+    "InChIKey": "GLEVLJDDWXEYCO-UHFFFAOYSA-N"
+  },
+  {
+    "name": "tyrphostin ag-1478",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tyrphostin%20ag-1478/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 2051,
+    "MolecularFormula": "C16H14ClN3O2",
+    "SMILES": "COC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC(=CC=C3)Cl)OC",
+    "InChIKey": "GFNNBHLJANVSQV-UHFFFAOYSA-N"
+  },
+  {
+    "name": "u0126-etoh",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/u0126-etoh/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 16220066,
+    "MolecularFormula": "C20H22N6OS2",
+    "SMILES": "CCO.C1=CC=C(C(=C1)N)S/C(=C(/C(=C(/SC2=CC=CC=C2N)\\N)/C#N)\\C#N)/N",
+    "InChIKey": "CFQULUVMLGZVAF-OYJDLGDISA-N"
+  },
+  {
+    "name": "umbralisib",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/umbralisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 72950888,
+    "MolecularFormula": "C31H24F3N5O3",
+    "SMILES": "C[C@@H](C1=C(C(=O)C2=C(O1)C=CC(=C2)F)C3=CC(=CC=C3)F)N4C5=NC=NC(=C5C(=N4)C6=CC(=C(C=C6)OC(C)C)F)N",
+    "InChIKey": "IUVCFHHAEHNCFT-INIZCTEOSA-N"
+  },
+  {
+    "name": "unc0224",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/unc0224/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 44251522,
+    "MolecularFormula": "C26H43N7O2",
+    "SMILES": "CN1CCCN(CC1)C2=NC3=CC(=C(C=C3C(=N2)NC4CCN(CC4)C)OC)OCCCN(C)C",
+    "InChIKey": "XIVUGRBSBIXXJE-UHFFFAOYSA-N"
+  },
+  {
+    "name": "unc0379",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/unc0379/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 78357767,
+    "MolecularFormula": "C23H35N5O2",
+    "SMILES": "COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCCC3)NCCCCCN4CCCC4)OC",
+    "InChIKey": "WEXCGGWTIDNVNT-UHFFFAOYSA-N"
+  },
+  {
+    "name": "valproic acid",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/valproic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 3121,
+    "MolecularFormula": "C8H16O2",
+    "SMILES": "CCCC(CCC)C(=O)O",
+    "InChIKey": "NIJJYAXOARWZEE-UHFFFAOYSA-N"
+  },
+  {
+    "name": "valsartan",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/valsartan/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 60846,
+    "MolecularFormula": "C24H29N5O3",
+    "SMILES": "CCCCC(=O)N(CC1=CC=C(C=C1)C2=CC=CC=C2C3=NNN=N3)[C@@H](C(C)C)C(=O)O",
+    "InChIKey": "ACWBQPMHZXGDFX-QFIPXVFZSA-N"
+  },
+  {
+    "name": "vanillin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/vanillin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1183,
+    "MolecularFormula": "C8H8O3",
+    "SMILES": "COC1=C(C=CC(=C1)C=O)O",
+    "InChIKey": "MWOOGOJBHIARFG-UHFFFAOYSA-N"
+  },
+  {
+    "name": "verteporfin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/verteporfin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "not_found"
+  },
+  {
+    "name": "vorinostat",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/vorinostat/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 5311,
+    "MolecularFormula": "C14H20N2O3",
+    "SMILES": "C1=CC=C(C=C1)NC(=O)CCCCCCC(=O)NO",
+    "InChIKey": "WAEXFXRVDQXREF-UHFFFAOYSA-N"
+  },
+  {
+    "name": "wortmannin",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/wortmannin/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 312145,
+    "MolecularFormula": "C23H24O8",
+    "SMILES": "CC(=O)O[C@@H]1C[C@]2([C@@H](CCC2=O)C3=C1[C@]4([C@H](OC(=O)C5=COC(=C54)C3=O)COC)C)C",
+    "InChIKey": "QDLHCMPXEPAAMD-QAIWCSMKSA-N"
+  },
+  {
+    "name": "xanthine",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/xanthine/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 1188,
+    "MolecularFormula": "C5H4N4O2",
+    "SMILES": "C1=NC2=C(N1)C(=O)NC(=O)N2",
+    "InChIKey": "LRFVTYWOQMYALW-UHFFFAOYSA-N"
+  },
+  {
+    "name": "y-27632",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/y-27632/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 448042,
+    "MolecularFormula": "C14H21N3O",
+    "SMILES": "C[C@H](C1CCC(CC1)C(=O)NC2=CC=NC=C2)N",
+    "InChIKey": "IYOZTVGMEWJPKR-VOMCLLRMSA-N"
+  },
+  {
+    "name": "zuranolone",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/zuranolone/property/SMILES,InChIKey,MolecularFormula/JSON",
+    "status": "ok",
+    "CID": 86294073,
+    "MolecularFormula": "C25H35N3O2",
+    "SMILES": "C[C@]1(CC[C@H]2[C@@H](C1)CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CC[C@@H]4C(=O)CN5C=C(C=N5)C#N)C)O",
+    "InChIKey": "HARRKNSQXBRBGZ-GVKWWOCJSA-N"
+  }
+]

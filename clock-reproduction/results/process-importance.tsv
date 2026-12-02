@@ -1,0 +1,412 @@
+variable	relative_importance	scaled_importance	percentage
+WNT-Beta-catenin signaling pathway	0.680461287498474	1	0.353097094405694
+Histone methylation and demethylation	0.486034393310547	0.714271924413682	0.252207341126035
+Adherens junction organization	0.259651452302933	0.381581519879652	0.134735325948414
+Translation initiation	0.209225326776505	0.307475723631043	0.108568784614409
+Actin polymerization	0.124954238533974	0.183631664033869	0.0648398070112417
+Triacylglycerol transport by lipoproteins	0.0849650055170059	0.124863834398803	0.0440890571225712
+Endoplasmic reticulum quality control system	0.0662027299404144	0.0972909571149746	0.0343531542692465
+Sodium transmembrane transport	0.0156278740614653	0.0229665880316524	0.00810943550238906
+Acetylcholine-mediated control of postsynaptic potential	0	0	0
+Actin filament bundling and crosslinking	0	0	0
+Actin filament capping	0	0	0
+Actin filament nucleation and branching	0	0	0
+Actin filament severing and depolymerization	0	0	0
+Activin receptor signaling	0	0	0
+Acute-phase response	0	0	0
+Adenylyl cyclase signaling pathway	0	0	0
+Adiponectin receptor signaling	0	0	0
+Adrenergic receptor signaling	0	0	0
+Adrenocorticotropic hormone receptor signaling	0	0	0
+Alternative complement pathway	0	0	0
+Alternative end joining DSB repair	0	0	0
+Amination of alpha-keto acids and deamination of amino acids	0	0	0
+Amyloid plaque organization	0	0	0
+Amyloid precursor protein cleavage	0	0	0
+Anchoring of nuclear membrane to cytoskeleton	0	0	0
+Androgen receptor signaling	0	0	0
+Androgen synthesis	0	0	0
+Angiotensin receptor signaling	0	0	0
+Anterograde vesicle traffic from ER to Golgi	0	0	0
+Antidiuretic hormone receptor signaling	0	0	0
+Antigen presentation via MHC class I molecules	0	0	0
+Antigen presentation via MHC class II molecules	0	0	0
+Apoptosis caspase pathway	0	0	0
+Apoptosome assembly	0	0	0
+Aspartate and arginine metabolism	0	0	0
+Axonal intermediate filament dynamics	0	0	0
+Base excision repair	0	0	0
+Basement membrane assembly and organization	0	0	0
+Basement membrane attachment to cell surface	0	0	0
+Betaglycan signaling	0	0	0
+Beta-oxidation	0	0	0
+Bicarbonate transmembrane transport	0	0	0
+Bile acid secretion and re-absorbtion	0	0	0
+Bile acid synthesis from cholesterol	0	0	0
+Bone morphogenetic protein receptor signaling	0	0	0
+Bradykinin receptor signaling	0	0	0
+Calcineurin-NFAT signaling pathway	0	0	0
+Calcitonin receptor signaling	0	0	0
+Calcium transmembrane transport	0	0	0
+CAM kinase signaling pathway	0	0	0
+Cannabinoid receptor signaling	0	0	0
+Cardiomyocyte pacemaker current generation	0	0	0
+Cardiomyocyte repolarization during action potential and hyperpolarization	0	0	0
+Carnitine biosynthesis and transport	0	0	0
+Catecholamine metabolism	0	0	0
+Caveolin-mediated endocytosis	0	0	0
+CD44-Mediated leukocyte rolling	0	0	0
+Cell cycle arrest in response to DNA damage	0	0	0
+Cellular cholesterol uptake and efflux	0	0	0
+Cellular iron storage	0	0	0
+Cellular iron uptake	0	0	0
+Centriolar satelites organization	0	0	0
+Centrosome duplication	0	0	0
+Centrosome maturation	0	0	0
+Centrosome organization	0	0	0
+Centrosome separation	0	0	0
+Chaperone mediated protein folding in ER	0	0	0
+Chloride transmembrane transport	0	0	0
+Cholesterol esterification	0	0	0
+Cholesterol synthesis	0	0	0
+Cholesterol transport by lipoproteins	0	0	0
+Cholesterol-sensitive control of SREBP activation	0	0	0
+Chondroitin sulfate and dermatan sulfate synthesis	0	0	0
+Chromatin organization by insulator proteins	0	0	0
+Chromatin organization by Polycomb repressive complexes	0	0	0
+Ciliary transition zone organization	0	0	0
+Citric acid cycle	0	0	0
+Class switch recombination	0	0	0
+Classical complement pathway	0	0	0
+Clathrin-mediated endocytosis	0	0	0
+Clathrin-mediated vesicle traffic from TGN to endosomal lysosomal system	0	0	0
+Cleavage of ER signal peptide	0	0	0
+Coagulation cascade	0	0	0
+Coagulation factor synthesis and vitamin K metabolism	0	0	0
+Cobalamin metabolism	0	0	0
+Collagen fiber crosslinking	0	0	0
+Collagen fibril organization by fibril-associated bridges	0	0	0
+Connection of muscle sarcomere to extracellular matrix	0	0	0
+Connection of muscle sarcomere to plasma membrane	0	0	0
+Contractile ring constriction	0	0	0
+Contractile ring formation	0	0	0
+Copper transmembrane transport	0	0	0
+Corticotropin-releasing hormone receptor signaling	0	0	0
+C-type lectin receptor signaling	0	0	0
+Cytoplasmic core snRNP assembly	0	0	0
+Cytoplasmic protein acetylation and deacetylation	0	0	0
+Cytoplasmic RNA deadadenylation	0	0	0
+Desaturation of fatty acids	0	0	0
+Desmosome organization	0	0	0
+Discoidin domain receptor signaling	0	0	0
+DNA cleavage	0	0	0
+DNA replication elongation	0	0	0
+DNA replication initiation	0	0	0
+Dopamine-mediated control of postsynaptic potential	0	0	0
+Drug and toxin export via multidrug resistance-associated proteins	0	0	0
+Early endosome dynamics	0	0	0
+Eicosanoid metabolism	0	0	0
+Elastin cross-linking and assembly	0	0	0
+Electron transport chain	0	0	0
+Endogenous control of complement activity	0	0	0
+Endoplasmic reticulum tubulus maintenance	0	0	0
+Endothelin receptor signaling	0	0	0
+Ephrin receptor signaling	0	0	0
+Epidermal growth factor receptor signaling	0	0	0
+Epithelial intermediate filament dynamics	0	0	0
+Equatorial RhoA activation	0	0	0
+ER unfolded protein response pathway	0	0	0
+Erythropoietin receptor signaling	0	0	0
+Estrogen receptor signaling	0	0	0
+Estrogen synthesis	0	0	0
+Eukaryotic axoneme organization	0	0	0
+Eukaryotic basal body organization	0	0	0
+Eukaryotic intraflagellar transport	0	0	0
+Eukaryotic kinetochore dynamics	0	0	0
+Eukaryotic transition zone organization	0	0	0
+Exosome secretion	0	0	0
+Extracellular matrix breakdown by adamalysins	0	0	0
+Extracellular matrix breakdown by cathepsins	0	0	0
+Extracellular matrix breakdown by heparanases	0	0	0
+Extracellular matrix breakdown by matrix metalloproteases	0	0	0
+Extracellular matrix breakdown by serine proteases	0	0	0
+Extrinsic apoptosis pathway	0	0	0
+Fanconi anemia interstrand cross-link repair pathway	0	0	0
+Fatty acid elongation	0	0	0
+Fatty acid omega-hydroxylation	0	0	0
+Fatty acid transfer between membranes	0	0	0
+Fatty acid transport by Carnitine shuttle	0	0	0
+Fibrillar collagen core structure organization	0	0	0
+Fibrillin synthesis	0	0	0
+Fibroblast growth factor receptor signaling	0	0	0
+Fibulin receptor signaling	0	0	0
+Filopodium organization	0	0	0
+Focal adhesion organization	0	0	0
+Folate cycle	0	0	0
+Follicle stimulating hormone receptor signaling	0	0	0
+Free radical generation by NADPH oxidase	0	0	0
+Fructose and mannose metabolism	0	0	0
+G2 M transition checkpoint	0	0	0
+GABA metabolism	0	0	0
+GABA-mediated control of postsynaptic potential	0	0	0
+Galactose metabolism	0	0	0
+Gap junction organization	0	0	0
+Gastric inhibitory polypeptide receptor signaling	0	0	0
+Gastrin and cholecystokinin B receptor signaling	0	0	0
+Ghrelin receptor signaling	0	0	0
+Glucocorticoid receptor signaling	0	0	0
+Glutamate and glutamine metabolism	0	0	0
+Glutamate-mediated control of postsynaptic potential	0	0	0
+Gluthatione conjugation	0	0	0
+Glycine-mediated control of postsynaptic potential	0	0	0
+Glycogen synthesis and glycogenolysis	0	0	0
+Glycolysis and Gluconeogenesis	0	0	0
+Glyoxylate metabolism	0	0	0
+GPI-anchor synthesis and attachment to protein	0	0	0
+G-protein coupled receptor signaling pathway	0	0	0
+Granulocyte macrophage colony-stimulating factor receptor signaling	0	0	0
+Granulocyte-colony stimulating factor receptor signaling	0	0	0
+Growth differentiation factor receptor signaling	0	0	0
+Growth hormone receptor signaling	0	0	0
+Hedgehog receptor signaling	0	0	0
+Heme degradation to bilirubin	0	0	0
+Heme synthesis	0	0	0
+Hemidesmosome organization	0	0	0
+Hemoglobin and myoglobin synthesis	0	0	0
+Heparin and heparan sulfate synthesis	0	0	0
+Heparin-binding EGF-like growth factor receptor signaling	0	0	0
+HIF-1 receptor signaling pathway	0	0	0
+Hippo signaling	0	0	0
+Histamine metabolism	0	0	0
+Histone acetylation and deactylation	0	0	0
+Histone phosphorylation and dephosphorylation	0	0	0
+Histone ubiquitination and deubiquitination	0	0	0
+Homologous recombination DSB repair	0	0	0
+Hyaluronan receptor CD44 signaling	0	0	0
+Hyaluronan synthesis	0	0	0
+Hydrogen transmembrane transport	0	0	0
+Immunoproteasome organization	0	0	0
+Inhibin receptor signaling	0	0	0
+Inhibition of amyloid aggregation, amyloid degradation and uptake	0	0	0
+Inhibition of apoptosis	0	0	0
+Inhibition of matrix metalloproteinase and adamalysin activity	0	0	0
+Inositol metabolism and transport	0	0	0
+Insulin receptor signaling	0	0	0
+Integrin receptor signaling	0	0	0
+Integrin-mediated leukocyte rolling	0	0	0
+Interferon alpha receptor signaling	0	0	0
+Interferon beta receptor signaling	0	0	0
+Interferon gamma receptor signaling	0	0	0
+Interferon receptor signaling	0	0	0
+Interleukin 1 receptor signaling	0	0	0
+Interleukin 4 receptor signaling	0	0	0
+Intestinal absorption and excretion of cholesterol	0	0	0
+Intracellular bridge abscission	0	0	0
+Intracellular bridge assembly	0	0	0
+Intrinsic apoptosis pathway	0	0	0
+JAK-STAT signaling pathway	0	0	0
+Keton body metabolism	0	0	0
+Lamellipodium organization	0	0	0
+Large ribosomal subunit organization	0	0	0
+Late endosome dynamics	0	0	0
+Lectin complement pathway	0	0	0
+Leptin receptor signaling	0	0	0
+Leukemia inhibitory factor receptor signaling	0	0	0
+Leukocyte transmigration through endothelial cells	0	0	0
+Linkage of nucleoskeleton and cytoskeleton	0	0	0
+Lipid droplet biogenesis	0	0	0
+Lipid droplet mitochondria interaction	0	0	0
+Lipid transfer between membrane leaflets	0	0	0
+Lysine metabolism	0	0	0
+Lysosomal acidification	0	0	0
+Lysosomal glycoprotein degradation	0	0	0
+Lysosomal glycosaminoglycan degradation	0	0	0
+Lysosomal lipid degradation	0	0	0
+Macroautophagy	0	0	0
+Macrophage migration inhibitory factor signaling	0	0	0
+Mammalian target of rapamycin signaling pathway	0	0	0
+MAPK signaling pathway	0	0	0
+MDA-5 receptor signaling	0	0	0
+Membrane attack complex formation	0	0	0
+Metabolism of branched-chain amino acids	0	0	0
+Metaphase to anaphase checkpoint	0	0	0
+Methionine cycle	0	0	0
+Microtubule assistance of vesicle traffic between Golgi and ER	0	0	0
+Microtubule crosslinking and bundling	0	0	0
+Microtubule depolymerization, severing and catastrophe	0	0	0
+Microtubule destabilization	0	0	0
+Microtubule nucleation and rescue	0	0	0
+Microtubule plus-end tracking	0	0	0
+Microtubule polymerization	0	0	0
+Microtubule stabilization	0	0	0
+Microtubule-based secretory vesicle traffic	0	0	0
+Mineralocorticoid receptor signaling	0	0	0
+Mismatch repair	0	0	0
+Mitochondrial fission	0	0	0
+Mitochondrial fusion	0	0	0
+Mitochondrial transport	0	0	0
+Mitochondrial uncoupling by mitochondrial anion carrier proteins	0	0	0
+Mitotic chromosome condensation	0	0	0
+Mitotic H3 phosphorylation	0	0	0
+Mitotic spindle assembly	0	0	0
+Motilin receptor signaling	0	0	0
+mRNA decapping and 5' degradation	0	0	0
+mRNA degradation, storing and translational repression by cytoplasmic processing bodies	0	0	0
+Multivesicular body dynamics	0	0	0
+Muscarinic receptor signaling	0	0	0
+Myelin biogenesis and maturation	0	0	0
+Myofibril formation	0	0	0
+Natriuretic peptide receptor signaling	0	0	0
+Necrosome formation	0	0	0
+Nerve growth factor receptor signaling	0	0	0
+Neuregulin receptor signaling	0	0	0
+Neuronal membrane depolarization during action potential	0	0	0
+Neuronal membrane repolarization during action potential and hyperpolarization	0	0	0
+Neuronal pacemaker current generation	0	0	0
+NFkB signaling pathway	0	0	0
+Niacin metabolism	0	0	0
+Nitric oxide signaling pathway	0	0	0
+Nodal growth differentiation factor receptor signaling	0	0	0
+NOD-like receptor signaling	0	0	0
+Non-homologous end joining DSB repair	0	0	0
+Nonsense-mediated mRNA decay pathway	0	0	0
+Non-vesicular ceramide transport	0	0	0
+Non-vesicular oxysterol transport	0	0	0
+Non-vesicular phospholipid transport	0	0	0
+Notch receptor signaling	0	0	0
+Nuclear Drosha-mediated microRNA processing	0	0	0
+Nuclear envelope maintenance	0	0	0
+Nuclear intermediate filaments	0	0	0
+Nuclear mRNA export	0	0	0
+Nuclear pore complex organization	0	0	0
+Nuclear protein import	0	0	0
+Nucleosome assembly	0	0	0
+Nucleosome disassembly	0	0	0
+Nucleosome remodeling	0	0	0
+Nucleotide excision repair	0	0	0
+Oncostatin-M receptor signaling	0	0	0
+Osteonectin receptor signaling	0	0	0
+Parathyroid hormone receptor signaling	0	0	0
+Pentose phosphate pathway	0	0	0
+Peroxisome proliferator-activated receptor gamma signaling	0	0	0
+Phase I biotransformation via alcohol dehydrogenases	0	0	0
+Phase I biotransformation via cytochrome P450	0	0	0
+Phase I biotransformation via flavin-containing monooxygenases	0	0	0
+Phenylalanine catabolism	0	0	0
+Phosphate transmembrane transport	0	0	0
+Phosphoglyceride biosynthesis	0	0	0
+Phosphoglyceride remodelling via Lands cycle	0	0	0
+PI3 kinase AKT signaling pathway	0	0	0
+Platelet-derived growth factor receptor signaling	0	0	0
+Polyol pathway	0	0	0
+Potassium transmembrane transport	0	0	0
+Pre-catalytic spliceosome assembly	0	0	0
+Pre-mRNA 3-end-cleavage and polyadenylation	0	0	0
+Pre-mRNA capping	0	0	0
+Pre-spliceosome assembly	0	0	0
+Procollagen cleavage into collagen	0	0	0
+Procollagen processing in the ER	0	0	0
+Progestagen synthesis	0	0	0
+Prolactin receptor signaling	0	0	0
+Proline metabolism	0	0	0
+Prostaglandin E2 receptor signaling	0	0	0
+Proteasomal regulatory particle organization	0	0	0
+Protein acylation	0	0	0
+Protein farnesylation and geranylation	0	0	0
+Protein import accross inner mitochondrial membrane machinery	0	0	0
+Protein import accross outer mitochondrial membrane machinery	0	0	0
+Protein import accross peroxisomal membrane	0	0	0
+Protein N-linked glycosylation in ER	0	0	0
+Protein O-linked glycosylation in Golgi Apparatus	0	0	0
+Protein palmitoylation	0	0	0
+Protein polyubiquitination	0	0	0
+Purine catabolism	0	0	0
+Purine synthesis and salvage	0	0	0
+Purinergic P1 receptor signaling	0	0	0
+Purinergic P2X receptor signaling	0	0	0
+Purinergic P2Y receptor signaling	0	0	0
+Pyrimidine synthesis and salvage	0	0	0
+Rank signaling	0	0	0
+Ras signaling pathway	0	0	0
+Recycling endosome dynamics	0	0	0
+Regulation of coagulation cascade by protein C	0	0	0
+Regulation of iron homeostasis	0	0	0
+Regulation of proteasomal proteolysis by signalosome	0	0	0
+Regulation of RNA polymerase II by elongation factors	0	0	0
+Restriction point	0	0	0
+Retinoic acid receptor signaling	0	0	0
+Retinol metabolism	0	0	0
+Retrograde vesicle traffic from endosome to TGN	0	0	0
+Retrograde vesicle traffic from Golgi to ER	0	0	0
+Riboflavin metabolism	0	0	0
+Ribonucleoprotein assembly	0	0	0
+Ribonucleoprotein nuclear export	0	0	0
+Ribonucleotide reduction	0	0	0
+RIG-I-like receptor signaling	0	0	0
+RNA 3' degradation by exosome	0	0	0
+RNA editing	0	0	0
+Roundabout signaling	0	0	0
+rRNA processing	0	0	0
+rRNA transcription	0	0	0
+Sarcoplasmic reticulum organization	0	0	0
+Selectin-mediated Leukocyte rolling	0	0	0
+Semaphorin signaling	0	0	0
+Serine and glycine metabolism	0	0	0
+Serotonin and melatonin synthesis	0	0	0
+Serotonin-mediated control of postsynaptic potential	0	0	0
+Sister chromatid attachment to mitotic spindle	0	0	0
+Sister chromatid cohesion	0	0	0
+Sister chromatid segregation	0	0	0
+Small ribosomal subunit organization	0	0	0
+snRNA transcription	0	0	0
+Somatostatin receptor signaling	0	0	0
+Sphingolipid metabolism	0	0	0
+Spliceosome disassembly and mRNA release	0	0	0
+Step 1 and step 2 catalysis during pre-mRNA splicing	0	0	0
+Sulfonation	0	0	0
+Syndecan ectodomain shedding	0	0	0
+Syndecan receptor signaling	0	0	0
+Target RNA degradation, inhibition or destabilization by RICS or RITS	0	0	0
+Telomere replication	0	0	0
+Tenascin receptor signaling	0	0	0
+Thiamine metabolism	0	0	0
+Thin myofilament organization	0	0	0
+Thrombopoietin receptor signaling	0	0	0
+Thrombospondin receptor signaling	0	0	0
+Thyroid hormone receptor signaling	0	0	0
+Thyroid-hormone synthesis	0	0	0
+Thyroid-stimulating hormone receptor signaling	0	0	0
+Tight junction organization	0	0	0
+Toll-like receptor signaling	0	0	0
+Transamination pathways	0	0	0
+Transcription by rna polymerase II	0	0	0
+Transcription initiation by general transcription factors	0	0	0
+Transcription regulation by chromatin remodeling	0	0	0
+Transcription regulation by mediator	0	0	0
+Transcription repression	0	0	0
+Transcription termination	0	0	0
+Transforming growth factor beta receptor signaling	0	0	0
+Translation elongation	0	0	0
+Translation termination	0	0	0
+Transmembrane glucose transport	0	0	0
+Triacylglycerol hydrolysis and mobilization	0	0	0
+Triacylglycerol metabolism	0	0	0
+Tryptophan metabolism	0	0	0
+Tumor necrosis factor beta receptor signaling	0	0	0
+Tyrosine metabolism	0	0	0
+U1 snRNP assembly	0	0	0
+U2 snRNP assembly	0	0	0
+U4-U6-U5 tri-snRNP assembly	0	0	0
+Ubiquinone biosynthesis	0	0	0
+Urea cycle	0	0	0
+Vascular endothelial growth factor receptor signaling	0	0	0
+Vasoactive intestinal peptide receptor signaling	0	0	0
+VDJ recombination	0	0	0
+Vesicle fusion with plasma membrane	0	0	0
+Vesicle tethering at plasma membrane	0	0	0
+Vimentin-like intermediate filament dynamics	0	0	0
+Vitamin D metabolism	0	0	0
+Vitamin D receptor signaling	0	0	0
+Water transmembrane transport	0	0	0
+Z-disc organization	0	0	0
+Zinc transmembrane transport	0	0	0

@@ -1,0 +1,9 @@
+{
+  "name": "gambogic acid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/gambogic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9852185,
+  "MolecularFormula": "C38H44O8",
+  "SMILES": "CC(=CCC[C@@]1(C=CC2=C(C3=C(C(=C2O1)CC=C(C)C)O[C@@]45[C@H]6C[C@@H](C=C4C3=O)C(=O)[C@@]5(OC6(C)C)C/C=C(/C)\\C(=O)O)O)C)C",
+  "InChIKey": "GEZHEQNLKAOMCA-RRZNCOCZSA-N"
+}

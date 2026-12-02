@@ -1,0 +1,7 @@
+study_tables/input/
+clock-run/
+upstream-clock/
+GSE326022_S9-S20_Processed.txt.gz
+__pycache__/
+*.pyc
+

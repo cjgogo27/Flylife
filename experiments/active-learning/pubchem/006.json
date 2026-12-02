@@ -1,0 +1,9 @@
+{
+  "name": "acarbose",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acarbose/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9811704,
+  "MolecularFormula": "C25H43NO18",
+  "SMILES": "C[C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@H](O[C@@H]([C@@H]([C@H]2O)O)O[C@H]([C@@H](CO)O)[C@@H]([C@H](C=O)O)O)CO)O)O)N[C@H]3C=C([C@H]([C@@H]([C@H]3O)O)O)CO",
+  "InChIKey": "CEMXHAPUFJOOSV-XGWNLRGSSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "oclacitinib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oclacitinib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 44631938,
+  "MolecularFormula": "C15H23N5O2S",
+  "SMILES": "CNS(=O)(=O)CC1CCC(CC1)N(C)C2=NC=NC3=C2C=CN3",
+  "InChIKey": "HJWLJNBZVZDLAQ-UHFFFAOYSA-N"
+}

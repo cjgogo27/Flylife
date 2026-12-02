@@ -1,0 +1,209 @@
+{
+  "per_protocol_directional": {
+    "LR": {
+      "comparators": [
+        "L",
+        "R"
+      ],
+      "per_trial": {
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LR": 82.11,
+            "L": 79.06,
+            "R": 75.17
+          },
+          "n_by_arm": {
+            "LR": 150,
+            "L": 151,
+            "R": 146
+          },
+          "days_above_largest_constituent": 3.049999999999997
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "L": 0.006537410547932768,
+        "R": 2.2039093739198954e-06
+      },
+      "iut_p": 0.006537410547932768,
+      "avg_trial_median_gain_days": 3.049999999999997,
+      "conditional_bootstrap_95pct": [
+        0.0,
+        6.939999999999998
+      ],
+      "holm_iut_p": 0.013074821095865536
+    },
+    "LT": {
+      "comparators": [
+        "L",
+        "T"
+      ],
+      "per_trial": {
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LT": 89.21,
+            "L": 79.06,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "LT": 153,
+            "L": 151,
+            "T": 146
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "L": 6.707351485096329e-10,
+        "T": 0.009935949360531398
+      },
+      "iut_p": 0.009935949360531398,
+      "avg_trial_median_gain_days": 5.209999999999994,
+      "conditional_bootstrap_95pct": [
+        0.0,
+        8.269999999999996
+      ],
+      "holm_iut_p": 0.013074821095865536
+    },
+    "RT": {
+      "comparators": [
+        "R",
+        "T"
+      ],
+      "per_trial": {
+        "E4. L+R+T(2)": {
+          "medians": {
+            "RT": 89.21,
+            "R": 75.17,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "RT": 151,
+            "R": 146,
+            "T": 146
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "R": 1.087802247078004e-26,
+        "T": 5.549075541029945e-07
+      },
+      "iut_p": 5.549075541029945e-07,
+      "avg_trial_median_gain_days": 5.209999999999994,
+      "conditional_bootstrap_95pct": [
+        2.3100000000000023,
+        10.159999999999997
+      ],
+      "holm_iut_p": 2.219630216411978e-06
+    },
+    "LRT": {
+      "comparators": [
+        "LR",
+        "LT",
+        "RT"
+      ],
+      "per_trial": {
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LRT": 92.27,
+            "LR": 82.11,
+            "LT": 89.21,
+            "RT": 89.21
+          },
+          "n_by_arm": {
+            "LRT": 150,
+            "LR": 150,
+            "LT": 153,
+            "RT": 151
+          },
+          "days_above_largest_constituent": 3.0600000000000023
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "LR": 1.5016964279719493e-14,
+        "LT": 2.9164403198704807e-07,
+        "RT": 0.0013066956704552274
+      },
+      "iut_p": 0.0013066956704552274,
+      "avg_trial_median_gain_days": 3.0600000000000023,
+      "conditional_bootstrap_95pct": [
+        0.0,
+        5.210000000000008
+      ],
+      "holm_iut_p": 0.003920087011365682
+    }
+  },
+  "two_sided": {
+    "LR": {
+      "two_sided_logrank_p": {
+        "L": 0.013074821095865536,
+        "R": 4.407818747839791e-06
+      },
+      "iut_max_two_sided": 0.013074821095865536,
+      "holm_iut_two_sided": 0.026149642191731073
+    },
+    "LT": {
+      "two_sided_logrank_p": {
+        "L": 1.3414702970192658e-09,
+        "T": 0.019871898721062795
+      },
+      "iut_max_two_sided": 0.019871898721062795,
+      "holm_iut_two_sided": 0.026149642191731073
+    },
+    "RT": {
+      "two_sided_logrank_p": {
+        "R": 2.175604494156008e-26,
+        "T": 1.109815108205989e-06
+      },
+      "iut_max_two_sided": 1.109815108205989e-06,
+      "holm_iut_two_sided": 4.439260432823956e-06
+    },
+    "LRT": {
+      "two_sided_logrank_p": {
+        "LR": 3.0033928559438986e-14,
+        "LT": 5.832880639740961e-07,
+        "RT": 0.002613391340910455
+      },
+      "iut_max_two_sided": 0.002613391340910455,
+      "holm_iut_two_sided": 0.007840174022731364
+    }
+  },
+  "exploratory_rmst": {
+    "tau": 90.0,
+    "method": "KM area from age zero to day 90. Secondary fixed cutoff after seeing lifespan estimates, 5000 animal-level bootstrap draws, no vial identifiers. No familywise adjustment of these descriptive intervals.",
+    "draws": 5000,
+    "mean_time_through_tau_days": {
+      "R": 71.95696369198032,
+      "T": 79.88595890410957,
+      "RT": 84.94165562913909
+    },
+    "at_risk_before_tau": {
+      "R": 9,
+      "T": 46,
+      "RT": 73
+    },
+    "rt_minus": {
+      "R": {
+        "rmst_gain_days": 12.984691937158772,
+        "individual_conditional_95pct": [
+          10.39282386827542,
+          15.620436334381637
+        ]
+      },
+      "T": {
+        "rmst_gain_days": 5.05569672502952,
+        "individual_conditional_95pct": [
+          2.820813220085292,
+          7.405029268348007
+        ]
+      },
+      "larger_of_two": {
+        "rmst_gain_days": 5.05569672502952,
+        "individual_conditional_95pct": [
+          2.820813220085292,
+          7.405029268348007
+        ]
+      }
+    }
+  }
+}

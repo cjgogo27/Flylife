@@ -1,0 +1,9 @@
+{
+  "name": "iwp-2",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iwp-2/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2155128,
+  "MolecularFormula": "C22H18N4O2S3",
+  "SMILES": "CC1=CC2=C(C=C1)N=C(S2)NC(=O)CSC3=NC4=C(C(=O)N3C5=CC=CC=C5)SCC4",
+  "InChIKey": "WRKPZSMRWPJJDH-UHFFFAOYSA-N"
+}

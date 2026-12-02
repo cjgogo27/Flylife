@@ -1,0 +1,9 @@
+{
+  "name": "xanthine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/xanthine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1188,
+  "MolecularFormula": "C5H4N4O2",
+  "SMILES": "C1=NC2=C(N1)C(=O)NC(=O)N2",
+  "InChIKey": "LRFVTYWOQMYALW-UHFFFAOYSA-N"
+}

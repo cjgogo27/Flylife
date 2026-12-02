@@ -1,0 +1,9 @@
+{
+  "name": "levothyroxine sodium",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levothyroxine%20sodium/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 23666112,
+  "MolecularFormula": "C15H10I4NNaO4",
+  "SMILES": "C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)C[C@@H](C(=O)[O-])N.[Na+]",
+  "InChIKey": "YDTFRJLNMPSCFM-YDALLXLXSA-M"
+}

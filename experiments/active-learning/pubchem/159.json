@@ -1,0 +1,9 @@
+{
+  "name": "promethazine hcl",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/promethazine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 6014,
+  "MolecularFormula": "C17H21ClN2S",
+  "SMILES": "CC(CN1C2=CC=CC=C2SC3=CC=CC=C31)N(C)C.Cl",
+  "InChIKey": "XXPDBLUZJRXNNZ-UHFFFAOYSA-N"
+}

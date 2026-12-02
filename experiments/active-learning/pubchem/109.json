@@ -1,0 +1,9 @@
+{
+  "name": "mavacoxib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mavacoxib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9843089,
+  "MolecularFormula": "C16H11F4N3O2S",
+  "SMILES": "C1=CC(=CC=C1C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F)F",
+  "InChIKey": "TTZNQDOUNXBMJV-UHFFFAOYSA-N"
+}

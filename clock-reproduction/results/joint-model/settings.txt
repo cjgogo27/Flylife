@@ -1,0 +1,2 @@
+list(n_iter = 2000000L, n_burnin = 100000L, n_thin = 10L, n_chains = 3L, 
+    seed = 123L, cores = 3L)

@@ -1,0 +1,9 @@
+panel	source_records	distinct_donors	match	shared_samples
+5a	30	5	donor plus intervention; well-level IDs linking RNA and phenotype unavailable	
+5b	30	5	donor plus intervention; well-level IDs linking RNA and phenotype unavailable	
+5c	18	3	donor plus intervention; well-level IDs linking RNA and phenotype unavailable	
+5d	18	3	donor plus intervention; well-level IDs linking RNA and phenotype unavailable	
+5e	24	6	exact RNA SampleID; GSVA shares RNA assay with Clock	24
+5f	24	6	exact RNA SampleID; GSVA shares RNA assay with Clock	24
+5g	24	6	exact RNA SampleID; GSVA shares RNA assay with Clock	24
+5h	24	6	exact RNA SampleID; GSVA shares RNA assay with Clock	24

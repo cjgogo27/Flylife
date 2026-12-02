@@ -1,0 +1,9 @@
+{
+  "name": "tepoxalin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tepoxalin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 59757,
+  "MolecularFormula": "C20H20ClN3O3",
+  "SMILES": "CN(C(=O)CCC1=NN(C(=C1)C2=CC=C(C=C2)Cl)C3=CC=C(C=C3)OC)O",
+  "InChIKey": "XYKWNRUXCOIMFZ-UHFFFAOYSA-N"
+}

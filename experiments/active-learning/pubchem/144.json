@@ -1,0 +1,9 @@
+{
+  "name": "oxfendazole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oxfendazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 40854,
+  "MolecularFormula": "C15H13N3O3S",
+  "SMILES": "COC(=O)NC1=NC2=C(N1)C=C(C=C2)S(=O)C3=CC=CC=C3",
+  "InChIKey": "BEZZFPOZAYTVHN-UHFFFAOYSA-N"
+}

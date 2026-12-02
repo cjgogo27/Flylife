@@ -1,0 +1,9 @@
+{
+  "name": "sodium hydrogen sulfide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%20hydrogen%20sulfide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 28015,
+  "MolecularFormula": "HNaS",
+  "SMILES": "[Na+].[SH-]",
+  "InChIKey": "HYHCSLBZRBJJCH-UHFFFAOYSA-M"
+}

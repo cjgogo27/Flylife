@@ -1,0 +1,34 @@
+{
+  "source_sha256": "4bf40d95058d6d60e76cc203282448a28659cf5ae0b49d63a18f3a331fce4ece",
+  "published_rows": 93,
+  "candidate_rows": 89,
+  "candidate_strata": {
+    "DEG": 78,
+    "nonDEG": 11
+  },
+  "matched_rank_sums": 92,
+  "missing_components": [
+    "ATG5"
+  ],
+  "source_borda_is_ordinal_rank": false,
+  "candidate_sum_range": [
+    2,
+    241
+  ],
+  "candidate_sum_median": 94,
+  "SRSF1": {
+    "gene_symbol": "SRSF1",
+    "DEG": "DEG",
+    "ag_ DEGscore": 0.375,
+    "d_ DEGscore": 1.484,
+    "ag_rank": 73,
+    "d_rank": 153,
+    "ag_ns": 95500,
+    "d_ns": 479000,
+    "Borda": 226,
+    "Library category": "Candidate",
+    "recalculated_borda": 226,
+    "audit": "matched",
+    "rank_within_selected_candidates": 81
+  }
+}

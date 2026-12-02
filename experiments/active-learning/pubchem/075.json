@@ -1,0 +1,9 @@
+{
+  "name": "geldanamycin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/geldanamycin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5288382,
+  "MolecularFormula": "C29H40N2O9",
+  "SMILES": "C[C@H]1C[C@@H]([C@@H]([C@H](/C=C(/[C@@H]([C@H](/C=C\\C=C(\\C(=O)NC2=CC(=O)C(=C(C1)C2=O)OC)/C)OC)OC(=O)N)\\C)C)O)OC",
+  "InChIKey": "QTQAWLPCGQOSGP-KSRBKZBZSA-N"
+}

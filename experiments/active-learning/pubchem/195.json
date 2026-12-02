@@ -1,0 +1,10 @@
+{
+  "name": "sulfamethoxazole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfamethoxazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "error": "HTTPSConnectionPool(host='pubchem.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /rest/pug/compound/name/sulfamethoxazole/property/SMILES,InChIKey,MolecularFormula/JSON (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))",
+  "CID": 5329,
+  "MolecularFormula": "C10H11N3O3S",
+  "SMILES": "CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N",
+  "InChIKey": "JLKIGFTWXXRPMT-UHFFFAOYSA-N"
+}

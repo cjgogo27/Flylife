@@ -1,0 +1,9 @@
+{
+  "name": "potassium bromide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/potassium%20bromide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 253877,
+  "MolecularFormula": "BrK",
+  "SMILES": "[K+].[Br-]",
+  "InChIKey": "IOLCXVTUBQKXJR-UHFFFAOYSA-M"
+}

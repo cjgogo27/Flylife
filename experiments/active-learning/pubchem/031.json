@@ -1,0 +1,9 @@
+{
+  "name": "canagliflozin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/canagliflozin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 24812758,
+  "MolecularFormula": "C24H25FO5S",
+  "SMILES": "CC1=C(C=C(C=C1)[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)CC3=CC=C(S3)C4=CC=C(C=C4)F",
+  "InChIKey": "XTNGUQKDFGDXSJ-ZXGKGEBGSA-N"
+}

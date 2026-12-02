@@ -1,0 +1,9 @@
+{
+  "name": "chlorhexidine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorhexidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9552079,
+  "MolecularFormula": "C22H30Cl2N10",
+  "SMILES": "C1=CC(=CC=C1N/C(=N/C(=NCCCCCCN=C(/N=C(/NC2=CC=C(C=C2)Cl)\\N)N)N)/N)Cl",
+  "InChIKey": "GHXZTYHSJHQHIJ-UHFFFAOYSA-N"
+}

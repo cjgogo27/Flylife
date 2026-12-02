@@ -1,0 +1,9 @@
+{
+  "name": "propyl gallate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/propyl%20gallate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4947,
+  "MolecularFormula": "C10H12O5",
+  "SMILES": "CCCOC(=O)C1=CC(=C(C(=C1)O)O)O",
+  "InChIKey": "ZTHYODDOHIVTJV-UHFFFAOYSA-N"
+}

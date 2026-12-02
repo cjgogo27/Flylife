@@ -1,0 +1,9 @@
+{
+  "name": "jnk-in-8",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/jnk-in-8/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 57340686,
+  "MolecularFormula": "C29H29N7O2",
+  "SMILES": "CC1=C(C=CC(=C1)NC(=O)C2=CC(=CC=C2)NC(=O)/C=C/CN(C)C)NC3=NC=CC(=N3)C4=CN=CC=C4",
+  "InChIKey": "GJFCSAPFHAXMSF-UXBLZVDNSA-N"
+}

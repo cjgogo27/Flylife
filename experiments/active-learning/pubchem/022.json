@@ -1,0 +1,9 @@
+{
+  "name": "baicalin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/baicalin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 64982,
+  "MolecularFormula": "C21H18O11",
+  "SMILES": "C1=CC=C(C=C1)C2=CC(=O)C3=C(C(=C(C=C3O2)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)C(=O)O)O)O)O)O)O",
+  "InChIKey": "IKIIZLYTISPENI-ZFORQUDYSA-N"
+}

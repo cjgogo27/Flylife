@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      
+      <title>CITP Data Portal</title>
+      
+      <!-- https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.css -->
+      <link rel="stylesheet" href="/static/styles/dataTables.dataTables.css" type="text/css" />
+      <!-- https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css -->
+      <link rel="stylesheet" href="/static/styles/bootstrap.min.css" type="text/css" />
+      <!-- https://cdn.datatables.net/v/bs4/dt-1.13.5/datatables.min.css -->
+      <link rel="stylesheet" href="/static/styles/datatables.min.css" type="text/css" />
+      <!-- https://cdn.datatables.net/buttons/1.6.4/css/buttons.dataTables.min.css -->
+      <link rel="stylesheet" href="/static/styles/buttons.dataTables.min.css" type="text/css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" type="text/css" />
+      <link rel="stylesheet" href="/static/styles/portal.css" type="text/css" />
+      <link rel="stylesheet" href="/static/styles/navbar.css" type="text/css" />
+      <link rel="shortcut icon" href="/static/images/favicon.ico" />
+      
+<style>
+   html, body {
+   height: 100%;
+   display: flex;
+   flex-direction: column;
+   }
+   body > * {
+   flex-shrink: 0;
+   }
+   table {
+   margin: 0px auto;
+   text-align: center;
+   }
+   svg, .cls-1, .cls-2 {
+   fill: #4083be;
+   }
+   svg {
+   height: 4em;
+   }
+   .about {
+   margin: 1em;
+   border-radius: 6px;
+   padding: 8px;
+   color: #222222;
+   text-align: center;
+   background-color: #fff6e9;
+   }
+   .cls-1 {
+   stroke: #4083be;
+   stroke-miterlimit: 10;
+   stroke-width: 40px;
+   }
+   .main-link {
+   width: 8em;
+   font-size: large;
+   }
+   .main-icon {
+   margin-right: 2em;
+   margin-left: 2em;
+   border-radius: 6px;
+   padding-top: 5px;
+   }
+   .main-icon:hover {
+   background-color: #dddddd;
+   }
+   .main-link {
+   font-size: large;
+   }
+   .typeahead {
+   font-size: large;
+   position: relative;
+   display: inline-block;
+   margin: 0 auto;
+   padding: 9px;
+   }
+   .typeahead-content {
+   display: none;
+   position: absolute;
+   margin: 0 auto;
+   background-color: #f9f9f9;
+   min-width: 160px;
+   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+   z-index: 1;
+   }
+   .typeahead:hover .typeahead-content {
+   display: block;
+   }
+   #footer {
+   color: #dddddd;
+   width: 100%;
+   flex-grow: 1;
+   margin-top: 1em;
+   padding: 1em 3em 3em 3em;
+   background-color: #222222;
+   }
+   #footer a {
+   color: #a9cce3;
+   }
+   #footer a:hover {
+   color: white;
+   }
+   #pub-container {
+   margin-right: 3em;
+   margin-left: 3em;
+   font-size: larger;
+   }
+   #suggestions {
+   list-style-type: none;
+   padding: 0;
+   margin: 0;
+   border: 1px solid #ccc;
+   display: none;
+   }
+   #suggestions li {
+   padding: 10px;
+   cursor: pointer;
+   }
+   #suggestions li:hover {
+   background-color: #f0f0f0;
+   }
+</style>
+
+      <!-- https://code.jquery.com/jquery-3.7.1.js -->
+      <script src="/static/scripts/jquery-3.7.1.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/2.1.8/js/dataTables.js -->
+      <script src="/static/scripts/dataTables.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/2.1.8/js/dataTables.bootstrap.js -->
+      <script src="/static/scripts/dataTables.bootstrap.js" type="text/javascript"></script>
+      <!-- https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js -->
+      <script src="/static/scripts/bootstrap.min.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/v/bs4/dt-1.13.5/datatables.min.js -->
+      <script src="/static/scripts/datatables.min.js" type="text/javascript"></script>
+      <!-- https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js -->
+      <script src="/static/scripts/jszip.min.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/buttons/1.6.4/js/dataTables.buttons.min.js -->
+      <script src="/static/scripts/dataTables.buttons.min.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/buttons/1.6.5/js/buttons.html5.min.js -->
+      <script src="/static/scripts/buttons.html5.min.js" type="text/javascript"></script>
+      <script src="https://kit.fontawesome.com/7ffdf4acfc.js" type="text/javascript" crossorigin="anonymous"></script>
+   </head>
+   <!-- Google tag (gtag.js) -->
+   <script async src="https://www.googletagmanager.com/gtag/js?id=G-32TWVYYEEZ"></script>
+   <script>
+     window.dataLayer = window.dataLayer || [];
+     function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+
+     gtag('config', 'G-32TWVYYEEZ');
+   </script>
+   <body>
+      <div id="navbar-wrap">
+   <nav class="navbar navbar-light">
+      <div class="container-fluid">
+         <div class="navbar-header">
+            <a href="/home">
+            <img src="/static/images/citp_logo.png" alt="CITP logo">
+            </a>
+         </div>
+         <ul class="nav navbar-nav nav-top">
+            <li><a href="/home">CITP Home</a></li>
+            <li><a href="/research">Research</a></li>
+            <li><a href="/people">People</a></li>
+            <li><a href="/publications">Publications</a></li>
+            <li><a href="/submissions">Submit</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/portal">Data Portal</a></li>
+         </ul>
+      </div>
+   </nav>
+</div>
+      <div id="nav-btn-row">
+         <button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/home'">Portal Home</button>
+         <span class="btn-group"><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/dataset'">Lifespan Datasets</button><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/summary'">Summary Stats</button></span>
+         <span class="btn-group"><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/compound'">Compounds</button><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/strain'">Strains</button></span>
+         <span class="btn-group"><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/rnaseq'">RNA-seq</button></span>
+         <button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/info'"><i class="fa-solid fa-circle-info"></i></button>
+      </div>
+      <h2>CITP Data Portal</h2>
+      
+<div class="row">
+   <div class="col-md-1"></div>
+   <div class="col-md-10">
+      <div class="about">The Data Portal provides access to lifespan and transcriptomics data published by the <em>Caenorhabditis</em> Intervention Testing Program. <button type="button" class="btn btn-primary btn-xs" data-toggle="modal" data-target="#infoModal">More info</button></div>
+   </div>
+   <div class="col-md-1"></div>
+</div>
+<div style="margin: 1em;">
+   <table>
+      <tr>
+         <td>
+            <div class="main-icon">
+               <a href="/portal/dataset">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                     <!--!Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                     <path d="M448 80l0 48c0 44.2-100.3 80-224 80S0 172.2 0 128L0 80C0 35.8 100.3 0 224 0S448 35.8 448 80zM393.2 214.7c20.8-7.4 39.9-16.9 54.8-28.6L448 288c0 44.2-100.3 80-224 80S0 332.2 0 288L0 186.1c14.9 11.8 34 21.2 54.8 28.6C99.7 230.7 159.5 240 224 240s124.3-9.3 169.2-25.3zM0 346.1c14.9 11.8 34 21.2 54.8 28.6C99.7 390.7 159.5 400 224 400s124.3-9.3 169.2-25.3c20.8-7.4 39.9-16.9 54.8-28.6l0 85.9c0 44.2-100.3 80-224 80S0 476.2 0 432l0-85.9z"/>
+                  </svg>
+               </a>
+            </div>
+         </td>
+         <td>
+            <div class="main-icon">
+               <a href="/portal/summary">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                     <!--!Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                     <path d="M384 352c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0c17.7 0 32-14.3 32-32l0-160c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 82.7L342.6 137.4c-12.5-12.5-32.8-12.5-45.3 0L192 242.7 54.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0L320 205.3 466.7 352 384 352z"/>
+                  </svg>
+               </a>
+            </div>
+         </td>
+         <td>
+            <div class="main-icon">
+               <a href="/portal/compound">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                     <!--!Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                     <path d="M288 0L160 0 128 0C110.3 0 96 14.3 96 32s14.3 32 32 32l0 132.8c0 11.8-3.3 23.5-9.5 33.5L10.3 406.2C3.6 417.2 0 429.7 0 442.6C0 480.9 31.1 512 69.4 512l309.2 0c38.3 0 69.4-31.1 69.4-69.4c0-12.8-3.6-25.4-10.3-36.4L329.5 230.4c-6.2-10.1-9.5-21.7-9.5-33.5L320 64c17.7 0 32-14.3 32-32s-14.3-32-32-32L288 0zM192 196.8L192 64l64 0 0 132.8c0 23.7 6.6 46.9 19 67.1L309.5 320l-171 0L173 263.9c12.4-20.2 19-43.4 19-67.1z"/>
+                  </svg>
+               </a>
+            </div>
+         </td>
+         <td>
+            <div class="main-icon">
+               <a href="/portal/strain">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                     <!--!Font Awesome Free 6.7.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                     <path d="M256 96c0-53 43-96 96-96l38.4 0C439.9 0 480 40.1 480 89.6l0 86.4 0 16 0 184c0 75.1-60.9 136-136 136s-136-60.9-136-136l0-80c0-22.1-17.9-40-40-40s-40 17.9-40 40l0 168c0 26.5-21.5 48-48 48s-48-21.5-48-48l0-168c0-75.1 60.9-136 136-136s136 60.9 136 136l0 80c0 22.1 17.9 40 40 40s40-17.9 40-40l0-184-32 0c-53 0-96-43-96-96zm144-8a24 24 0 1 0 -48 0 24 24 0 1 0 48 0z"/>
+                  </svg>
+               </a>
+            </div>
+         </td>
+         <td>
+            <div class="main-icon">
+               <a href="/portal/rnaseq">
+                  <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 502 683">
+                     <g>
+                        <path class="cls-1" d="m227.88,359.65c45.7,30.82,200.28,144.95,200.28,274.77,0,15.69,11.52,28.32,25.83,28.32s25.83-12.63,25.83-28.32c.25-146.06-143.57-265.47-208.51-311.84"/>
+                        <path class="cls-1" d="m271.94,323.09c-45.71-30.82-200.29-144.95-200.29-274.77,0-15.69-11.52-28.32-25.82-28.32s-25.83,12.63-25.83,28.32c0,146.06,143.82,265.47,208.64,311.84"/>
+                     </g>
+                     <path class="cls-2" d="m194.24,156.3c-15.65,0-28.25,12.63-28.25,28.32s12.6,28.32,28.25,28.32h122.7c15.65,0,28.25-12.63,28.25-28.32s-12.6-28.32-28.25-28.32h-122.7Z"/>
+                     <path class="cls-2" d="m308,526.44c14.31,0,25.83-12.63,25.83-28.32s-11.52-28.32-25.83-28.32h-112.17c-14.31,0-25.83,12.63-25.83,28.32s11.52,28.32,25.83,28.32h112.17Z"/>
+                     <g>
+                        <path class="cls-2" d="m371.86,590.43h-200.03c-14.31,0-25.83,12.63-25.83,28.32s11.52,28.32,25.83,28.32h200.03c14.31,0,25.83-12.63,25.83-28.32s-11.52-28.32-25.83-28.32Z"/>
+                        <path class="cls-2" d="m337.31,590.43h-200.04c-14.31,0-25.83,12.63-25.83,28.32s11.52,28.32,25.83,28.32h200.03c14.31,0,25.83-12.63,25.83-28.32s-11.52-28.32-25.83-28.32h.01Z"/>
+                     </g>
+                     <g>
+                        <path class="cls-2" d="m363.29,36.49h-200.03c-14.31,0-25.83,12.63-25.83,28.32s11.52,28.32,25.83,28.32h200.03c14.31,0,25.83-12.63,25.83-28.32s-11.52-28.32-25.83-28.32Z"/>
+                        <path class="cls-2" d="m328.74,36.49h-200.03c-14.31,0-25.83,12.63-25.83,28.32s11.52,28.32,25.83,28.32h200.03c14.31,0,25.83-12.63,25.83-28.32s-11.52-28.32-25.83-28.32Z"/>
+                     </g>
+                  </svg>
+               </a>
+            </div>
+         </td>
+      </tr>
+      <tr>
+         <td class="main-link"><a href="/portal/dataset">Lifespan<br />Datasets</a></td>
+         <td class="main-link"><a href="/portal/summary">Summary<br />Statistics</a></td>
+         <td class="main-link"><a href="/portal/compound">Compounds</a></td>
+         <td class="main-link"><a href="/portal/strain">Worm Strains</a></td>
+         <td class="main-link"><a href="/portal/rnaseq">RNA-seq</a></td>
+      </tr>
+   </table>
+</div>
+<div class="typeahead">
+   <input type="text" id="search" size="25" autocomplete="off" onkeyup="showSuggestions()" placeholder="Look up a compound...">
+   <div class="typeahead-content">
+      <ul id="suggestions"></ul>
+   </div>
+</div>
+<h3>Publications with Lifespan Studies</h3>
+<div class="container-fluid" id="pub-container">
+   
+   <div class="row pub-odd-row">
+      <div class="col-md-10">Sedore <em>et al.</em> (2026). <span style="color: #222222;"><strong>The broccoli derivative sulforaphane extends lifespan by slowing the transcriptional aging clock.</strong></span> <em>PLOS Aging and Health</em>.
+         
+         <a href="https://www.doi.org/10.1371/journal.page.0000047" target="new">DOI:10.1371/journal.page.0000047</a>
+         
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/15000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/15000">Summary Statistics</a></li>
+            
+            
+            <li><a href="/portal/rnaseq/15000">RNA-seq</a></li>
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-even-row">
+      <div class="col-md-10">Wu <em>et al.</em> (2026). <span style="color: #222222;"><strong>Cell-based screen identifies translation state modulators that extend lifespan in <em>Drosophila melanogaster</em> and <em>Caenorhabditis elegans</em>.</strong></span> <em>The Journals of Gerontology: Series A</em>.
+         
+         <a href="https://www.doi.org/10.1093/gerona/glag165" target="new">DOI:10.1093/gerona/glag165</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/42320027/" target="new">PMID:42320027</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/13000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/13000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-odd-row">
+      <div class="col-md-10">Banse <em>et al.</em> (2025). <span style="color: #222222;"><strong>Computer prediction and genetic analysis identifies retinoic acid modulation as a driver of conserved longevity pathways in genetically-diverse <em>Caenorhabditis</em> nematodes.</strong></span> <em>eLife</em>.
+         
+         <a href="https://www.doi.org/10.7554/eLife.104375" target="new">DOI:10.7554/eLife.104375</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/41432067/" target="new">PMID:41432067</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/9000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/9000">Summary Statistics</a></li>
+            
+            
+            <li><a href="/portal/rnaseq/9000">RNA-seq</a></li>
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-even-row">
+      <div class="col-md-10">Banse <em>et al.</em> (2024). <span style="color: #222222;"><strong>Antioxidants green tea extract and nordihydroguaiaretic acid confer species and strain-specific lifespan and health effects in <em>Caenorhabditis</em> nematodes.</strong></span> <em>GeroScience</em>.
+         
+         <a href="https://www.doi.org/10.1007/s11357-023-00978-0" target="new">DOI:10.1007/s11357-023-00978-0</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/37923874/" target="new">PMID:37923874</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/4000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/4000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-odd-row">
+      <div class="col-md-10">Onken <em>et al.</em> (2021). <span style="color: #222222;"><strong>Metformin treatment of diverse <em>Caenorhabditis</em> species reveals the importance of genetic background in longevity and healthspan extension outcomes.</strong></span> <em>Aging Cell</em>.
+         
+         <a href="https://www.doi.org/10.1111/acel.13488" target="new">DOI:10.1111/acel.13488</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/34837316/" target="new">PMID:34837316</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/3000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/3000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-even-row">
+      <div class="col-md-10">Banse <em>et al.</em> (2019). <span style="color: #222222;"><strong>Automated lifespan determination across <em>Caenorhabditis</em> strains and species reveals assay-specific effects of chemical interventions.</strong></span> <em>GeroScience</em>.
+         
+         <a href="https://www.doi.org/10.1007/s11357-019-00108-9" target="new">DOI:10.1007/s11357-019-00108-9</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/31820364/" target="new">PMID:31820364</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/2000">Lifespan Datasets</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-odd-row">
+      <div class="col-md-10">Lucanic <em>et al.</em> (2017). <span style="color: #222222;"><strong>Impact of genetic background and experimental reproducibility on identifying chemical compounds with robust longevity effects.</strong></span> <em>Nature Communications</em>.
+         
+         <a href="https://www.doi.org/10.1038/ncomms14256" target="new">DOI:10.1038/ncomms14256</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/28220799/" target="new">PMID:28220799</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/1000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/1000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-even-row">
+      <div class="col-md-10">Johnson <em>et al.</em> (2026). <span style="color: #222222;"><strong><em>Caenorhabditis</em> Intervention Testing Program: the putative mTOR inhibitors Cinnarizine and Meclizine do not extend lifespan in <em>C. elegans</em>.</strong></span> <em>microPublication Biology</em>.
+         
+         <a href="https://www.doi.org/10.17912/micropub.biology.002198" target="new">DOI:10.17912/micropub.biology.002198</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/42807283/" target="new">PMID:42807283</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/14000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/14000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-odd-row">
+      <div class="col-md-10">Akella <em>et al.</em> (2026). <span style="color: #222222;"><strong><em>Caenorhabditis</em> Intervention Testing Program: the anticonvulsant levetiracetam does not extend lifespan in nematodes.</strong></span> <em>microPublication Biology</em>.
+         
+         <a href="https://www.doi.org/10.17912/micropub.biology.001987" target="new">DOI:10.17912/micropub.biology.001987</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/41993912/" target="new">PMID:41993912</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/12000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/12000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-even-row">
+      <div class="col-md-10">Banse <em>et al.</em> (2025). <span style="color: #222222;"><strong><em>Caenorhabditis</em> Intervention Testing Program: all-trans retinoic acid-related compounds tamibarotene and bakuchiol do not extend lifespan in <em>Caenorhabditis</em> nematodes.</strong></span> <em>microPublication Biology</em>.
+         
+         <a href="https://www.doi.org/10.17912/micropub.biology.001517" target="new">DOI:10.17912/micropub.biology.001517</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/40027526/" target="new">PMID:40027526</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/10000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/10000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-odd-row">
+      <div class="col-md-10">Osman <em>et al.</em> (2021). <span style="color: #222222;"><strong><em>Caenorhabditis</em> Intervention Testing Program: the herbicide diuron does not robustly extend lifespan in nematodes.</strong></span> <em>microPublication Biology</em>.
+         
+         <a href="https://www.doi.org/10.17912/micropub.biology.000448" target="new">DOI:10.17912/micropub.biology.000448</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/34585102/" target="new">PMID:34585102</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/8000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/8000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-even-row">
+      <div class="col-md-10">Morshead <em>et al.</em> (2020). <span style="color: #222222;"><strong><em>Caenorhabditis</em> Intervention Testing Program: the farnesoid X receptor agonist obeticholic acid does not robustly extend lifespan in nematodes.</strong></span> <em>microPublication Biology</em>.
+         
+         <a href="https://www.doi.org/10.17912/micropub.biology.000257" target="new">DOI:10.17912/micropub.biology.000257</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/32550518/" target="new">PMID:32550518</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/7000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/7000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-odd-row">
+      <div class="col-md-10">Coleman-Hulbert <em>et al.</em> (2020). <span style="color: #222222;"><strong><em>Caenorhabditis</em> Intervention Testing Program: the creatine analog β-guanidinopropionic acid does not extend lifespan in nematodes.</strong></span> <em>microPublication Biology</em>.
+         
+         <a href="https://www.doi.org/10.17912/micropub.biology.000207" target="new">DOI:10.17912/micropub.biology.000207</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/31998863/" target="new">PMID:31998863</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/6000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/6000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+   <div class="row pub-even-row">
+      <div class="col-md-10">Coleman-Hulbert <em>et al.</em> (2019). <span style="color: #222222;"><strong><em>Caenorhabditis</em> Intervention Testing Program: the tyrosine kinase inhibitor imatinib mesylate does not extend lifespan in nematodes.</strong></span> <em>microPublication Biology</em>.
+         
+         <a href="https://www.doi.org/10.17912/micropub.biology.000131" target="new">DOI:10.17912/micropub.biology.000131</a>
+         
+         
+         <a href="https://pubmed.ncbi.nlm.nih.gov/32010883/" target="new">PMID:32010883</a>
+         
+      </div>
+      <div class="col-md-2 dropdown">
+         <button class="btn btn-default dropdown-toggle" type="button" data-toggle="dropdown">Browse <span class="caret"></span></button>
+         <ul class="dropdown-menu">
+            <li><a href="/portal/dataset/pub/5000">Lifespan Datasets</a></li>
+            
+            <li><a href="/portal/summary/pub/5000">Summary Statistics</a></li>
+            
+            
+         </ul>
+      </div>
+   </div>
+   
+</div>
+<div style="text-align: center; margin: 2em;"><button type="button" class="btn btn-primary" onclick="location.href='/publications'">View the complete CITP publication list</button></div>
+<div class="row">
+   <div class="col-md-1"></div>
+   <div class="col-md-10">
+      <div class="about"><p>Acknowledging the CITP in your publications will help us maintain our funding. Please use the following statement in any publications in which you used data obtained from the CITP, including the grant numbers: <strong>"Some data were downloaded from the CITP Data Portal (citpaging.org), which is supported by funding from NIH's NIA Division of Aging Biology grants (U01 AG045844, U01 AG045864, U01 AG045829, and U24 AG056052)."</strong></p></div>
+   </div>
+   <div class="col-md-1"></div>
+</div>
+<div class="container-fluid" id="footer">
+   <div class="row">
+      <div class="col-md-8">
+         <!-- <div><em>Caenorhabditis</em> Intervention Testing Program Data Portal <a href="/portal//version"><span class="label label-success" style="font-size: 12px;">Version 3.0</span></a></div> -->
+         <div><em>Caenorhabditis</em> Intervention Testing Program Data Portal <a href="/portal//version"><span class="label label-success" style="font-size: 12px;">Version 3.0</span></a></div>
+         <div>&copy; 2024-<span id="current-year"></span> University of Oregon.</div>
+         <div>Web application developed by Erik Segerdell; original version created by ES and Anna Fuller.</div>
+         <div><a href="/portal/warranty">Warranty and Disclaimer</a></div>
+      </div>
+      <div class="col-md-4"><a href="mailto:citpdatacenter@gmail.com"><button type="button" class="btn btn-primary">Contact us</button></a></div>
+   </div>
+</div>
+<!-- Modal -->
+<div class="modal fade" id="infoModal" tabindex="-1" role="dialog" aria-labelledby="infoModalLabel" aria-hidden="true">
+   <div class="modal-dialog" role="document">
+      <div class="modal-content">
+         <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">CITP Data Portal</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+            </button>
+         </div>
+         <div class="modal-body">
+            <p>The Data Portal provides access to lifespan and transcriptomics data published by the <em>Caenorhabditis</em> Intervention Testing Program (CITP). The CITP systematically tests a broad array of bioactive compounds for their effects on longevity and other biomarkers of aging across a broad set of nematode strains and species. Please see the <strong><a href="/home">CITP Home Page</a></strong> for more information about our research program.</p>
+<p class="info">The <strong><a href="/portal/home">Portal Home</a></strong> page lists CITP publications that contain publicly released lifespan data and, more recently, transcriptomics data. The <strong>Browse</strong> drop-down menu next to each reference provides quick access to lifespan datasets, statistical analyses, and (if available) RNA-seq results that were reported in the publication.</p>
+<p class="info">You can also access lifespan data and information grouped by <strong><a href="/portal/dataset">Dataset</a></strong>, <strong><a href="/portal/compound">Compound</a></strong>, or <strong><a href="/portal/strain">Worm Strain</a></strong>. Each published dataset on the portal contains raw data from interventions in which compounds were tested on strains at specific concentrations for lifespan effects. They also contain the data from water or DMSO controls which were generated for those experiments.</p>
+<p class="info">In the dataset, compound, and strain tables, use the buttons and links to find related information, analytical summaries, and Kaplan–Meier survival plots; click  the <strong>Export</strong> buttons at the top of the tables to obtain metadata for each category. Raw data are available in <strong>CSV</strong> (comma-separated value) and <strong>Excel</strong> formats. Click the download button below to retrieve all CITP lifespan data published to date. Fields/columns used in the download files are described in the data dictionary.</p>
+<div style="text-align: center;">
+   <button type="button" class="btn btn-info" onclick="window.location.href='/static/downloads/citp_all_lifespan.zip'">Download all lifespan data <i class="fas fa-download"></i></button>
+   <button type="button" class="btn btn-info" onclick="window.location.href='/static/citp_data_dictionary.xlsx'">Lifespan data dictionary <i class="fa-solid fa-file-excel"></i></button>
+</div>
+<p class="info">The <strong><a href="/portal/summary">Summary Statistics</a></strong> page contains a full searchable table of Cox Proportional Hazards modeling results for CITP interventions to date. These analytical summaries can be downloaded by clicking the <strong>Export</strong> buttons at the top of the table.</p>
+<p class="info"><strong><a href="/portal/rnaseq">RNA-seq</a></strong> differential gene expression tables and plots are available from more recent studies.</p>
+<div class="info">
+   <p>Acknowledging the CITP in your publications will help us maintain our funding. Please use the following statement in any publications in which you used data obtained from the CITP, including the grant numbers: <strong>"Some data were downloaded from the CITP Data Portal (citpaging.org), which is supported by funding from NIH's NIA Division of Aging Biology grants (U01 AG045844, U01 AG045864, U01 AG045829, and U24 AG056052)."</strong></p>
+</div>
+         </div>
+         <div class="modal-footer" style="text-align: center;">
+            <button type="button" class="btn btn-danger btn-sm" data-dismiss="modal">Close</button>
+         </div>
+      </div>
+   </div>
+</div>
+<script type="text/javascript">
+   const comps = ["Sulforaphane", "Fluspirilene", "Retinoic acid (tretinoin)", "Acarbose", "alpha-Estradiol", "Green tea extract", "Nordihydroguaiaretic acid", "Rapamycin", "Metformin", "Bromocriptine", "Dapagliflozin", "Glipizide", "Nateglinide", "Pioglitazone", "Sitagliptin", "NP1", "Propyl gallate", "Resveratrol", "alpha-Ketoglutarate", "Thioflavin T", "alpha-Lipoic acid", "Aspirin", "Curcumin", "Quercetin", "Valproic acid", "Aldosterone", "Arecoline", "beta-GPA", "Bakuchiol", "Berberine", "Bortezomib", "Cinnarizine", "Dasatinib", "Decitabine", "Dexamethazone", "Diuron", "Erlotinib", "Everolimus", "Fisetin", "Gefitinib", "Imatinib", "Levetiracetam", "Meclizine", "Metoprolol", "Obeticholic acid", "Propranolol", "Ritonavir", "Tamibarotene", "Temsirolimus", "Thalidomide"]
+   const abbrs = ["SFN", "FLUSP", "ATRA", "ACARB", "AEST", "GTE", "NDGA", "RAPA", "METFO", "BROMO", "DAPAG", "GLIPZ", "NATE", "PIOG", "SITAG", "NP1", "PG", "RSVTL", "AKG", "THIOT", "ALA", "ASP", "CURC", "QUER", "VALPRO", "ALDO", "AREC", "BGPA", "BAKU", "BERB", "BORTE", "CINN", "DASA", "DECI", "DEXA", "DCMU", "ERLO", "EVERS", "FISE", "GEFI", "IMTB", "LEVE", "MEC", "METO", "OBTCA", "PROP", "RITO", "TAMI", "TEMS", "THALI"]
+   const allComps = comps.concat(abbrs).sort()
+   
+   function showSuggestions() {
+      const input = document.getElementById('search').value.toLowerCase();
+      const results = allComps.filter(comp => comp.toLowerCase().includes(input.toLowerCase()));
+      displaySuggestions(results);
+   }
+   
+   function displaySuggestions(results) {
+      const suggestionsList = document.getElementById('suggestions');
+      suggestionsList.innerHTML = '';
+      if (results.length > 0 && document.getElementById('search').value.length > 0) {
+         results.forEach(result => {
+            const li = document.createElement('li');
+            li.textContent = result;
+            li.onclick = function () {
+               document.getElementById('search').value = result;
+               suggestionsList.style.display = 'none';
+               if (abbrs.indexOf(result) == -1) {
+                  comp = abbrs[comps.indexOf(result)];
+               } else {
+                  comp = result;
+               }
+               window.location.href = '/portal/page/comp/' + comp;
+            };
+            suggestionsList.appendChild(li);
+         });
+         suggestionsList.style.display = 'block';
+      } else {
+         suggestionsList.style.display = 'none';
+      }
+   }
+   
+   document.addEventListener('click', function (event) {
+      const searchInput = document.getElementById('search');
+      const suggestionsList = document.getElementById('suggestions');
+      if (event.target !== searchInput && event.target !== suggestionsList) {
+         suggestionsList.style.display = 'none';
+      }
+   });
+   
+   document.addEventListener('DOMContentLoaded', function() {
+      var currentYear = new Date().getFullYear();
+      document.getElementById('current-year').textContent = currentYear;
+   });
+</script>
+
+   </body>
+</html>

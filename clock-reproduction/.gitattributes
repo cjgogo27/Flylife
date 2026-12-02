@@ -1,0 +1,6 @@
+frozen-model/*.rds binary
+frozen-model/*.RData binary
+frozen-model/*.zip binary
+frozen-model/GLM_model_R_1796117723178_1 binary
+methylation_check/coefs_fixed -text
+

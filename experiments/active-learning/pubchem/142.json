@@ -1,0 +1,9 @@
+{
+  "name": "osthole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/osthole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10228,
+  "MolecularFormula": "C15H16O3",
+  "SMILES": "CC(=CCC1=C(C=CC2=C1OC(=O)C=C2)OC)C",
+  "InChIKey": "MBRLOUHOWLUMFF-UHFFFAOYSA-N"
+}

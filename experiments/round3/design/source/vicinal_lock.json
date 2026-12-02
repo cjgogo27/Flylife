@@ -1,0 +1,65 @@
+{
+  "question": "The 1,3 pair failed the prespecified distance gate. At identical formula bring ring substituents adjacent; does 1,2 ring trans open distance vs cis by >=0.40 A for every seed and both local mirror variants?",
+  "panel": [
+    [
+      "sirolimus",
+      "O",
+      "reference"
+    ],
+    [
+      "everolimus",
+      "OCCO",
+      "reference"
+    ],
+    [
+      "C3_linear",
+      "OCCCO",
+      "prior_control"
+    ],
+    [
+      "C4_linear",
+      "OCCCCO",
+      "prior_control"
+    ],
+    [
+      "alkene_E",
+      "OC/C=C/CO",
+      "new_hypothesis"
+    ],
+    [
+      "alkene_Z",
+      "OC/C=C\\CO",
+      "new_hypothesis"
+    ],
+    [
+      "ring_at_at",
+      "O[C@H]5[C@H](O)CC5",
+      "new_hypothesis"
+    ],
+    [
+      "ring_at_atat",
+      "O[C@H]5[C@@H](O)CC5",
+      "new_hypothesis"
+    ],
+    [
+      "ring_atat_at",
+      "O[C@@H]5[C@H](O)CC5",
+      "new_hypothesis"
+    ],
+    [
+      "ring_atat_atat",
+      "O[C@@H]5[C@@H](O)CC5",
+      "new_hypothesis"
+    ]
+  ],
+  "seeds": [
+    8137,
+    43019,
+    62581
+  ],
+  "n_attempts": 64,
+  "rms_prune_A": 0.15,
+  "relative_energy_window_kcal": 5,
+  "gap_threshold_A": 0.4,
+  "rule": "Carry forward all controls. Include all four stereopossibilities at both ring centers; each is a diastereomer of the complete chiral scaffold. For each seed use the smaller trans median minus the larger cis median. Preserve the previous 0.40 A gate with no change to seeds, conformer filters, force field or sampling. Geometry-only exploratory follow-up, generated after observing the 1,3 failure."
+}

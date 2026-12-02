@@ -1,0 +1,22 @@
+[
+  {
+    "file": "1FKB.sdf",
+    "url": "https://models.rcsb.org/v1/1fkb/ligand?auth_comp_id=RAP&encoding=sdf",
+    "sha256": "bf3be26ce64fd6d2ce7cd5babf7679723782ac8a4cff19508e644c9058c5ac90"
+  },
+  {
+    "file": "1FKB.pdb",
+    "url": "https://files.rcsb.org/download/1FKB.pdb",
+    "sha256": "564c290706b50fb51e0c0a1ac517ff4eb600a5e8bbc056571fe997d4e49984c3"
+  },
+  {
+    "file": "1FAP.sdf",
+    "url": "https://models.rcsb.org/v1/1fap/ligand?auth_comp_id=RAP&encoding=sdf",
+    "sha256": "c1200132ce376b5a2fea5692fc9f41d911d5bd3c2ce8db4462cd56ad558e343c"
+  },
+  {
+    "file": "1FAP.pdb",
+    "url": "https://files.rcsb.org/download/1FAP.pdb",
+    "sha256": "77e30d6e7ce518b22c2e8978d2d9315590da454fc5b3d9aeabeebf39bdff6fb4"
+  }
+]

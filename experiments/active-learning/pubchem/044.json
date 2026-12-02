@@ -1,0 +1,9 @@
+{
+  "name": "curcumin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/curcumin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 969516,
+  "MolecularFormula": "C21H20O6",
+  "SMILES": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+  "InChIKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N"
+}

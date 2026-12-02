@@ -1,0 +1,4 @@
+id	key	result	cids	url
+C40-O-(CH2)3-OH	APYNSLCOFBGTGI-HHBALEPESA-N	matched	11614966	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/APYNSLCOFBGTGI-HHBALEPESA-N/cids/JSON
+C40-O-(CH2)4-OH	LKIUICPVTLWPSS-GUXYXNMMSA-N	no exact InChIKey match		https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/LKIUICPVTLWPSS-GUXYXNMMSA-N/cids/JSON
+C40-O-CH2CH2-O-CH2CH2-OH	RKNZIWTUUGSUQQ-CMCSYOQYSA-N	matched	11520903	https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/RKNZIWTUUGSUQQ-CMCSYOQYSA-N/cids/JSON

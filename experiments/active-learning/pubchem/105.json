@@ -1,0 +1,9 @@
+{
+  "name": "lotilaner",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/lotilaner/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 76959255,
+  "MolecularFormula": "C20H14Cl3F6N3O3S",
+  "SMILES": "CC1=C(SC(=C1)C2=NO[C@@](C2)(C3=CC(=C(C(=C3)Cl)Cl)Cl)C(F)(F)F)C(=O)NCC(=O)NCC(F)(F)F",
+  "InChIKey": "HDKWFBCPLKNOCK-SFHVURJKSA-N"
+}

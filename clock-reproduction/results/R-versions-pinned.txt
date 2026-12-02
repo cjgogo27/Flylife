@@ -1,0 +1,25 @@
+[1] "R version 4.2.1 (2022-06-23)"
+       sva        h2o     DESeq2     plotly       plyr    stringr      dplyr 
+  "3.46.0" "3.44.0.3"   "1.38.3"   "4.12.1"    "1.8.9"    "1.6.0"    "1.2.1" 
+     readr  DescTools      psych 
+   "2.2.0"  "0.99.51"    "2.4.3" 
+R version 4.2.1 (2022-06-23)
+Platform: x86_64-conda-linux-gnu (64-bit)
+Running under: Ubuntu 22.04.5 LTS
+
+Matrix products: default
+BLAS/LAPACK: libopenblasp-r0.3.34.so
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.2.1

@@ -1,0 +1,40 @@
+
+Call:
+jm(Surv_object = surv_fit, Mixed_objects = long_fit, time_var = "week_from_start", 
+    functional_forms = ~value(frailty), data_Surv = subjects, 
+    id_var = "mouse", control = settings)
+
+Data Descriptives:
+Number of Groups: 19		Number of events: 19 (100%)
+Number of Observations:
+  frailty: 293
+
+                  DIC     WAIC       LPML
+marginal    1110.2317 3176.499 -3160.8421
+conditional  704.6557  699.647  -375.1056
+
+Random-effects covariance matrix:
+                    
+       StdDev   Corr
+(Intr) 1.2178 (Intr)
+wk_fr_ 0.0360       
+
+Survival Outcome:
+                  Mean  StDev    2.5%   97.5%      P   Rhat
+treatmentSRSF1 -2.2396 0.7510 -3.7365 -0.7933 0.0020 1.0000
+value(frailty)  0.0650 0.2457 -0.4161  0.5497 0.7925 1.0002
+
+Longitudinal Outcome: frailty (family = gaussian, link = identity)
+                   Mean  StDev    2.5%  97.5%      P Rhat
+(Intercept)      2.8683 0.4241  2.0348 3.7166 0.0000    1
+week_from_start  0.0831 0.0160  0.0511 0.1143 0.0000    1
+treatmentSRSF1  -0.0520 0.5790 -1.2077 1.0865 0.9293    1
+w__:            -0.0351 0.0200 -0.0746 0.0047 0.0809    1
+sigma            0.6000 0.0267  0.5506 0.6549 0.0000    1
+
+MCMC summary:
+chains: 3 
+iterations per chain: 2000000 
+burn-in per chain: 100000 
+thinning: 10 
+time: 5.1 min

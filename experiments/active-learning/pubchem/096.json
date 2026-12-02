@@ -1,0 +1,9 @@
+{
+  "name": "l-thyroxine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/l-thyroxine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5819,
+  "MolecularFormula": "C15H11I4NO4",
+  "SMILES": "C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)C[C@@H](C(=O)O)N",
+  "InChIKey": "XUIIKFGFIJCVMT-LBPRGKRZSA-N"
+}

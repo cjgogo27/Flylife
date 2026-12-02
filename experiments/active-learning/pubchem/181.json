@@ -1,0 +1,9 @@
+{
+  "name": "sildenafil",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sildenafil/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 135398744,
+  "MolecularFormula": "C22H30N6O4S",
+  "SMILES": "CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C",
+  "InChIKey": "BNRNXUUZRGQAQC-UHFFFAOYSA-N"
+}

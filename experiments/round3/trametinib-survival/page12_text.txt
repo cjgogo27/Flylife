@@ -1,0 +1,130 @@
+Nature Aging | Volume 5 | July 2025 | 1249–1265
+1260
+Article
+https://doi.org/10.1038/s43587-025-00876-4
+Rapamycin caused liver lipidosis, hyperglycemia and testicular 
+degeneration, whereas trametinib induced no obvious detrimental 
+side effects. However, further in vivo experiments, including measure-
+ments of circulating insulin levels and glucose and insulin tolerance, 
+will be necessary to confirm this. Apart from their longer lifespan, 
+trametinib-treated mice showed only mild phenotypes, and the mecha-
+nisms contributing to their increased lifespan are currently unclear. 
+Trametinib reduced spleen size at old age and caused a strong transcrip-
+tional response, especially in the male spleen, with an enrichment of 
+GO terms associated with cell division and myeloid cell development. 
+The Ras–Mek–Erk pathway controls B and T cell development, and 
+Erk controls hyperproliferation in a mouse model of lymphoprolifera-
+tive disease characterized by an enlargement of peripheral lymphoid 
+organs52. Thus, trametinib may affect immunosenescence in the aging 
+spleen.
+Combination treatment with rapamycin and trametinib blocked 
+the age-related increase in brain glucose uptake, and it also reduced 
+density of activated microglia and astrocytes in several brain regions 
+of female mice, indicative of reduced brain inflammation. Because 
+trametinib did not cross the blood–brain barrier at the dose used, 
+something else may have done so to decrease age-related inflamma-
+tion in the brain. Treatment with the pro-longevity drugs acarbose, 
+17-α-estradiol and nordihydroguaiaretic acid specifically reduced 
+age-associated inflammation in the hypothalamus of male but not 
+female mice, whereas caloric restriction reduced brain inflammation in 
+both sexes53. Geroprotection by drugs can be sex specific, and microglia 
+show sex-related differences during development and aging54, so it will 
+be important to assess the effects of combination treatment on brain 
+inflammation in male mice. Another limitation of our study was that 
+we could not measure the effect of rapamycin on brain glucose uptake 
+and, therefore, did not address whether the effects of the combina-
+tion treatment were caused by rapamycin. In addition, differences 
+in region-specific glucose uptake and brain inflammation implicate 
+additional currently unknown mechanisms.
+The effects of the drugs were sex specific, especially at the molecu-
+lar level. These included downregulation of plasma cytokines, which 
+was more prominent in female mice, and the tissue-specific response in 
+the transcriptome of aged animals. Sex-specific effects are commonly 
+observed in longevity interventions55 and in interventions targeting 
+the insulin–mTOR network56. Explanations could include differences 
+in the aging process between male and female mice or in the bioavail-
+ability of the drugs. Indeed, trametinib plasma levels were significantly 
+higher in female mice than in male mice. Rapamycin blood levels were 
+also higher in female UM-Het3 mice20, but there was no sex difference 
+in rapamycin plasma levels of the intermittently fed C3B6F1 mice used 
+in this study22. Notably, despite higher plasma levels in female animals, 
+the transcriptional response to trametinib treatment in the spleen was 
+much stronger in male mice, suggesting that other processes than just 
+drug bioavailability contribute to the sexually dimorphic molecular 
+responses.
+In summary, our results establish trametinib as a geroprotec-
+tor that extends lifespan in mice. In combination with rapamycin, it 
+acts additively to extend lifespan, and the drug combination induces 
+late-life improvement in health at doses that have no detectable side 
+effects. Trametinib should, therefore, be included in future trials to 
+address whether it can geroprotect in humans, especially in combina-
+tion with rapamycin.
+Methods
+Mouse husbandry and drug treatments
+All animal protocols were done in accordance with the guidelines of 
+the Federation of the European Laboratory Animal Science Associa-
+tion (FELASA) and approved by the Landesamt für Natur, Umwelt und 
+Verbraucherschutz, Nordrhein-Westfalen, Germany (reference nos. 
+84-02.04.2017.A074 and 81-02.04.2019.A313).
+Mice were housed in individually ventilated cages (Techniplast, 
+GM500 Mouse IVC Green Line) in groups of five per cage, under specific 
+pathogen-free conditions at 21 °C with 50–60% humidity and a 12-hour 
+light/dark cycle. Mice had constant access to nesting material and chew 
+sticks and ad libitum access to a standard rodent diet (Ssniff, R/MH low 
+phytoestrogen; Ssniff Spezialdiäten GmbH) and sterile-filtered water. 
+All mice were C3B6F1 hybrid, generated in-house by crossing C3H/
+HeOuJ female mice with C57BL/6NCrl male mice (strain codes 626 and 
+027, respectively; Charles River Laboratories).
+For the trametinib pre-test experiment, 3-month-old male and 
+female mice, five per treatment group, were fed with standard chow 
+containing 0, 0.29, 0.58, 1.44, 2.88 or 11.52 mg of trametinib per kg of 
+diet for 4 weeks. Mice were euthanized, and tissues were dissected 
+for molecular and pathological analyses. At weaning, mice were fed a 
+standard chow diet supplemented with the rapamycin encapsulation 
+material Eudragit S100 (Evonik Cyro, 1-207-490-4242; 480 mg kg−1 diet). 
+All experimental drug treatments started at 6 months of age, when con-
+trol mice received a standard diet supplemented with the correspond-
+ing amount of Eudragit S100 (480 mg kg−1) and PEG-400 (3.2 ml kg−1). 
+Animals treated with rapamycin received standard chow containing 
+42 mg kg−1 rapamycin (522 mg encapsulated rapamycin per kg) and 
+PEG-400 (3.2 ml kg−1), and animals treated with trametinib received 
+food containing 1.44 mg kg−1 trametinib, Eudragit S100 (480 mg kg−1) 
+and PEG-400 (3.2 ml kg−1). Animals receiving the combined diet were 
+fed with food containing 42 mg kg−1 rapamycin, 1.44 mg kg−1 trametinib 
+and PEG-400 (3.2 ml kg−1). Trametinib was administered continuously. 
+Rapamycin, whether alone or with rapamycin, was administered alter-
+nating between rapamycin and control food on a weekly basis22. Rapa-
+mycin was obtained from LC Laboratories and encapsulated by the 
+Southwest Research Institute (SwRI). Trametinib was obtained from 
+BIOZOL (1187431-43-1).
+Survival analysis
+Survival of animals was assessed for a total of 876 mice: 482 male mice 
+and 394 female mice. Mice for phenotyping, tissue collection and 
+survival analysis were bred in three generations from the same breed-
+ing pairs. Mice of the phenotyping and tissue collection cohorts were 
+included in the survival analysis and were censored at 24 months of 
+age, when their tissues were collected. Health status of all mice was 
+assessed daily using a standardized health score. Animals with poor 
+health status were closely monitored and euthanized if they reached a 
+predefined score. Mice were otherwise left undisturbed until they died 
+of natural cause. Kaplan–Meier survival curves were generated using 
+birth and death dates. Median lifespan was assessed, and survivorship 
+was analyzed using log-rank test and Cox proportional hazard analysis. 
+Maximum lifespan was assessed using the Wang–Allison test. Survival 
+curves for control and rapamycin-treated mice of the lifespan cohort 
+were previously published22.
+Tissue collection
+Mice were euthanized using cervical dislocation. Tissues were dissected 
+and snap frozen in liquid nitrogen. Plasma was isolated by adding 
+1 μl of 500 mM EDTA per 100 μl of blood and subsequent centrifuga-
+tion at 1,000g for 10 minutes at 4 °C. Tissues for histopathological 
+analysis were fixed in 10% neutral buffered formalin for preparation 
+of formalin-fixed, paraffin embedded (FFPE) tissues.
+Cross-sectional histopathology
+Cross-sectional histopathology of liver, heart, pancreas, kidney, 
+WAT, brown adipose tissue (BAT), spleen and testes of 24-month-old 
+animals was carried out by Robert Klopfleisch (Institute of Veteri-
+nary Pathology, Freie Universität Berlin). Hematoxylin and eosin 
+stainings were scored. Liver tissue was examined for the presence 
+of lymphomas, sarcomas, benign or malignant tumors, lipidosis 
+(diffuse or focal) and necrosis. Liver tumor grade was determined 

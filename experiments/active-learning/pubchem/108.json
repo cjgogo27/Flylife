@@ -1,0 +1,9 @@
+{
+  "name": "maropitant",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/maropitant/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 204108,
+  "MolecularFormula": "C32H40N2O",
+  "SMILES": "CC(C)(C)C1=CC(=C(C=C1)OC)CN[C@@H]2[C@@H](N3CCC2CC3)C(C4=CC=CC=C4)C5=CC=CC=C5",
+  "InChIKey": "OMPCVMLFFSQFIX-CONSDPRKSA-N"
+}

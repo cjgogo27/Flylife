@@ -1,0 +1,9 @@
+{
+  "name": "eprobemide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/eprobemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 65659,
+  "MolecularFormula": "C14H19ClN2O2",
+  "SMILES": "C1COCCN1CCCNC(=O)C2=CC=C(C=C2)Cl",
+  "InChIKey": "YYFGRAGNYHYWEZ-UHFFFAOYSA-N"
+}

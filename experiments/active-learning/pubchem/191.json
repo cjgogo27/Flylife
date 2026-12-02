@@ -1,0 +1,9 @@
+{
+  "name": "srt 2104",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/srt%202104/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 25108829,
+  "MolecularFormula": "C26H24N6O2S2",
+  "SMILES": "CC1=C(SC(=N1)C2=CN=CC=C2)C(=O)NC3=CC=CC=C3C4=CN5C(=CSC5=N4)CN6CCOCC6",
+  "InChIKey": "LAMQVIQMVKWXOC-UHFFFAOYSA-N"
+}

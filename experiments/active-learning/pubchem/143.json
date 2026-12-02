@@ -1,0 +1,9 @@
+{
+  "name": "oxantel pamoate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oxantel%20pamoate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281086,
+  "MolecularFormula": "C36H32N2O7",
+  "SMILES": "CN1CCCN=C1/C=C/C2=CC(=CC=C2)O.C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O",
+  "InChIKey": "CCOAINFUFGBHBA-UETGHTDLSA-N"
+}

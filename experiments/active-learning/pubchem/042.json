@@ -1,0 +1,9 @@
+{
+  "name": "cimicoxib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/cimicoxib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 213053,
+  "MolecularFormula": "C16H13ClFN3O3S",
+  "SMILES": "COC1=C(C=C(C=C1)C2=C(N=CN2C3=CC=C(C=C3)S(=O)(=O)N)Cl)F",
+  "InChIKey": "KYXDNECMRLFQMZ-UHFFFAOYSA-N"
+}

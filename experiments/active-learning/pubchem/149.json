@@ -1,0 +1,9 @@
+{
+  "name": "phloroglucinol",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/phloroglucinol/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 359,
+  "MolecularFormula": "C6H6O3",
+  "SMILES": "C1=C(C=C(C=C1O)O)O",
+  "InChIKey": "QCDYQQDYXPDABM-UHFFFAOYSA-N"
+}

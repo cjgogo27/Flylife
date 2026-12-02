@@ -1,0 +1,9 @@
+{
+  "name": "chlorothiazide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorothiazide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2720,
+  "MolecularFormula": "C7H6ClN3O4S2",
+  "SMILES": "C1=C2C(=CC(=C1Cl)S(=O)(=O)N)S(=O)(=O)N=CN2",
+  "InChIKey": "JBMKAUGHUNFTOL-UHFFFAOYSA-N"
+}

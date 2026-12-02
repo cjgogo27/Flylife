@@ -1,0 +1,9 @@
+{
+  "name": "oleuropein",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/oleuropein/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281544,
+  "MolecularFormula": "C25H32O13",
+  "SMILES": "C/C=C/1\\[C@@H](C(=CO[C@H]1O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)C(=O)OC)CC(=O)OCCC3=CC(=C(C=C3)O)O",
+  "InChIKey": "RFWGABANNQMHMZ-ZCHJGGQASA-N"
+}

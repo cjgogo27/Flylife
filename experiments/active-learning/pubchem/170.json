@@ -1,0 +1,9 @@
+{
+  "name": "rosmarinic acid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/rosmarinic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281792,
+  "MolecularFormula": "C18H16O8",
+  "SMILES": "C1=CC(=C(C=C1C[C@H](C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O",
+  "InChIKey": "DOUMFZQKYFQNTF-WUTVXBCWSA-N"
+}

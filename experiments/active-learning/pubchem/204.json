@@ -1,0 +1,9 @@
+{
+  "name": "thioflavin t",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/thioflavin%20t/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 16953,
+  "MolecularFormula": "C17H19ClN2S",
+  "SMILES": "CC1=CC2=C(C=C1)[N+](=C(S2)C3=CC=C(C=C3)N(C)C)C.[Cl-]",
+  "InChIKey": "JADVWWSKYZXRGX-UHFFFAOYSA-M"
+}

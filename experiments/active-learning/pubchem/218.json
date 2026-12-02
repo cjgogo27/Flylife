@@ -1,0 +1,9 @@
+{
+  "name": "unc0224",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/unc0224/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 44251522,
+  "MolecularFormula": "C26H43N7O2",
+  "SMILES": "CN1CCCN(CC1)C2=NC3=CC(=C(C=C3C(=N2)NC4CCN(CC4)C)OC)OCCCN(C)C",
+  "InChIKey": "XIVUGRBSBIXXJE-UHFFFAOYSA-N"
+}

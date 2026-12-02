@@ -1,0 +1,9 @@
+{
+  "name": "naltrexone hcl",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/naltrexone%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5485201,
+  "MolecularFormula": "C20H24ClNO4",
+  "SMILES": "C1CC1CN2CC[C@]34[C@@H]5C(=O)CC[C@]3([C@H]2CC6=C4C(=C(C=C6)O)O5)O.Cl",
+  "InChIKey": "RHBRMCOKKKZVRY-ITLPAZOVSA-N"
+}

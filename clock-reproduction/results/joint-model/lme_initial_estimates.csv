@@ -1,0 +1,5 @@
+"term","estimate"
+"(Intercept)",2.86931355938109
+"week_from_start",0.0826761388959211
+"treatmentSRSF1",-0.0508618964296354
+"week_from_start:treatmentSRSF1",-0.0349058888674146

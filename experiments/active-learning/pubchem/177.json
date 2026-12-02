@@ -1,0 +1,9 @@
+{
+  "name": "seletalisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/seletalisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 56928390,
+  "MolecularFormula": "C23H14ClF3N6O",
+  "SMILES": "C1=CC2=CC(=C(N=C2C(=C1)Cl)C3=C[N+](=CC=C3)[O-])[C@H](C(F)(F)F)NC4=NC=NC5=C4N=CC=C5",
+  "InChIKey": "LNLJHGXOFYUARS-OAQYLSRUSA-N"
+}

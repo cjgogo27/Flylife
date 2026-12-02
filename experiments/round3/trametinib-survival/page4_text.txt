@@ -1,0 +1,165 @@
+Nature Aging | Volume 5 | July 2025 | 1249–1265
+1252
+Article
+https://doi.org/10.1038/s43587-025-00876-4
+(Extended Data Fig. 3c,d). QT interval, a read-out for left ventricular 
+hypertrophy, increased with age, and rapamycin decreased QT interval 
+in female mice, and both rapamycin and combined treatment prevented 
+the age-related increase in male mice (Extended Data Fig. 3e,f). The drug 
+treatments did not affect center occupancy in the open field (Extended 
+Data Fig. 3g,h), forced running endurance on a treadmill (Extended 
+Data Fig. 3k,l) or motor coordination in a rotarod assay (Extended 
+Data Fig. 3m,n). Rapamycin-treated female mice performed slightly 
+worse in the Y-maze (Extended Data Fig. 3o). Rapamycin-treated and 
+combination-treated male mice showed increased global speed in the 
+Y-maze (Extended Data Fig. 3p) with a similar trend for the combined 
+drug treatment in the open field (Extended Data Fig. 3i), suggesting 
+a higher motivation to move at old age. RER was not significantly 
+altered by drug treatment in 16-month-old female mice (Extended 
+Data Fig. 4f,g), whereas all three drug treatments significantly reduced 
+RER during the night (Extended Data Fig. 4g), indicating a slight shift 
+toward mixed carbohydrate and lipid utilization.
+Chronic rapamycin treatment negatively affects glucose homeosta-
+sis and can lead to hyperglycemia. To assess the effect of trametinib, we 
+measured glucose levels in plasma of 24-month-old animals. Both male 
+and female mice treated with rapamycin showed significantly increased 
+plasma glucose levels (Extended Data Fig. 4h). In contrast, plasma 
+glucose levels of trametinib-treated animals did not differ significantly 
+from controls (Extended Data Fig. 4h). Combination-treated mice had 
+plasma glucose levels similar to rapamycin-treated animals, indicating 
+that trametinib did not further exacerbate the effect of rapamycin. 
+Thus, in contrast to rapamycin, trametinib extends lifespan without 
+causing hyperglycemia. In human patients, trametinib treatment can 
+result in increased plasma levels of ALT and ALP, indicative of reduced 
+liver function. In contrast, treating mice chronically with 1.44 mg of 
+trametinib did not change plasma levels of AST and ALT in 24-month-old 
+animals (Extended Data Fig. 4i), consistent with the results from young 
+animals (Extended Data Fig. 1f–i). Prolonged treatment with this dose 
+of trametinib, therefore, did not affect liver function in mice.
+In summary, rapamycin treatment alone or in combination with 
+trametinib reduced body weight in both sexes and attenuated the 
+decline in heart function with age. Both rapamycin and trametinib 
+attenuated the age-related decline in heart rate in male mice; rapa-
+mycin decreased QT interval in both sexes; and combined treatment 
+prevented the age-related increase in male mice. Rapamycin-treated 
+and combination-treated female mice moved more at late age, and 
+all drug treatments reduced nighttime RER in male mice. Rapamycin, 
+but not trametinib, treatment caused hyperglycemia in old animals.
+Combined drug treatment delays tumor growth
+Trametinib and rapamycin are cancer chemotherapeutics. To address 
+whether their lifespan-extending effects were associated with their 
+anti-cancer function, we performed a cross-sectional histopathologi-
+cal analysis at 24 months of age, complemented by a macropathological 
+assessment of overall tumor load postmortem, to assess any delay in 
+tumor formation. Untreated mice predominantly developed tumors in 
+the liver (Fig. 3a–d), spleen (Fig. 3e–h) and kidney (Fig. 3i,j). Liver tumors 
+were most prevalent, with approximately 50% of female mice (Fig. 3a) and 
+70% of male mice (Fig. 3b) with tumors at 24 months of age. No signifi-
+cant differences in liver tumors were detected with either trametinib or 
+rapamycin treatment at 24 months (Fig. 3a,b) or postmortem (Fig. 3c,d). 
+However, combination treatment significantly reduced liver tumor num-
+bers in both sexes at 24 months of age (Fig. 3a,b) and in male mice post-
+mortem (Fig. 3d), with a similar trend in female mice (Fig. 3c). Twenty-five 
+percent of female mice and 20% of male mice had tumors in the spleen 
+(Fig. 3e,f), and 15% of female mice and 5% of male mice showed kidney 
+tumors (Fig. 3i,j) at 24 months of age. Neither trametinib nor rapamycin 
+reduced tumor formation in the spleen (Fig. 3e,f) or the kidney (Fig. 3i,j). 
+The combination treatment significantly reduced spleen tumor forma-
+tion at 24 months of age in male mice (Fig. 3f), with a similar trend in 
+female mice (Fig. 3e). Although we did not detect any tumors in the kidney 
+upon combined treatment, this tumor type was so rare in controls that 
+the effect was not significant. In summary, only the combination of rapa-
+mycin and trametinib caused significant effects on tumor load, and this 
+was more obvious in the cross-sectional analysis—for example, compare 
+spleen pathology in male mice at 24 months and postmortem (Fig. 3f 
+versus Fig. 3g), which may indicate a delay in tumor formation rather than 
+reduced overall lifetime tumor load. To further investigate, we performed 
+a longitudinal analysis, measuring tumor formation in vivo by 18F fluode-
+oxyglucose (18F-FDG) positron emission tomography (PET) coupled with 
+computed tomography (CT)23 in the same animals at 12, 18 and 24 months 
+of age (Fig. 3k). Because the capacity for the PET/CT measurement was 
+limited, we restricted our analysis to control, trametinib-treated and 
+6 M
+12 M
+18 M
+24 M
+Phenotyping
+(middle aged)
+Phenotyping
+(old)
+histopathology
+C3B6F1
+Trametinib (chronic)
+Rapamycin (intermittent)
+&
+Rapamycin/trametinib
+Drug start
+PET/CT
+indirect calorimetry
+a
+c
+b
+500
+1,000
+1,500
+Females
+Age (days)
+0
+500
+1,000
+1,500
+Males 
+Age (days)
+Control
+Rapamycin
+Rapamycin/
+trametinib  
+Trametinib 
+0
+0
+20
+40
+60
+80
+100
+Survival (%)
+0
+20
+40
+60
+80
+100
+Survival (%)
+P < 0.0001
+P < 0.0001
+Rapa vs control
+P < 0.0001
+P = 0.4486 Rapa vs tram
+P = 0.0009 Rapa vs rapa/tram
+P < 0.0001 Tram vs rapa/tram
+Tram vs control
+Rapa/tram vs control
+P < 0.0001
+P < 0.0001
+Rapa vs control
+P = 0.0248
+P = 0.0010 Rapa vs tram
+P < 0.0001 Rapa vs rapa/tram
+P < 0.0001 Tram vs rapa/tram
+Tram vs control
+Rapa/tram vs control
+log-rank test:
+log-rank test:
+♀
+♂
+Fig. 2 | Trametinib alone extends lifespan and acts additively with rapamycin 
+to do so. a, Schematic overview of trametinib and rapamycin treatment.  
+b,c, Survival of female (b) and male (c) mice. Trametinib significantly increased 
+survival in both sexes. Combined treatment significantly increased lifespan 
+compared to the individual drug treatments (log-rank test). Curves represent 
+pooled survival data from the lifespan, tissue collection and phenotyping 
+cohorts (sample size: control ♂ n = 121, ♀ n = 100; rapamycin ♂ n = 120, ♀ n = 98, 
+trametinib ♂ n = 121, ♀ n = 98; combined ♂ n = 120, ♀ n = 98). For survival data of 
+the individual cohorts, see Extended Data Fig. 2a–f. Lifespan studies of control 
+and drug-treated animals were performed at the same time within the cohorts. 
+M, months.

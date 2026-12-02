@@ -1,0 +1,39 @@
+{
+  "doi": "10.1038/s43587-026-01234-8",
+  "sources": {
+    "43587_2026_1234_MOESM6_ESM.xlsx": {
+      "sha256": "4bf40d95058d6d60e76cc203282448a28659cf5ae0b49d63a18f3a331fce4ece",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM6_ESM.xlsx"
+    },
+    "43587_2026_1234_MOESM7_ESM.xlsx": {
+      "sha256": "10c40e53a07e255b15a234d2eba26ad8693f828e533ed279e0091f71030bf375",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM7_ESM.xlsx"
+    },
+    "43587_2026_1234_MOESM13_ESM.xlsx": {
+      "sha256": "a3c582c669e314f5e0f90c2da4582459554d0310925fed9fabcac302de5f18f3",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM13_ESM.xlsx"
+    },
+    "43587_2026_1234_MOESM14_ESM.xlsx": {
+      "sha256": "900c7bcd06013464e21c3910a1e89fec3b39dfba5288cf636d91fa426fe82901",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM14_ESM.xlsx"
+    },
+    "43587_2026_1234_MOESM15_ESM.xlsx": {
+      "sha256": "ccc325183e166fcd7adf23f853b76a90337e7d4fc49ad165a5c1b5aee0a069a3",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM15_ESM.xlsx"
+    },
+    "43587_2026_1234_MOESM17_ESM.xlsx": {
+      "sha256": "e4991e4b76cee9821afd84e5de25bf16bbd14f8d4a22ed7c77048d64281a8240",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM17_ESM.xlsx"
+    },
+    "43587_2026_1234_MOESM18_ESM.xlsx": {
+      "sha256": "3dc92f83fb1cfe4d50dd491835ad743f6edc5911ef15ba30589931c5560695a7",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM18_ESM.xlsx"
+    }
+  },
+  "software": {
+    "pandas": "2.2.3",
+    "numpy": "2.0.2",
+    "scipy": "1.17.1",
+    "openpyxl": "3.1.5"
+  }
+}

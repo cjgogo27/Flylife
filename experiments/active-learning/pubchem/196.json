@@ -1,0 +1,9 @@
+{
+  "name": "sulfapyridine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfapyridine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5336,
+  "MolecularFormula": "C11H11N3O2S",
+  "SMILES": "C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N",
+  "InChIKey": "GECHUMIMRBOMGK-UHFFFAOYSA-N"
+}

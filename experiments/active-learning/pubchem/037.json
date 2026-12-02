@@ -1,0 +1,9 @@
+{
+  "name": "chloramphenicol",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chloramphenicol/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5959,
+  "MolecularFormula": "C11H12Cl2N2O5",
+  "SMILES": "C1=CC(=CC=C1[C@H]([C@@H](CO)NC(=O)C(Cl)Cl)O)[N+](=O)[O-]",
+  "InChIKey": "WIIZWVCIJKGZOK-RKDXNWHRSA-N"
+}

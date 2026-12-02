@@ -1,0 +1,9 @@
+{
+  "name": "biotin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/biotin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 171548,
+  "MolecularFormula": "C10H16N2O3S",
+  "SMILES": "C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2",
+  "InChIKey": "YBJHBAHKTGYVGT-ZKWXMUAHSA-N"
+}

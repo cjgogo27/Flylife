@@ -1,0 +1,9 @@
+{
+  "name": "pi-103",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pi-103/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9884685,
+  "MolecularFormula": "C19H16N4O3",
+  "SMILES": "C1COCCN1C2=NC(=NC3=C2OC4=C3C=CC=N4)C5=CC(=CC=C5)O",
+  "InChIKey": "TUVCWJQQGGETHL-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "montelukast sodium",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/montelukast%20sodium/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 23663996,
+  "MolecularFormula": "C35H35ClNNaO3S",
+  "SMILES": "CC(C)(C1=CC=CC=C1CC[C@H](C2=CC=CC(=C2)/C=C/C3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5(CC5)CC(=O)[O-])O.[Na+]",
+  "InChIKey": "LBFBRXGCXUHRJY-HKHDRNBDSA-M"
+}

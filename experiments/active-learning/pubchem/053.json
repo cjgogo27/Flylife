@@ -1,0 +1,9 @@
+{
+  "name": "dimethyl fumarate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dimethyl%20fumarate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 637568,
+  "MolecularFormula": "C6H8O4",
+  "SMILES": "COC(=O)/C=C/C(=O)OC",
+  "InChIKey": "LDCRTTXIJACKKU-ONEGZZNKSA-N"
+}

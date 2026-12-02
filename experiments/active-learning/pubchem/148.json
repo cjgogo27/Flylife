@@ -1,0 +1,9 @@
+{
+  "name": "phenytoin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/phenytoin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1775,
+  "MolecularFormula": "C15H12N2O2",
+  "SMILES": "C1=CC=C(C=C1)C2(C(=O)NC(=O)N2)C3=CC=CC=C3",
+  "InChIKey": "CXOFVDLJLONNDW-UHFFFAOYSA-N"
+}

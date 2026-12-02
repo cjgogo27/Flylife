@@ -1,0 +1,9 @@
+{
+  "name": "febantel",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/febantel/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 135449328,
+  "MolecularFormula": "C20H22N4O6S",
+  "SMILES": "COCC(=O)NC1=C(C=CC(=C1)SC2=CC=CC=C2)N=C(NC(=O)OC)NC(=O)OC",
+  "InChIKey": "HMCCXLBXIJMERM-UHFFFAOYSA-N"
+}

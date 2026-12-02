@@ -1,0 +1,9 @@
+{
+  "name": "17-estradiol",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/17-estradiol/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5757,
+  "MolecularFormula": "C18H24O2",
+  "SMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=C3C=CC(=C4)O",
+  "InChIKey": "VOXZDWNPVJITMN-ZBRFXRBCSA-N"
+}

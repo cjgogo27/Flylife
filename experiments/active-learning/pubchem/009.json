@@ -1,0 +1,9 @@
+{
+  "name": "adezmapimod",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/adezmapimod/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 176155,
+  "MolecularFormula": "C21H16FN3OS",
+  "SMILES": "CS(=O)C1=CC=C(C=C1)C2=NC(=C(N2)C3=CC=NC=C3)C4=CC=C(C=C4)F",
+  "InChIKey": "CDMGBJANTYXAIV-UHFFFAOYSA-N"
+}

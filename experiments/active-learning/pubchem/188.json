@@ -1,0 +1,9 @@
+{
+  "name": "spinosad",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/spinosad/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 17754356,
+  "MolecularFormula": "C83H132N2O20",
+  "SMILES": "CC[C@H]1CCC[C@@H]([C@H](C(=O)C2=C[C@H]3[C@@H]4C[C@@H](C[C@H]4C=C[C@H]3[C@@H]2CC(=O)O1)O[C@H]5[C@@H]([C@@H]([C@H]([C@@H](O5)C)OC)OC)OC)C)O[C@H]6CC[C@@H]([C@H](O6)C)N(C)C.CC[C@H]1CCC[C@@H]([C@H](C(=O)C2=C[C@H]3[C@@H]4C[C@@H](C[C@H]4C(=C[C@H]3[C@@H]2CC(=O)O1)C)O[C@H]5[C@@H]([C@@H]([C@H]([C@@H](O5)C)OC)OC)OC)C)O[C@H]6CC[C@@H]([C@H](O6)C)N(C)C",
+  "InChIKey": "JFLRKDZMHNBDQS-SGSTVUCESA-N"
+}

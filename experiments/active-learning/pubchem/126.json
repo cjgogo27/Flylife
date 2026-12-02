@@ -1,0 +1,9 @@
+{
+  "name": "moxidectin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/moxidectin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9832912,
+  "MolecularFormula": "C37H53NO8",
+  "SMILES": "C[C@@H]\\1C/C(=C/C[C@@H]2C[C@@H](C[C@@]3(O2)C/C(=N\\OC)/[C@@H]([C@H](O3)/C(=C/C(C)C)/C)C)OC(=O)[C@@H]4C=C([C@H]([C@@H]5[C@]4(/C(=C/C=C1)/CO5)O)O)C)/C",
+  "InChIKey": "YZBLFMPOMVTDJY-LSGXYNIPSA-N"
+}

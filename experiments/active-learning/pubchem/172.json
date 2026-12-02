@@ -1,0 +1,9 @@
+{
+  "name": "safinamide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/safinamide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 131682,
+  "MolecularFormula": "C17H19FN2O2",
+  "SMILES": "C[C@@H](C(=O)N)NCC1=CC=C(C=C1)OCC2=CC(=CC=C2)F",
+  "InChIKey": "NEMGRZFTLSKBAP-LBPRGKRZSA-N"
+}

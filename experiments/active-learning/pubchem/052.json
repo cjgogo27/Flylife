@@ -1,0 +1,9 @@
+{
+  "name": "dimenhydrinate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dimenhydrinate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10660,
+  "MolecularFormula": "C24H28ClN5O3",
+  "SMILES": "CN1C2=C(C(=O)N(C1=O)C)NC(=N2)Cl.CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2",
+  "InChIKey": "NFLLKCVHYJRNRH-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "carprofen",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/carprofen/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2581,
+  "MolecularFormula": "C15H12ClNO2",
+  "SMILES": "CC(C1=CC2=C(C=C1)C3=C(N2)C=CC(=C3)Cl)C(=O)O",
+  "InChIKey": "PUXBGTOOZJQSKH-UHFFFAOYSA-N"
+}

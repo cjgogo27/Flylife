@@ -1,0 +1,9 @@
+{
+  "name": "unc0379",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/unc0379/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 78357767,
+  "MolecularFormula": "C23H35N5O2",
+  "SMILES": "COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCCC3)NCCCCCN4CCCC4)OC",
+  "InChIKey": "WEXCGGWTIDNVNT-UHFFFAOYSA-N"
+}

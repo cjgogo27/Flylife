@@ -1,0 +1,3 @@
+source	samples	norm_mapped	norm_total	sva_mapped	sva_total	glm_mapped	glm_total	anchor_mass_min
+archs4	24	17876	20804	11767	12778	281	292	0.944993677268888
+dee2	7	20676	20804	12766	12778	292	292	0.999941452308797

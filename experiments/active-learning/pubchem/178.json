@@ -1,0 +1,9 @@
+{
+  "name": "serabelisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/serabelisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 70798655,
+  "MolecularFormula": "C19H17N5O3",
+  "SMILES": "C1COCCN1C(=O)C2=CN=C3N2C=C(C=C3)C4=CC5=C(C=C4)OC(=N5)N",
+  "InChIKey": "BLGWHBSBBJNKJO-UHFFFAOYSA-N"
+}

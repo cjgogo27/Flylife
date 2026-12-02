@@ -1,0 +1,9 @@
+{
+  "name": "nitenpyram",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nitenpyram/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3034287,
+  "MolecularFormula": "C11H15ClN4O2",
+  "SMILES": "CCN(CC1=CN=C(C=C1)Cl)/C(=C/[N+](=O)[O-])/NC",
+  "InChIKey": "CFRPSFYHXJZSBI-DHZHZOJOSA-N"
+}

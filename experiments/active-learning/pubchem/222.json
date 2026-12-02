@@ -1,0 +1,9 @@
+{
+  "name": "vanillin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/vanillin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1183,
+  "MolecularFormula": "C8H8O3",
+  "SMILES": "COC1=C(C=CC(=C1)C=O)O",
+  "InChIKey": "MWOOGOJBHIARFG-UHFFFAOYSA-N"
+}

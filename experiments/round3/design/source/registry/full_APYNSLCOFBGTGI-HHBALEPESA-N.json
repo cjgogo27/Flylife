@@ -1,0 +1,16 @@
+{
+  "date_utc": "2026-12-02T05:17:40.668629+00:00",
+  "status": "match",
+  "http": 200,
+  "cids": [
+    11614966
+  ],
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/APYNSLCOFBGTGI-HHBALEPESA-N/cids/JSON",
+  "reply": {
+    "IdentifierList": {
+      "CID": [
+        11614966
+      ]
+    }
+  }
+}

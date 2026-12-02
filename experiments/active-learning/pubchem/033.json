@@ -1,0 +1,9 @@
+{
+  "name": "capsaicin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/capsaicin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1548943,
+  "MolecularFormula": "C18H27NO3",
+  "SMILES": "CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC",
+  "InChIKey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N"
+}

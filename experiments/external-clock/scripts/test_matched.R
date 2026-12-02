@@ -1,0 +1,7 @@
+args=commandArgs(TRUE);root=normalizePath(args[1]);work=Sys.getenv("CLOCK_MODEL_WORK", file.path(root, "..", "..", "clock-reproduction", "frozen-model"))
+dir.create(file.path(root,"fixture"),showWarnings=FALSE)
+a=readRDS(file.path(work,"Applied.rds"));s=subset(a,LIB=="LIB049469"&Gene%in%c("NTg","Rapa_72"))
+meta=data.frame(sample_id=s$SampleID,donor=s$Line,block="72h_vs_paper_control",arm=ifelse(s$Gene=="NTg","reference","candidate"),libprep=s$LIBPrep)
+write.table(meta,file.path(root,"fixture","manifest.tsv"),sep="\t",row.names=FALSE,quote=FALSE)
+x=readRDS(file.path(work,"AllSamples_raw.rds"))
+write.table(x[,c("Geneid",s$SampleID)],file.path(root,"fixture","counts.tsv"),sep="\t",row.names=FALSE,quote=FALSE)

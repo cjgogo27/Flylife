@@ -1,0 +1,9 @@
+{
+  "name": "amg319",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/amg319/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 68947304,
+  "MolecularFormula": "C21H16FN7",
+  "SMILES": "C[C@@H](C1=C(N=C2C=C(C=CC2=C1)F)C3=CC=CC=N3)NC4=NC=NC5=C4NC=N5",
+  "InChIKey": "KWRYMZHCQIOOEB-LBPRGKRZSA-N"
+}

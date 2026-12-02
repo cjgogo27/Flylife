@@ -1,0 +1,9 @@
+{
+  "name": "valproic acid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/valproic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3121,
+  "MolecularFormula": "C8H16O2",
+  "SMILES": "CCCC(CCC)C(=O)O",
+  "InChIKey": "NIJJYAXOARWZEE-UHFFFAOYSA-N"
+}

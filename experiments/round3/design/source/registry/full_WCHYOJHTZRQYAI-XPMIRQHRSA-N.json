@@ -1,0 +1,16 @@
+{
+  "date_utc": "2026-12-02T05:17:53.262549+00:00",
+  "status": "no_record",
+  "http": 404,
+  "cids": [],
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/WCHYOJHTZRQYAI-XPMIRQHRSA-N/cids/JSON",
+  "reply": {
+    "Fault": {
+      "Code": "PUGREST.NotFound",
+      "Message": "No CID found",
+      "Details": [
+        "No CID found that matches the given InChI key"
+      ]
+    }
+  }
+}

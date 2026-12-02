@@ -1,0 +1,9 @@
+{
+  "name": "furosemide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/furosemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3440,
+  "MolecularFormula": "C12H11ClN2O5S",
+  "SMILES": "C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl",
+  "InChIKey": "ZZUFCTLCJUWOSV-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "propofol",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/propofol/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4943,
+  "MolecularFormula": "C12H18O",
+  "SMILES": "CC(C)C1=C(C(=CC=C1)C(C)C)O",
+  "InChIKey": "OLBCVFGFOZPWHH-UHFFFAOYSA-N"
+}

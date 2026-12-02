@@ -1,0 +1,9 @@
+{
+  "name": "quercetin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/quercetin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5280343,
+  "MolecularFormula": "C15H10O7",
+  "SMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+  "InChIKey": "REFJWTPEDVJJIY-UHFFFAOYSA-N"
+}

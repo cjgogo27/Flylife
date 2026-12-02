@@ -1,0 +1,9 @@
+{
+  "name": "sulfabrom",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfabrom/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 8310,
+  "MolecularFormula": "C12H13BrN4O2S",
+  "SMILES": "CC1=C(C(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C)Br",
+  "InChIKey": "KWXCNODTHBHSIQ-UHFFFAOYSA-N"
+}

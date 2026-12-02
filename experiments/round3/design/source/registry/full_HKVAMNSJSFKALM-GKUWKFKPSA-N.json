@@ -1,0 +1,16 @@
+{
+  "date_utc": "2026-12-02T05:17:37.385386+00:00",
+  "status": "match",
+  "http": 200,
+  "cids": [
+    6442177
+  ],
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/HKVAMNSJSFKALM-GKUWKFKPSA-N/cids/JSON",
+  "reply": {
+    "IdentifierList": {
+      "CID": [
+        6442177
+      ]
+    }
+  }
+}

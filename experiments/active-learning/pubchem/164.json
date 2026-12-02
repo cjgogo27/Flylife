@@ -1,0 +1,9 @@
+{
+  "name": "pulrodemstat benzenesulfonate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pulrodemstat%20benzenesulfonate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 129096972,
+  "MolecularFormula": "C30H29F2N5O5S",
+  "SMILES": "CN1C(=O)C(=C(N=C1N2CCC(CC2)N)C3=CC(=C(C=C3)C#N)F)C4=CC(=C(C=C4)OC)F.C1=CC=C(C=C1)S(=O)(=O)O",
+  "InChIKey": "AWZCBGWZNHQCIZ-UHFFFAOYSA-N"
+}

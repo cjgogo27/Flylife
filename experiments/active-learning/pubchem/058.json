@@ -1,0 +1,9 @@
+{
+  "name": "empagliflozin (bi 10773)",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/empagliflozin%20%28bi%2010773%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 11949646,
+  "MolecularFormula": "C23H27ClO7",
+  "SMILES": "C1COC[C@H]1OC2=CC=C(C=C2)CC3=C(C=CC(=C3)[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)Cl",
+  "InChIKey": "OBWASQILIWPZMG-QZMOQZSNSA-N"
+}

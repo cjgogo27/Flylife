@@ -1,0 +1,9 @@
+{
+  "name": "pectin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pectin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 441476,
+  "MolecularFormula": "C6H10O7",
+  "SMILES": "[C@@H]1([C@H]([C@H](O[C@H]([C@@H]1O)O)C(=O)O)O)O",
+  "InChIKey": "AEMOLEFTQBMNLQ-DTEWXJGMSA-N"
+}

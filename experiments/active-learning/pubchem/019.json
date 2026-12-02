@@ -1,0 +1,9 @@
+{
+  "name": "astaxanthin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/astaxanthin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281224,
+  "MolecularFormula": "C40H52O4",
+  "SMILES": "CC1=C(C(C[C@@H](C1=O)O)(C)C)/C=C/C(=C/C=C/C(=C/C=C/C=C(/C=C/C=C(/C=C/C2=C(C(=O)[C@H](CC2(C)C)O)C)\\C)\\C)/C)/C",
+  "InChIKey": "MQZIGYBFDRPAKN-UWFIBFSHSA-N"
+}

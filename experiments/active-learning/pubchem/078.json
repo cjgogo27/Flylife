@@ -1,0 +1,9 @@
+{
+  "name": "homoharringtonine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/homoharringtonine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 285033,
+  "MolecularFormula": "C29H39NO9",
+  "SMILES": "CC(C)(CCC[C@@](CC(=O)OC)(C(=O)O[C@H]1[C@H]2C3=CC4=C(C=C3CCN5[C@@]2(CCC5)C=C1OC)OCO4)O)O",
+  "InChIKey": "HYFHYPWGAURHIV-JFIAXGOJSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "dexamethasone",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dexamethasone/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5743,
+  "MolecularFormula": "C22H29FO5",
+  "SMILES": "C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CO)O)C)O)F)C",
+  "InChIKey": "UREBDLICKHMUKA-CXSFZGCWSA-N"
+}

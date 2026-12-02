@@ -1,0 +1,9 @@
+{
+  "name": "pyrantel pamoate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pyrantel%20pamoate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281033,
+  "MolecularFormula": "C34H30N2O6S",
+  "SMILES": "CN1CCCN=C1/C=C/C2=CC=CS2.C1=CC=C2C(=C1)C=C(C(=C2CC3=C(C(=CC4=CC=CC=C43)C(=O)O)O)O)C(=O)O",
+  "InChIKey": "AQXXZDYPVDOQEE-MXDQRGINSA-N"
+}

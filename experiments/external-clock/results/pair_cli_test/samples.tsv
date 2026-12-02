@@ -1,0 +1,9 @@
+sample_id	donor	block	arm	libprep	score
+S17	AG11557A	72h_vs_paper_control	reference	Total	34.6688258884624
+S20	AG11557A	72h_vs_paper_control	candidate	Total	12.9773128587528
+S21	AG05192B	72h_vs_paper_control	reference	Total	58.3711488760625
+S24	AG05192B	72h_vs_paper_control	candidate	Total	47.9769818848631
+S25	AG05271B	72h_vs_paper_control	reference	Total	49.2364754813108
+S28	AG05271B	72h_vs_paper_control	candidate	Total	41.2492487125897
+S29	AG04064B	72h_vs_paper_control	reference	Total	89.0868084960765
+S32	AG04064B	72h_vs_paper_control	candidate	Total	69.9766486548549

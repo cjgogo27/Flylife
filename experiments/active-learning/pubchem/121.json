@@ -1,0 +1,9 @@
+{
+  "name": "mifepristone",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mifepristone/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 55245,
+  "MolecularFormula": "C29H35NO2",
+  "SMILES": "CC#C[C@@]1(CC[C@@H]2[C@@]1(C[C@@H](C3=C4CCC(=O)C=C4CC[C@@H]23)C5=CC=C(C=C5)N(C)C)C)O",
+  "InChIKey": "VKHAHZOOUSRJNA-GCNJZUOMSA-N"
+}

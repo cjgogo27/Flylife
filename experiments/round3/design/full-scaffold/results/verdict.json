@@ -1,0 +1,9 @@
+{
+  "rdkit_version": "2026.09.3",
+  "rule_sha256": "b2daf7588b98cbbc2efc9820b34fd213c9532d42c4f78fd7b1f9d3c4e3d228ca",
+  "n_relaxations": 408,
+  "n_ok": 408,
+  "n_pass": 6,
+  "n_total": 6,
+  "all_pass": true
+}

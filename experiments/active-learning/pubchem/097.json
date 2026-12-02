@@ -1,0 +1,9 @@
+{
+  "name": "l-tryptophan",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/l-tryptophan/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 6305,
+  "MolecularFormula": "C11H12N2O2",
+  "SMILES": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+  "InChIKey": "QIVBCDIJIAJPQS-VIFPVBQESA-N"
+}

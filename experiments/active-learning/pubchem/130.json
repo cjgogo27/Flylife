@@ -1,0 +1,5 @@
+{
+  "name": "nad+",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nad%2B/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ambiguous"
+}

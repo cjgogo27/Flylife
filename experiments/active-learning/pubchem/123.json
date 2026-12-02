@@ -1,0 +1,9 @@
+{
+  "name": "mln2238",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mln2238/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 25183872,
+  "MolecularFormula": "C14H19BCl2N2O4",
+  "SMILES": "B([C@H](CC(C)C)NC(=O)CNC(=O)C1=C(C=CC(=C1)Cl)Cl)(O)O",
+  "InChIKey": "MXAYKZJJDUDWDS-LBPRGKRZSA-N"
+}

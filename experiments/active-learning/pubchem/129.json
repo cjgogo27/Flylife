@@ -1,0 +1,9 @@
+{
+  "name": "n-acetyl-d-glucosamine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/n-acetyl-d-glucosamine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 439174,
+  "MolecularFormula": "C8H15NO6",
+  "SMILES": "CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](OC1O)CO)O)O",
+  "InChIKey": "OVRNDRQMDRJTHS-RTRLPJTCSA-N"
+}

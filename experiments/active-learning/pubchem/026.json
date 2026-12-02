@@ -1,0 +1,9 @@
+{
+  "name": "bezafibrate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bezafibrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 39042,
+  "MolecularFormula": "C19H20ClNO4",
+  "SMILES": "CC(C)(C(=O)O)OC1=CC=C(C=C1)CCNC(=O)C2=CC=C(C=C2)Cl",
+  "InChIKey": "IIBYAHWJQTYFKB-UHFFFAOYSA-N"
+}

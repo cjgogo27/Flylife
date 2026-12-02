@@ -1,0 +1,9 @@
+{
+  "name": "aicar",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/aicar/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 65110,
+  "MolecularFormula": "C9H15N4O8P",
+  "SMILES": "C1=NC(=C(N1[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O)N)C(=O)N",
+  "InChIKey": "NOTGFIUVDGNKRI-UUOKFMHZSA-N"
+}

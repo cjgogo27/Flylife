@@ -1,0 +1,9 @@
+{
+  "name": "fluoxetine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fluoxetine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3386,
+  "MolecularFormula": "C17H18F3NO",
+  "SMILES": "CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F",
+  "InChIKey": "RTHCYVBBDHJXIQ-UHFFFAOYSA-N"
+}

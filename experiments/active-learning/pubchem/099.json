@@ -1,0 +1,9 @@
+{
+  "name": "levamisole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levamisole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 26879,
+  "MolecularFormula": "C11H12N2S",
+  "SMILES": "C1CSC2=N[C@H](CN21)C3=CC=CC=C3",
+  "InChIKey": "HLFSDGLLUJUHTE-SNVBAGLBSA-N"
+}

@@ -1,0 +1,67 @@
+{
+  "fig2c_gene_by_donor_records": 240,
+  "fig2c_with_three_function_labels": 16,
+  "SRSF1_ranks": {
+    "ag_rank": 73,
+    "d_rank": 153,
+    "Borda": 226
+  },
+  "fig3a_donors": 6,
+  "fig5a_to_d_sample_pairing": false,
+  "fig5e_to_h_fdr_limit": "four of ten tested GSVA pathways provided in this workbook",
+  "survival": {
+    "n_GFP": 9,
+    "n_SRSF1": 10,
+    "median_GFP": 778.0,
+    "median_SRSF1": 886.0,
+    "relative_median_change": 0.13881748071979438,
+    "logrank_chisq": 13.808684610560855,
+    "two_sided_p": 0.00020239849925736162,
+    "rmst_tau_days": 972,
+    "rmst_day_difference": 130.77777777777783,
+    "fig6c_minus_fig6d_sorted_death_days": {
+      "GFP": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SRSF1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "frailty": {
+    "observations": 293,
+    "animals": 19,
+    "by_treatment": {
+      "GFP": {
+        "n_animals": 9,
+        "n_estimable": 8,
+        "mean_slope_all": 0.08032138980755024,
+        "mean_slope_excluding_last": 0.08026646133849948
+      },
+      "SRSF1": {
+        "n_animals": 10,
+        "n_estimable": 10,
+        "mean_slope_all": 0.04597283122924948,
+        "mean_slope_excluding_last": 0.049340151781659666
+      }
+    },
+    "definition": "Descriptive per-animal observed slopes. Paper used a joint Bayesian survival/longitudinal model."
+  }
+}

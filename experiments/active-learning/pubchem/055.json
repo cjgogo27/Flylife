@@ -1,0 +1,9 @@
+{
+  "name": "diphenhydramine hcl",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/diphenhydramine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 8980,
+  "MolecularFormula": "C17H22ClNO",
+  "SMILES": "CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2.Cl",
+  "InChIKey": "PCHPORCSPXIHLZ-UHFFFAOYSA-N"
+}

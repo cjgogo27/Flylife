@@ -1,0 +1,9 @@
+{
+  "name": "tyrphostin ag-1478",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tyrphostin%20ag-1478/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2051,
+  "MolecularFormula": "C16H14ClN3O2",
+  "SMILES": "COC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC(=CC=C3)Cl)OC",
+  "InChIKey": "GFNNBHLJANVSQV-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "chir-99021",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chir-99021/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9956119,
+  "MolecularFormula": "C22H18Cl2N8",
+  "SMILES": "CC1=CN=C(N1)C2=CN=C(N=C2C3=C(C=C(C=C3)Cl)Cl)NCCNC4=NC=C(C=C4)C#N",
+  "InChIKey": "AQGNHMOJWBZFQQ-UHFFFAOYSA-N"
+}

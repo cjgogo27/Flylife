@@ -1,0 +1,9 @@
+{
+  "name": "spermidine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/spermidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1102,
+  "MolecularFormula": "C7H19N3",
+  "SMILES": "C(CCNCCCN)CN",
+  "InChIKey": "ATHGHQPFGPMSJY-UHFFFAOYSA-N"
+}

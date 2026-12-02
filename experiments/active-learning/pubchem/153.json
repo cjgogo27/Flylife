@@ -1,0 +1,9 @@
+{
+  "name": "piperazine citrate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/piperazine%20citrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 15595021,
+  "MolecularFormula": "C24H46N6O14",
+  "SMILES": "C1CNCCN1.C1CNCCN1.C1CNCCN1.C(C(=O)O)C(CC(=O)O)(C(=O)O)O.C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+  "InChIKey": "JDDHUROHDHPVIO-UHFFFAOYSA-N"
+}

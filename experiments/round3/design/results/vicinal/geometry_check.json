@@ -1,0 +1,11 @@
+{
+  "scope": "methyl-capped C40 side chain, solvent-free MMFF94s",
+  "rdkit": "2026.09.3",
+  "delta_trans_minus_cis_seed_medians_A": [
+    0.525566913044277,
+    0.5015842989043646,
+    0.5739432923863461
+  ],
+  "all_positive_above_threshold": true,
+  "spec_sha256": "6957b5852fa1222fe27f2842b0dc3a05ddc62d99ba97ae8e8d4aacd8b533d57c"
+}

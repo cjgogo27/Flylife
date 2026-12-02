@@ -1,0 +1,9 @@
+{
+  "name": "alpelisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/alpelisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 56649450,
+  "MolecularFormula": "C19H22F3N5O2S",
+  "SMILES": "CC1=C(SC(=N1)NC(=O)N2CCC[C@H]2C(=O)N)C3=CC(=NC=C3)C(C)(C)C(F)(F)F",
+  "InChIKey": "STUWGJZDJHPWGZ-LBPRGKRZSA-N"
+}

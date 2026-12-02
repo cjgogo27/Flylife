@@ -1,0 +1,9 @@
+{
+  "name": "iadademstat dihydrochloride",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iadademstat%20dihydrochloride/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 71664305,
+  "MolecularFormula": "C15H24Cl2N2",
+  "SMILES": "C1CC(CCC1N)N[C@@H]2C[C@H]2C3=CC=CC=C3.Cl.Cl",
+  "InChIKey": "UCINOBZMLCREGM-RNNUGBGQSA-N"
+}

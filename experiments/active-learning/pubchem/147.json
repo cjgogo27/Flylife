@@ -1,0 +1,9 @@
+{
+  "name": "phenylbutazone",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/phenylbutazone/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4781,
+  "MolecularFormula": "C19H20N2O2",
+  "SMILES": "CCCCC1C(=O)N(N(C1=O)C2=CC=CC=C2)C3=CC=CC=C3",
+  "InChIKey": "VYMDGNCVAMGZFE-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "cimetidine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/cimetidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2756,
+  "MolecularFormula": "C10H16N6S",
+  "SMILES": "CC1=C(N=CN1)CSCCNC(=NC)NC#N",
+  "InChIKey": "AQIXAKUUQRKLND-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "rasagiline",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/rasagiline/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3052776,
+  "MolecularFormula": "C12H13N",
+  "SMILES": "C#CCN[C@@H]1CCC2=CC=CC=C12",
+  "InChIKey": "RUOKEQAAGRXIBM-GFCCVEGCSA-N"
+}

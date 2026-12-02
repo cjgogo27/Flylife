@@ -1,0 +1,9 @@
+{
+  "name": "bupivacaine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bupivacaine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2474,
+  "MolecularFormula": "C18H28N2O",
+  "SMILES": "CCCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C",
+  "InChIKey": "LEBVLXFERQHONN-UHFFFAOYSA-N"
+}

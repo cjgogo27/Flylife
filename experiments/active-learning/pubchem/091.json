@@ -1,0 +1,5 @@
+{
+  "name": "iwr-1",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iwr-1/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ambiguous"
+}

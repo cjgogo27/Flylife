@@ -1,0 +1,9 @@
+{
+  "name": "cysteamine hcl",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/cysteamine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9082,
+  "MolecularFormula": "C2H8ClNS",
+  "SMILES": "C(CS)N.Cl",
+  "InChIKey": "OGMADIBCHLQMIP-UHFFFAOYSA-N"
+}

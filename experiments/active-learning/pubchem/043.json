@@ -1,0 +1,9 @@
+{
+  "name": "colchicine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/colchicine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 6167,
+  "MolecularFormula": "C22H25NO6",
+  "SMILES": "CC(=O)N[C@H]1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC",
+  "InChIKey": "IAKHMKGGTNLKSZ-INIZCTEOSA-N"
+}

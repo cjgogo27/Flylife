@@ -1,0 +1,9 @@
+{
+  "name": "afoxolaner",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/afoxolaner/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 25154249,
+  "MolecularFormula": "C26H17ClF9N3O3",
+  "SMILES": "C1C(=NOC1(C2=CC(=CC(=C2)Cl)C(F)(F)F)C(F)(F)F)C3=CC=C(C4=CC=CC=C43)C(=O)NCC(=O)NCC(F)(F)F",
+  "InChIKey": "OXDDDHGGRFRLEE-UHFFFAOYSA-N"
+}

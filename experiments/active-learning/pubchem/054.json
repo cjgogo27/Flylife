@@ -1,0 +1,9 @@
+{
+  "name": "dinitrophenol",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dinitrophenol/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1493,
+  "MolecularFormula": "C6H4N2O5",
+  "SMILES": "C1=CC(=C(C=C1[N+](=O)[O-])[N+](=O)[O-])O",
+  "InChIKey": "UFBJCMHMOXMLKC-UHFFFAOYSA-N"
+}

@@ -1,0 +1,12 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 89228742,
+        "MolecularFormula": "C49H75NO12",
+        "SMILES": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)CC4CCC(CC4)O)C)/C)O)O)C)C)/C)OC",
+        "InChIKey": "YYVDRTRHHDBANT-JZUQJVOSSA-N"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "wortmannin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/wortmannin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 312145,
+  "MolecularFormula": "C23H24O8",
+  "SMILES": "CC(=O)O[C@@H]1C[C@]2([C@@H](CCC2=O)C3=C1[C@]4([C@H](OC(=O)C5=COC(=C54)C3=O)COC)C)C",
+  "InChIKey": "QDLHCMPXEPAAMD-QAIWCSMKSA-N"
+}

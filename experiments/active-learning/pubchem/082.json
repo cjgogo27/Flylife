@@ -1,0 +1,5 @@
+{
+  "name": "hyoscyamine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hyoscyamine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ambiguous"
+}

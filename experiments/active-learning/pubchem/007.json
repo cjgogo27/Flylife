@@ -1,0 +1,9 @@
+{
+  "name": "acetaminophen",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetaminophen/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1983,
+  "MolecularFormula": "C8H9NO2",
+  "SMILES": "CC(=O)NC1=CC=C(C=C1)O",
+  "InChIKey": "RZVAJINKPMORJF-UHFFFAOYSA-N"
+}

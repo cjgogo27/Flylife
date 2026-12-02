@@ -1,0 +1,9 @@
+{
+  "name": "umbralisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/umbralisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 72950888,
+  "MolecularFormula": "C31H24F3N5O3",
+  "SMILES": "C[C@@H](C1=C(C(=O)C2=C(O1)C=CC(=C2)F)C3=CC(=CC=C3)F)N4C5=NC=NC(=C5C(=N4)C6=CC(=C(C=C6)OC(C)C)F)N",
+  "InChIKey": "IUVCFHHAEHNCFT-INIZCTEOSA-N"
+}

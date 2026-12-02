@@ -1,0 +1,9 @@
+{
+  "name": "pd98059",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pd98059/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4713,
+  "MolecularFormula": "C16H13NO3",
+  "SMILES": "COC1=CC=CC(=C1N)C2=CC(=O)C3=CC=CC=C3O2",
+  "InChIKey": "QFWCYNPOPKQOKV-UHFFFAOYSA-N"
+}

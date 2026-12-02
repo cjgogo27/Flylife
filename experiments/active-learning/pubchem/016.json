@@ -1,0 +1,9 @@
+{
+  "name": "aminophylline",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/aminophylline/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9433,
+  "MolecularFormula": "C16H24N10O4",
+  "SMILES": "CN1C2=C(C(=O)N(C1=O)C)NC=N2.CN1C2=C(C(=O)N(C1=O)C)NC=N2.C(CN)N",
+  "InChIKey": "FQPFAHBPWDRTLU-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "flavone",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/flavone/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10680,
+  "MolecularFormula": "C15H10O2",
+  "SMILES": "C1=CC=C(C=C1)C2=CC(=O)C3=CC=CC=C3O2",
+  "InChIKey": "VHBFFQKBGNRLFZ-UHFFFAOYSA-N"
+}

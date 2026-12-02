@@ -1,0 +1,9 @@
+{
+  "name": "trichostatin a",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/trichostatin%20a/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 444732,
+  "MolecularFormula": "C17H22N2O3",
+  "SMILES": "C[C@H](/C=C(\\C)/C=C/C(=O)NO)C(=O)C1=CC=C(C=C1)N(C)C",
+  "InChIKey": "RTKIYFITIVXBLE-QEQCGCAPSA-N"
+}

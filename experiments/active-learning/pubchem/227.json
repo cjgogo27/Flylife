@@ -1,0 +1,9 @@
+{
+  "name": "y-27632",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/y-27632/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 448042,
+  "MolecularFormula": "C14H21N3O",
+  "SMILES": "C[C@H](C1CCC(CC1)C(=O)NC2=CC=NC=C2)N",
+  "InChIKey": "IYOZTVGMEWJPKR-VOMCLLRMSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "srt 1720",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/srt%201720/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 24180125,
+  "MolecularFormula": "C25H23N7OS",
+  "SMILES": "C1CN(CCN1)CC2=CSC3=NC(=CN23)C4=CC=CC=C4NC(=O)C5=NC6=CC=CC=C6N=C5",
+  "InChIKey": "IASPBORHOMBZMY-UHFFFAOYSA-N"
+}

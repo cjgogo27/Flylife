@@ -1,0 +1,9 @@
+{
+  "name": "sulfamerazine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfamerazine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5325,
+  "MolecularFormula": "C11H12N4O2S",
+  "SMILES": "CC1=NC(=NC=C1)NS(=O)(=O)C2=CC=C(C=C2)N",
+  "InChIKey": "QPPBRPIAZZHUNT-UHFFFAOYSA-N"
+}

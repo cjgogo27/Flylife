@@ -1,0 +1,26 @@
+[
+  {
+    "name": "sirolimus",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sirolimus/property/MolecularFormula,SMILES,InChIKey/JSON",
+    "CID": 5284616,
+    "MolecularFormula": "C51H79NO13",
+    "SMILES": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)O)C)/C)O)OC)C)C)/C)OC",
+    "InChIKey": "QFJCIRLUMZQUOT-HPLJOQBZSA-N"
+  },
+  {
+    "name": "temsirolimus",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/temsirolimus/property/MolecularFormula,SMILES,InChIKey/JSON",
+    "CID": 6918289,
+    "MolecularFormula": "C56H87NO16",
+    "SMILES": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)OC(=O)C(C)(CO)CO)C)/C)O)OC)C)C)/C)OC",
+    "InChIKey": "CBPNZQVSJQDFBE-FUXHJELOSA-N"
+  },
+  {
+    "name": "everolimus",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/everolimus/property/MolecularFormula,SMILES,InChIKey/JSON",
+    "CID": 6442177,
+    "MolecularFormula": "C53H83NO14",
+    "SMILES": "C[C@@H]1CC[C@H]2C[C@@H](/C(=C/C=C/C=C/[C@H](C[C@H](C(=O)[C@@H]([C@@H](/C(=C/[C@H](C(=O)C[C@H](OC(=O)[C@@H]3CCCCN3C(=O)C(=O)[C@@]1(O2)O)[C@H](C)C[C@@H]4CC[C@H]([C@@H](C4)OC)OCCO)C)/C)O)OC)C)C)/C)OC",
+    "InChIKey": "HKVAMNSJSFKALM-GKUWKFKPSA-N"
+  }
+]

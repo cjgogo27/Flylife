@@ -1,0 +1,9 @@
+{
+  "name": "acetylcysteine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetylcysteine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 12035,
+  "MolecularFormula": "C5H9NO3S",
+  "SMILES": "CC(=O)N[C@@H](CS)C(=O)O",
+  "InChIKey": "PWKSKIMOESPYIA-BYPYZUCNSA-N"
+}

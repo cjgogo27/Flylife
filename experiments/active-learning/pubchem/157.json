@@ -1,0 +1,9 @@
+{
+  "name": "prednisone",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/prednisone/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5865,
+  "MolecularFormula": "C21H26O5",
+  "SMILES": "C[C@]12CC(=O)[C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C",
+  "InChIKey": "XOFYZVNMUHMLCC-ZPOLXVRWSA-N"
+}

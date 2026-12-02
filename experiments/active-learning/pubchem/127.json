@@ -1,0 +1,9 @@
+{
+  "name": "msdc 0160",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/msdc%200160/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10429242,
+  "MolecularFormula": "C19H18N2O4S",
+  "SMILES": "CCC1=CN=C(C=C1)C(=O)COC2=CC=C(C=C2)CC3C(=O)NC(=O)S3",
+  "InChIKey": "IRNJSRAGRIZIHD-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "miconazole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/miconazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4189,
+  "MolecularFormula": "C18H14Cl4N2O",
+  "SMILES": "C1=CC(=C(C=C1Cl)Cl)COC(CN2C=CN=C2)C3=C(C=C(C=C3)Cl)Cl",
+  "InChIKey": "BYBLEWFAAKGYCD-UHFFFAOYSA-N"
+}

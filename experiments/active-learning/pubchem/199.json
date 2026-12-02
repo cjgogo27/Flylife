@@ -1,0 +1,9 @@
+{
+  "name": "taurine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/taurine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1123,
+  "MolecularFormula": "C2H7NO3S",
+  "SMILES": "C(CS(=O)(=O)O)N",
+  "InChIKey": "XOAAWQZATWQOTB-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "5-azacytidine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/5-azacytidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9444,
+  "MolecularFormula": "C8H12N4O5",
+  "SMILES": "C1=NC(=NC(=O)N1[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O)N",
+  "InChIKey": "NMUSYJAQQFHJEW-KVTDHHQDSA-N"
+}

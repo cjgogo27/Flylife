@@ -1,0 +1,9 @@
+{
+  "name": "sgc0946",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sgc0946/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 56962337,
+  "MolecularFormula": "C28H40BrN7O4",
+  "SMILES": "CC(C)N(CCCNC(=O)NC1=CC=C(C=C1)C(C)(C)C)C[C@@H]2[C@H]([C@H]([C@@H](O2)N3C=C(C4=C(N=CN=C43)N)Br)O)O",
+  "InChIKey": "IQCKJUKAQJINMK-HUBRGWSESA-N"
+}

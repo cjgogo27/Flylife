@@ -1,0 +1,9 @@
+{
+  "name": "tg100-115",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tg100-115/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10427712,
+  "MolecularFormula": "C18H14N6O2",
+  "SMILES": "C1=CC(=CC(=C1)O)C2=NC3=C(N=C(N=C3N=C2C4=CC(=CC=C4)O)N)N",
+  "InChIKey": "UJIAQDJKSXQLIT-UHFFFAOYSA-N"
+}

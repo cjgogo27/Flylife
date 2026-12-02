@@ -1,0 +1,9 @@
+{
+  "name": "pterostilbene",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pterostilbene/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281727,
+  "MolecularFormula": "C16H16O3",
+  "SMILES": "COC1=CC(=CC(=C1)/C=C/C2=CC=C(C=C2)O)OC",
+  "InChIKey": "VLEUZFDZJKSGMX-ONEGZZNKSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "moclobemide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/moclobemide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4235,
+  "MolecularFormula": "C13H17ClN2O2",
+  "SMILES": "C1COCCN1CCNC(=O)C2=CC=C(C=C2)Cl",
+  "InChIKey": "YHXISWVBGDMDLQ-UHFFFAOYSA-N"
+}

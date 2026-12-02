@@ -1,0 +1,9 @@
+{
+  "name": "sag",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sag/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5284330,
+  "MolecularFormula": "C28H28ClN3OS",
+  "SMILES": "CNC1CCC(CC1)N(CC2=CC(=CC=C2)C3=CC=NC=C3)C(=O)C4=C(C5=CC=CC=C5S4)Cl",
+  "InChIKey": "VFSUUTYAEQOIMW-UHFFFAOYSA-N"
+}

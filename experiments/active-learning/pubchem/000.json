@@ -1,0 +1,9 @@
+{
+  "name": "(-)-epicatechin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/%28-%29-epicatechin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 72276,
+  "MolecularFormula": "C15H14O6",
+  "SMILES": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+  "InChIKey": "PFTAWBLQPZVEMU-UKRRQHHQSA-N"
+}

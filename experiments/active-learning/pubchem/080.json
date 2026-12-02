@@ -1,0 +1,9 @@
+{
+  "name": "hydralazine hcl",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hydralazine%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9351,
+  "MolecularFormula": "C8H9ClN4",
+  "SMILES": "C1=CC=C2C(=C1)C=NN=C2NN.Cl",
+  "InChIKey": "ZUXNZUWOTSUBMN-UHFFFAOYSA-N"
+}

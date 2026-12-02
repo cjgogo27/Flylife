@@ -1,0 +1,9 @@
+{
+  "name": "niacin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/niacin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 938,
+  "MolecularFormula": "C6H5NO2",
+  "SMILES": "C1=CC(=CN=C1)C(=O)O",
+  "InChIKey": "PVNIIMVLHYAWGP-UHFFFAOYSA-N"
+}

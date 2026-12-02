@@ -1,0 +1,9 @@
+{
+  "name": "eganelisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/eganelisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 91933883,
+  "MolecularFormula": "C30H24N8O2",
+  "SMILES": "C[C@@H](C1=CC2=C(C(=CC=C2)C#CC3=CN(N=C3)C)C(=O)N1C4=CC=CC=C4)NC(=O)C5=C6N=CC=CN6N=C5N",
+  "InChIKey": "XUMALORDVCFWKV-IBGZPJMESA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ketoconazole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ketoconazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 47576,
+  "MolecularFormula": "C26H28Cl2N4O4",
+  "SMILES": "CC(=O)N1CCN(CC1)C2=CC=C(C=C2)OC[C@@H]3CO[C@@](O3)(CN4C=CN=C4)C5=C(C=C(C=C5)Cl)Cl",
+  "InChIKey": "XMAYWYJOQHXEEK-ZEQKJWHPSA-N"
+}

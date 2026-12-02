@@ -1,0 +1,9 @@
+{
+  "name": "linoleic acid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/linoleic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5280450,
+  "MolecularFormula": "C18H32O2",
+  "SMILES": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)O",
+  "InChIKey": "OYHQOLUKZRVURQ-HZJYTTRNSA-N"
+}

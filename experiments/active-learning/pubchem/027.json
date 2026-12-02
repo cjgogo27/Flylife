@@ -1,0 +1,9 @@
+{
+  "name": "bilirubin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bilirubin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5280352,
+  "MolecularFormula": "C33H36N4O6",
+  "SMILES": "CC1=C(NC(=C1CCC(=O)O)CC2=C(C(=C(N2)/C=C\\3/C(=C(C(=O)N3)C)C=C)C)CCC(=O)O)/C=C\\4/C(=C(C(=O)N4)C=C)C",
+  "InChIKey": "BPYKTIZUTYGOLE-IFADSCNNSA-N"
+}

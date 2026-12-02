@@ -1,0 +1,848 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="acel14424" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Aging Cell</journal-id><journal-id journal-id-type="iso-abbrev">Aging Cell</journal-id><journal-id journal-id-type="pmc-domain-id">2481</journal-id><journal-id journal-id-type="pmc-domain">acel</journal-id><journal-id journal-id-type="nlm-id">101130839</journal-id><journal-id journal-id-type="publisher-id">ACEL</journal-id><journal-title-group><journal-title>Aging Cell</journal-title></journal-title-group><issn pub-type="ppub">1474-9718</issn><issn pub-type="epub">1474-9726</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11984673</article-id><article-id pub-id-type="pmcid-ver">PMC11984673.1</article-id><article-id pub-id-type="pmcaid">11984673</article-id><article-id pub-id-type="pmcaiid">11984673</article-id><article-id pub-id-type="pmid">39853804</article-id><article-id pub-id-type="doi">10.1111/acel.14424</article-id><article-id pub-id-type="publisher-id">ACEL14424</article-id><article-id pub-id-type="other">ACE-24-0785.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Comprehensive evaluation of lifespan‐extending molecules in <italic toggle="no">C. elegans</italic>
+</article-title><alt-title alt-title-type="left-running-head">Phelps et al.</alt-title></title-group><contrib-group><contrib id="acel14424-cr-0001" contrib-type="author"><name name-style="western"><surname>Phelps</surname><given-names initials="GB">Grace B.</given-names></name><xref rid="acel14424-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel14424-cr-0002" contrib-type="author"><name name-style="western"><surname>Morin</surname><given-names initials="J">Jonas</given-names></name><xref rid="acel14424-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel14424-cr-0003" contrib-type="author"><name name-style="western"><surname>Pinto</surname><given-names initials="C">Carla</given-names></name><xref rid="acel14424-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel14424-cr-0004" contrib-type="author"><name name-style="western"><surname>Schoenfeldt</surname><given-names initials="L">Lucas</given-names></name><xref rid="acel14424-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel14424-cr-0005" contrib-type="author"><name name-style="western"><surname>Guilmot</surname><given-names initials="S">Sebastien</given-names></name><xref rid="acel14424-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="acel14424-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ocampo</surname><given-names initials="A">Alejandro</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3731-3647</contrib-id><xref rid="acel14424-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="acel14424-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>alejandro.ocampo@unil.ch</email></address></contrib><contrib id="acel14424-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Perez</surname><given-names initials="K">Kevin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1802-185X</contrib-id><xref rid="acel14424-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>kevin@epiterna.com</email></address></contrib></contrib-group><aff id="acel14424-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>EPITERNA</institution>
+<city>Epalinges</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="acel14424-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biomedical Sciences, Faculty of Biology and Medicine</named-content>
+<institution>University of Lausanne</institution>
+<city>Lausanne</city>
+<country country="CH">Switzerland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Alejandro Ocampo and Kevin Perez, EPITERNA, Epalinges, Switzerland.<break/>
+Email: <email>alejandro.ocampo@unil.ch</email> and <email>kevin@epiterna.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>24</day><month>1</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>4</month><year>2025</year></pub-date><volume>24</volume><issue seq="60">4</issue><issue-id pub-id-type="pmc-issue-id">486413</issue-id><issue-id pub-id-type="doi">10.1111/acel.v24.4</issue-id><elocation-id>e14424</elocation-id><history>
+<date date-type="rev-recd"><day>03</day><month>10</month><year>2024</year></date>
+<date date-type="received"><day>24</day><month>7</month><year>2024</year></date>
+<date date-type="accepted"><day>11</day><month>11</month><year>2024</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>24</day><month>01</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>11</day><month>04</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-04-11 16:25:14.540"><day>11</day><month>04</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Aging Cell</italic> published by Anatomical Society and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ACEL-24-e14424.pdf"><?pdf-name ACEL-24-e14424.pdf?><?pdf-size 6011767?><?pdf-md5 ca9b2a5336e1290cc55d9ce4d1f8a828?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:ac50/11984673/ca9b2a5336e1/ACEL-24-e14424.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ACEL-24-e14424.pdf"/><abstract><title>Abstract</title><p>The nematode <italic toggle="no">C. elegans</italic> has long served as a gold‐standard model organism in aging research, particularly since the discovery of long‐lived mutants in conserved aging pathways including <italic toggle="no">daf‐2</italic> (IGF1) and <italic toggle="no">age‐1</italic> (PI3K). Its short lifespan and small size make it highly suitable for high‐throughput experiments. While numerous molecules have been tested for their effects on <italic toggle="no">C. elegans</italic> lifespan, consensus is still lacking regarding the most effective and reproducible compounds. Confounding effects, especially those related to drug‐bacteria interactions, remain a contentious issue in the literature. In this study, we evaluated 16 of the most frequently reported lifespan‐extending molecules in <italic toggle="no">C. elegans</italic>, examining their effects on lifespan with two different diets (live and UV‐killed OP50). In addition, we assessed the compounds' impact on bacterial growth, their effects on various nematode strains, and the impact of the starting age of treatment. Our findings first confirmed robust lifespan extension by many, but not all, of the 16 tested compounds from the literature, and revealed that some of them could be combined to obtain additive effects. Additionally, we showed that some of these compounds also extend lifespan in the fly <italic toggle="no">D. melanogaster,</italic> demonstrating a conserved effect across species. Finally, by expanding our screen to a broader pool of molecules, we identified novel lifespan‐extending compounds in <italic toggle="no">C. elegans</italic>.</p></abstract><abstract abstract-type="graphical"><p>We evaluated 16 of the most frequently reported lifespan‐extending molecules in <italic toggle="no">C. elegans</italic>, examining their effects on lifespan with live and UV‐killed OP50. We assessed the compounds' impact on bacterial growth, and their effects on various nematode strains. We confirmed robust lifespan extension by many, but not all, of the 16 tested compounds, and revealed some potential for combinatorial additive effects. Lastly, by expanding our screen to a broader pool of molecules, we identified novel lifespan‐extending compounds in <italic toggle="no">C. elegans</italic>.<boxed-text position="anchor" content-type="graphic" id="acel14424-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ACEL-24-e14424-g005.jpg"><?image-name ACEL-24-e14424-g005.jpg?><?image-size 73181?><?image-md5 1c00f5236657e732b33770ab41d96ae5?><?image-image-server-status NEVER_LOAD?><?image-original-height 388?><?image-original-width 332?><?image-scaled-height 388?><?image-scaled-width 332?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/1c00f5236657/ACEL-24-e14424-g005.jpg?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="acel14424-kwd-0006">aging</kwd><kwd id="acel14424-kwd-0001"><italic toggle="no">C. elegans</italic></kwd><kwd id="acel14424-kwd-0005">diet</kwd><kwd id="acel14424-kwd-0002">drugs</kwd><kwd id="acel14424-kwd-0003">lifespan</kwd><kwd id="acel14424-kwd-0004">screening</kwd><kwd id="acel14424-kwd-0007">worms</kwd></kwd-group><counts><fig-count count="8"/><table-count count="1"/><page-count count="15"/><word-count count="9300"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.4 mode:remove_FC converted:10.04.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ACELNS14424-cit-2001">
+<string-name name-style="western">
+<surname>Phelps</surname>, <given-names>G. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morin</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pinto</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schoenfeldt</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guilmot</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ocampo</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Perez</surname>, <given-names>K.</given-names>
+</string-name> (<year>2025</year>). <article-title>Comprehensive evaluation of lifespan‐extending molecules in <italic toggle="no">C. elegans</italic>
+</article-title>. <source>Aging Cell</source>, <volume>24</volume>, <elocation-id>e14424</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.14424</pub-id>
+<pub-id pub-id-type="pmcid">PMC11984673</pub-id><pub-id pub-id-type="pmid">39853804</pub-id></mixed-citation>
+</p></notes></front><body id="acel14424-body-0001"><def-list list-content="abbreviations" id="acel14424-dl-0001"><title>Abbreviations</title><def-item><term id="acel14424-li-0001">ACE</term><def id="acel14424-li-0002"><p>angiotensin‐converting enzyme</p></def></def-item><def-item><term id="acel14424-li-0003">CCCP</term><def id="acel14424-li-0004"><p>carbonyl cyanide m‐chlorophenyl hydrazone</p></def></def-item><def-item><term id="acel14424-li-0005">CITP</term><def id="acel14424-li-0006"><p>
+<italic toggle="yes">C. elegans</italic> intervention testing program</p></def></def-item><def-item><term id="acel14424-li-0007">Cox‐PH</term><def id="acel14424-li-0008"><p>Cox proportional hazards</p></def></def-item><def-item><term id="acel14424-li-0009">FDR</term><def id="acel14424-li-0010"><p>false‐discovery rate</p></def></def-item><def-item><term id="acel14424-li-0011">FUdR</term><def id="acel14424-li-0012"><p>5‐Fluoro‐2 deoxyuridine</p></def></def-item><def-item><term id="acel14424-li-0013">IGF1</term><def id="acel14424-li-0014"><p>insulin‐like growth factor 1</p></def></def-item><def-item><term id="acel14424-li-0015">ITP</term><def id="acel14424-li-0016"><p>intervention testing program</p></def></def-item><def-item><term id="acel14424-li-0017">mTOR</term><def id="acel14424-li-0018"><p>mammalian target of rapamycin</p></def></def-item><def-item><term id="acel14424-li-0019">NDGA</term><def id="acel14424-li-0020"><p>Nordihydroguaiaretic acid</p></def></def-item><def-item><term id="acel14424-li-0021">NGM</term><def id="acel14424-li-0022"><p>nematode growth medium</p></def></def-item><def-item><term id="acel14424-li-0023">PI3K</term><def id="acel14424-li-0024"><p>Phosphoinositide 3‐kinase inhibitor</p></def></def-item><def-item><term id="acel14424-li-0025">UV</term><def id="acel14424-li-0026"><p>ultraviolet</p></def></def-item></def-list><sec id="acel14424-sec-0001"><label>1</label><title>INTRODUCTION</title><p>The incidence of age‐related diseases has dramatically risen due to an increasingly aging population, posing a significant burden on society and health care systems. It is therefore essential to identify therapeutic strategies that can prevent the functional decline associated with aging, the occurrence of age‐related diseases and delay mortality in the elderly. The nematode <italic toggle="yes">C. elegans</italic> has a long history of being a gold standard model organism for aging research, notably with the identification of long‐lived mutants in conserved aging pathways including <italic toggle="yes">daf‐2</italic> (Kenyon et al., <xref rid="acel14424-bib-0017" ref-type="bibr">1993</xref>) (IGF1) and <italic toggle="yes">age‐1</italic> (Friedman &amp; Johnson, <xref rid="acel14424-bib-0012" ref-type="bibr">1988</xref>) (PI3K). Its short lifespan and small size make it amenable for large‐scale experiments. Although many compounds have been tested for their effect on <italic toggle="yes">C. elegans</italic> lifespan, there is still a lack of consensus on which ones are the best and most reproducible (Bass et al., <xref rid="acel14424-bib-0004" ref-type="bibr">2007</xref>; Wood et al., <xref rid="acel14424-bib-0034" ref-type="bibr">2004</xref>). Confounding effects are also largely debated in the literature, notably concerning the interaction between the compound and the bacteria that are being fed to the worms (Beydoun et al., <xref rid="acel14424-bib-0007" ref-type="bibr">2021</xref>; Cabreiro et al., <xref rid="acel14424-bib-0009" ref-type="bibr">2013</xref>). Recent efforts like the <italic toggle="yes">C. elegans</italic> intervention testing program (CITP) (Lucanic et al., <xref rid="acel14424-bib-0023" ref-type="bibr">2017</xref>), counterpart of the mouse intervention testing program (ITP) (Strong et al., <xref rid="acel14424-bib-0028" ref-type="bibr">2022</xref>), have attempted to standardize testing of lifespan‐extending compounds in <italic toggle="yes">C. elegans</italic>, but so far with a relatively low number of compounds tested. Other approaches like the WormBot (Lee et al., <xref rid="acel14424-bib-0019" ref-type="bibr">2023</xref>) may facilitate higher throughput experiments in worms.</p><p>In this work, we surveyed 16 of the most extensively reported lifespan‐extending compounds in <italic toggle="yes">C. elegans</italic>. We tested their effect on lifespan using two different types of food (live and UV‐killed <italic toggle="yes">E. coli</italic> OP50). Moreover, we assessed the effect of the compounds on the bacteria itself, as well as their effect on the lifespan of different nematode strains, and at multiple ages. In addition, we identified several new combinations of compounds with an additive effect on lifespan. Importantly, we also showed that some of these compounds extend lifespan in <italic toggle="yes">D. melanogaster</italic>, demonstrating a conserved effect across species. Lastly, we opened our screen to a larger pool of compounds and identified novel lifespan‐extending molecules in <italic toggle="yes">C. elegans</italic>.</p></sec><sec sec-type="results" id="acel14424-sec-0002"><label>2</label><title>RESULTS</title><sec id="acel14424-sec-0003"><label>2.1</label><title>Effect on lifespan of 16 of the most frequently reported lifespan‐extending compounds in <italic toggle="no">C. elegans</italic> fed live <styled-content style="fixed-case" toggle="no">OP50</styled-content>
+</title><p>We first sought to validate multiple lifespan‐extending compounds reported in the literature. For this, we surveyed DrugAge (Barardo et al., <xref rid="acel14424-bib-0003" ref-type="bibr">2017</xref>), a database for lifespan extension data in different model organisms, and further performed a manual search for experiments performed at 20°C in solid media. This yielded an extensive list of putative lifespan‐extending compounds in the <italic toggle="yes">C. elegans</italic> strain N2. We specifically focused on a panel of 16 compounds: aspirin (Wan et al., <xref rid="acel14424-bib-0032" ref-type="bibr">2013</xref>), the angiotensin‐converting enzyme (ACE) inhibitor captopril (Kumar et al., <xref rid="acel14424-bib-0018" ref-type="bibr">2016</xref>), carbonyl cyanide m‐chlorophenyl hydrazone (CCCP) (Lemire et al., <xref rid="acel14424-bib-0020" ref-type="bibr">2009</xref>), the dual mammalian target of rapamycin (mTOR)/ Phosphoinositide 3‐kinase inhibitor (<italic toggle="yes">PI3K</italic>) inhibitor GSK2126458, the PI3K inhibitor LY‐294002 (Calvert et al., <xref rid="acel14424-bib-0010" ref-type="bibr">2016</xref>), metformin (Cabreiro et al., <xref rid="acel14424-bib-0009" ref-type="bibr">2013</xref>), the antibiotics doxycycline (Bonuccelli et al., <xref rid="acel14424-bib-0008" ref-type="bibr">2023</xref>), minocycline (Solis et al., <xref rid="acel14424-bib-0026" ref-type="bibr">2018</xref>), and rifampicin (Golegaonkar et al., <xref rid="acel14424-bib-0014" ref-type="bibr">2015</xref>), nordihydroguaiaretic acid (NDGA) (Banse et al., <xref rid="acel14424-bib-0002" ref-type="bibr">2024</xref>), the mTOR inhibitor rapamycin (Robida‐Stubbs et al., <xref rid="acel14424-bib-0024" ref-type="bibr">2012</xref>), the statin simvastatin (Jahn et al., <xref rid="acel14424-bib-0016" ref-type="bibr">2020</xref>), and the natural compounds glycine (Liu et al., <xref rid="acel14424-bib-0022" ref-type="bibr">2019</xref>), caffeine (Sutphin et al., <xref rid="acel14424-bib-0030" ref-type="bibr">2012</xref>), resveratrol (Chen et al., <xref rid="acel14424-bib-0011" ref-type="bibr">2013</xref>) and urolithin A (Ryu et al., <xref rid="acel14424-bib-0025" ref-type="bibr">2016</xref>).</p><p>Since most of the compounds that we tested were dissolved in DMSO, we first tested the impact of DMSO concentration on <italic toggle="yes">C. elegans</italic> N2 lifespan with a live <italic toggle="yes">E. coli</italic> OP50 diet. Notably, increasing concentrations of DMSO up to 0.5% led to a slight, but significant, change in control median lifespan (15.2 vs. 15.8 days for H<sub>2</sub>O vs. 0.5% DMSO vehicle; Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S1A,B</xref>), as previously reported (Wang et al., <xref rid="acel14424-bib-0033" ref-type="bibr">2010</xref>). DMSO concentrations from 1% to 2% more dramatically extended N2 lifespan (median &gt;20 days) and was toxic at ≥5% DMSO (Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S1A,B</xref>). Subsequently, all lifespan experiments were carried out with up to 0.5% DMSO vehicle in both treated and control groups. We tested each compound for its ability to extend N2 survival when supplemented in the agar starting at the L4 stage under standard growth conditions with a live <italic toggle="yes">E. coli</italic> OP50 diet. Importantly, resveratrol (1 mM; ΔMed = 85%), rifampicin (50 μM; ΔMed = 59%), captopril (10 mM; ΔMed = 48%), metformin (50 mM; ΔMed = 40%), GSK2126458 (10 μM; ΔMed = 36%), urolithin A (50 μM; ΔMed = 35%), LY‐294002 (50 μM; ΔMed = 30%), CCCP (10 μM; ΔMed = 29%), minocycline (100 μM; ΔMed = 29%), doxycycline (10 μM; ΔMed = 25%), and caffeine (5 mM; ΔMed = 24%) significantly extended N2 lifespan at concentrations previously reported in the literature, further validating previous findings (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1a</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14424-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Effect on lifespan of 16 drugs in <italic toggle="yes">C. elegans</italic>, fed live OP50. (a) Survival curves for N2 treated with “Drug [Concentration]”, fed live OP50 at 20°C. P: <italic toggle="yes">p</italic>‐value in the logrank test. M: Median lifespan extension. N: Sample size of the treated group. “*”: <italic toggle="yes">p</italic> &lt; 0.05. Treated group in green, control group in black. Time in days from hatching. Representative result. (b) Dose response for each drug. Median lifespan increase (<italic toggle="yes">p</italic> &lt; 0.05) in <italic toggle="yes">y</italic>‐axis, log of concentration in <italic toggle="yes">x</italic>‐axis in μM. Each dot represents a drug‐concentration pair. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ACEL-24-e14424-g008.jpg"><?image-name ACEL-24-e14424-g008.jpg?><?image-size 98425?><?image-md5 04b23748044050d58d85701399bef137?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 650?><?image-original-width 1064?><?image-scaled-height 433?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/04b237480440/ACEL-24-e14424-g008.jpg?><?thumb-name ACEL-24-e14424-g008.gif?><?thumb-size 4006?><?thumb-md5 588a91e8e3de08862727d32a48507ff6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 130?><?thumb-cloudpmc-urn urn:cdn:blobs/ac50/11984673/588a91e8e3de/ACEL-24-e14424-g008.gif?></graphic></fig><p>We further tested several of these compounds at multiple concentrations to determine if there was a dose–response effect. Indeed, caffeine and captopril did not extend lifespan at lower concentrations (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1b</xref>) and minocycline had a reduced effect at higher concentrations (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1b</xref>). On the other hand, doxycycline extended lifespan at relatively low concentrations, up to and including 50 μM (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1b</xref>). GSK2126458 best extended N2 lifespan when tested at 10 μM, still retained a positive effect when tested at 50 μM, and was no longer able to extend lifespan at 200 μM (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1b</xref>). Resveratrol extended lifespan at high concentrations (≥500 μM) up to 2 mM, and rifampicin extended lifespan at all tested concentrations (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1b</xref>). Surprisingly, 5/16 compounds in our literature‐curated panel did not extend lifespan in our system. Namely, neither aspirin (500 μM), glycine (500 μM), NDGA (100 μM), rapamycin (100 μM), nor simvastatin (10 μM) significantly impacted N2 survival (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1a</xref>). Moreover, testing several of these compounds at multiple concentrations did not yield any positive results (Figure <xref rid="acel14424-fig-0001" ref-type="fig">1b</xref>). Overall, these data further support resveratrol, rifampicin, urolithin A, captopril, caffeine, metformin, CCCP, minocycline, doxycycline, GSK2126458, and LY‐294002 as lifespan‐extending compounds in <italic toggle="yes">C. elegans</italic>. Conversely, our data suggest that aspirin, glycine, NDGA, rapamycin, and simvastatin do not extend the lifespan of <italic toggle="yes">C. elegans</italic> fed live OP50.</p></sec><sec id="acel14424-sec-0004"><label>2.2</label><title>Resveratrol, caffeine, metformin, doxycycline, <styled-content style="fixed-case" toggle="no">GSK2126458</styled-content>, and <styled-content style="fixed-case" toggle="no">LY</styled-content>‐294002 extend <italic toggle="no">C. elegans</italic> lifespan fed a <styled-content style="fixed-case" toggle="no">UV</styled-content>‐killed <styled-content style="fixed-case" toggle="no">OP50</styled-content> diet</title><p>Previous studies have found that the standard <italic toggle="yes">C. elegans</italic> diet, live <italic toggle="yes">E. coli</italic> strain OP50, could have a deleterious effect on lifespan due to the pathogenicity of the bacteria, potentially by causing pharyngeal swelling (Zhao et al., <xref rid="acel14424-bib-0036" ref-type="bibr">2017</xref>). Additionally, it has been reported that some compounds may interact with live bacteria, which could be responsible for their effect on lifespan (Cabreiro et al., <xref rid="acel14424-bib-0009" ref-type="bibr">2013</xref>). To avoid these confounding effects, we decided to additionally perform lifespan experiments on N2 fed UV‐killed OP50. First, we determined the impact of UV‐killed OP50 on N2 lifespan. As previously observed (Gems &amp; Riddle, <xref rid="acel14424-bib-0013" ref-type="bibr">2000</xref>), <italic toggle="yes">C. elegans</italic> on a UV‐killed OP50 diet lived significantly longer than those on a live OP50 diet (ΔMed = 42%–48%), supporting the argument that live OP50 is pathogenic to <italic toggle="yes">C. elegans</italic> (Figure <xref rid="acel14424-fig-0002" ref-type="fig">2a</xref>; Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S1A,B</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14424-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Resveratrol, caffeine, metformin, doxycycline, GSK2126458, and LY‐294002 still extend <italic toggle="yes">C. elegans</italic> lifespan, fed a UV‐killed OP50 diet. (a) Effect of UV‐killed OP50 on wild‐type N2 lifespan at 20°C, with exposure to 0.1% or 0.5% DMSO vehicle. (b) Survival curves for N2 treated with “Drug [Concentration]”, fed UV‐killed OP50. P: <italic toggle="yes">p</italic>‐value in the logrank test. M: Median lifespan extension. N: Sample size of the treated group. “*”: <italic toggle="yes">p</italic> &lt; 0.05. Treated group in green, control group in black. Time in days from hatching. Representative result. (<bold>c</bold>) Summary of the effect of 16 drugs in live and UV‐killed OP50 on N2 median lifespan, at the best concentration tested. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05). “*”: <italic toggle="yes">p</italic> &lt; 0.05 for the interaction term in the survival model “lifespan ~ drug + diet + drug:Diet” (d) Dose response for each drug. Median lifespan increase (<italic toggle="yes">p</italic> &lt; 0.05) in <italic toggle="yes">y</italic>‐axis, log of concentration in <italic toggle="yes">x</italic>‐axis in μM. Each dot represents a drug‐concentration pair. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ACEL-24-e14424-g006.jpg"><?image-name ACEL-24-e14424-g006.jpg?><?image-size 127233?><?image-md5 3f4123b618251b3913e549b9af835066?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 883?><?image-original-width 1064?><?image-scaled-height 588?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/3f4123b61825/ACEL-24-e14424-g006.jpg?><?thumb-name ACEL-24-e14424-g006.gif?><?thumb-size 3833?><?thumb-md5 40981bb4ae39ace95d1a0f9cb34478a6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 83?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/ac50/11984673/40981bb4ae39/ACEL-24-e14424-g006.gif?></graphic></fig><p>Here again, we first tested the impact of DMSO concentration on N2 lifespan fed with UV‐killed OP50. Notably, we found that the percentage of DMSO in the agar impacted <italic toggle="yes">C. elegans</italic> lifespan. Namely, DMSO concentrations up to 2% increasingly extended N2 lifespan and was toxic at ≥5% DMSO (Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S1A,B</xref>). For this reason, we sought to keep the concentration to ≤0.2% and only up to 0.5% in necessary cases. Next, we tested our literature‐curated panel of 16 compounds at multiple concentrations in <italic toggle="yes">C. elegans</italic> fed UV‐killed OP50 (Figure <xref rid="acel14424-fig-0002" ref-type="fig">2b–d</xref>). Of the 11 compounds that extended survival with live OP50, 6 compounds still reproducibly extended lifespan when fed UV‐killed OP50, including resveratrol (1 mM; ΔMed = 20%), metformin (50 mM; ΔMed = 25%), GSK2126458 (10 μM; ΔMed = 83%), LY‐294002 (50 μM; ΔMed = 28%), doxycycline (10 μM; ΔMed = 35%), and caffeine (5 mM; ΔMed = 21%). Interestingly, resveratrol and metformin extended lifespan to a lesser effect when fed UV‐killed OP50 than live OP50. Conversely, GSK2126458, and to a lesser extent doxycycline, had a greater impact on median lifespan when fed UV‐killed OP50. Overall, these six compounds were able to extend <italic toggle="yes">C. elegans</italic> lifespan with both live and UV‐killed OP50. Separately, of the 5 compounds that did not extend N2 lifespan when fed live OP50, 3 of them continued to fail to extend lifespan when tested at ≥4 concentrations (aspirin, glycine, and rapamycin) when fed UV‐killed OP50 (Figure <xref rid="acel14424-fig-0002" ref-type="fig">2d</xref>). Conversely, the other two compounds NDGA and simvastatin extended lifespan with UV‐killed OP50 at one concentration at least (Figure <xref rid="acel14424-fig-0002" ref-type="fig">2d</xref>), suggesting that their effect may only be seen in that context. We further tested in an interaction model whether some of the drugs extend lifespan depending on the bacteria being fed to the worm (live or UV‐killed OP50). In this model, for 10 of the 13 compounds that had a positive effect when fed either live or UV‐killed food, the effect was dependent on the bacteria being fed to the worms (<italic toggle="yes">p</italic> &lt; 0.05 for the interaction term) (Figure <xref rid="acel14424-fig-0002" ref-type="fig">2c</xref>). Altogether, these results demonstrate that a live or UV‐killed OP50 diet can impact the potential lifespan‐extending effect of a compound in <italic toggle="yes">C. elegans</italic>.</p></sec><sec id="acel14424-sec-0005"><label>2.3</label><title>Direct effect of the compounds on <styled-content style="fixed-case" toggle="no">OP50</styled-content> viability</title><p>Of the 5 compounds that extended lifespan with live OP50 but not with UV‐killed OP50, 3 of them (rifampicin, minocycline, and CCCP) are known to decrease live <italic toggle="yes">E. coli</italic> viability. Given our finding that UV‐killed OP50 increases N2 survival, likely due, at least in part, to pathogenicity of live <italic toggle="yes">E. coli</italic>, this raises the possibility that these three compounds increased lifespan when fed live OP50 by directly killing the bacteria rather than influencing the worms itself. To confirm this hypothesis, we sought to directly assess the effect of positive hits from the live OP50 screen on the bacteria alone. To accomplish this, we incubated each compound with seven 1:10 serial dilutions of live OP50 in a 96‐well plate containing LB media overnight at 37°C and observed OP50 growth the next morning.</p><p>Out of the 11 compounds that extended lifespan with live OP50 diet, 7 directly negatively affected OP50. We first confirmed that rifampicin, minocycline, and CCCP did indeed decrease live OP50 viability, however to different degrees—minocycline completely killed OP50 regardless of concentration, rifampicin only after the first 1:10 dilution, and CCCP only decreased OP50 thickness at each dilution, instead of completely killing it (Table <xref rid="acel14424-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S2</xref>). Notably, doxycycline entirely killed OP50 regardless of OP50 concentration, similarly to minocycline, which is unsurprising given the fact that they are known antibiotics. More surprisingly, we found that captopril, metformin, and to a lesser extent caffeine, also decreased OP50 viability (Table <xref rid="acel14424-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S2</xref>).</p><table-wrap position="float" id="acel14424-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Direct effect of the drug on OP50 viability. Direct effect of the drug‐concentration tested on the OP50 alone. Summary of the effect of 16 drugs in live and UV‐killed OP50 on N2 median lifespan at 20°C. The impact of the drug on OP50 was determined by the percentage of wells with viable OP50 at the multiple OP50 dilutions tested (7 1:10 serial dilutions starting from 0.3 mg/mL OP50) and the quality of the OP50 pellets. Quality of OP50 pellets was determined by visual assessment (Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S2</xref>).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" style="border-right:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Drug</th><th align="left" style="border-right:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Conc. (μM)</th><th align="left" style="border-right:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Δmedian lifespan with live OP50</th><th align="left" style="border-right:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Δmedian lifespan with UV‐killed OP50</th><th align="left" style="border-right:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Drug negatively affects OP50?</th><th align="left" style="border-right:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">% Wells with OP50</th><th align="left" style="border-right:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Overall quality of OP50 pellet</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Resveratrol</td><td align="left" valign="top" rowspan="1" colspan="1">1000</td><td align="left" valign="top" rowspan="1" colspan="1">82%</td><td align="left" valign="top" rowspan="1" colspan="1">20%</td><td align="left" valign="top" rowspan="1" colspan="1">No</td><td align="left" valign="top" rowspan="1" colspan="1">100%</td><td align="left" valign="top" rowspan="1" colspan="1">Normal</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Rifampicin</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">69%</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td><td align="left" valign="top" rowspan="1" colspan="1">14%</td><td align="left" valign="top" rowspan="1" colspan="1">Small</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Urolithin A</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1">56%</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">No</td><td align="left" valign="top" rowspan="1" colspan="1">100%</td><td align="left" valign="top" rowspan="1" colspan="1">Normal</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Captopril</td><td align="left" valign="top" rowspan="1" colspan="1">10000</td><td align="left" valign="top" rowspan="1" colspan="1">53%</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td><td align="left" valign="top" rowspan="1" colspan="1">14%</td><td align="left" valign="top" rowspan="1" colspan="1">Sparse</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CCCP</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">45%</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td><td align="left" valign="top" rowspan="1" colspan="1">100%</td><td align="left" valign="top" rowspan="1" colspan="1">Sparse</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Caffeine</td><td align="left" valign="top" rowspan="1" colspan="1">5000</td><td align="left" valign="top" rowspan="1" colspan="1">44%</td><td align="left" valign="top" rowspan="1" colspan="1">21%</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td><td align="left" valign="top" rowspan="1" colspan="1">100%</td><td align="left" valign="top" rowspan="1" colspan="1">Sparse</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Metformin</td><td align="left" valign="top" rowspan="1" colspan="1">50000</td><td align="left" valign="top" rowspan="1" colspan="1">37%</td><td align="left" valign="top" rowspan="1" colspan="1">25%</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td><td align="left" valign="top" rowspan="1" colspan="1">29%</td><td align="left" valign="top" rowspan="1" colspan="1">Sparse</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Minocycline</td><td align="left" valign="top" rowspan="1" colspan="1">25</td><td align="left" valign="top" rowspan="1" colspan="1">37%</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">LY‐294002</td><td align="left" valign="top" rowspan="1" colspan="1">50</td><td align="left" valign="top" rowspan="1" colspan="1">24%</td><td align="left" valign="top" rowspan="1" colspan="1">28%</td><td align="left" valign="top" rowspan="1" colspan="1">No</td><td align="left" valign="top" rowspan="1" colspan="1">100%</td><td align="left" valign="top" rowspan="1" colspan="1">Normal</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Doxycycline</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">23%</td><td align="left" valign="top" rowspan="1" colspan="1">35%</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Simvastatin</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">0%</td><td align="left" valign="top" rowspan="1" colspan="1">26%</td><td align="left" valign="top" rowspan="1" colspan="1">No</td><td align="left" valign="top" rowspan="1" colspan="1">100%</td><td align="left" valign="top" rowspan="1" colspan="1">Normal</td></tr></tbody></table></table-wrap><p>Importantly, resveratrol, urolithin A and LY‐294002 did not affect the OP50, suggesting that their lifespan‐extending effect cannot be attributed to decreasing bacteria viability. Additionally, resveratrol and LY‐294002 also extended lifespan of worms fed with UV‐killed OP50. On the other hand, rifampicin, captopril, CCCP, minocycline extended lifespan of <italic toggle="yes">C. elegans</italic> only when fed live OP50, and directly reduced OP50 viability, suggesting that their lifespan‐extending effect may be due to a negative impact of the compound on OP50. Caffeine, metformin, and doxycycline affected <italic toggle="yes">E. coli</italic> viability, but also extended lifespan when fed UV‐killed OP50, therefore their positive effect on lifespan cannot be explained by their effect on the bacteria alone. Taken together, these results demonstrate that the effect of compounds on lifespan when fed live <italic toggle="yes">E. coli</italic> cannot be entirely explained by their effect on the bacteria.</p></sec><sec id="acel14424-sec-0006"><label>2.4</label><title>Combination studies identify beneficial drug pairs</title><p>After confirming which of the 16 compounds robustly extended <italic toggle="yes">C. elegans</italic> lifespan, we next sought to determine if additive effects could be observed by combining some of the positive hits from our initial screen. Indeed, combinatorial interventions hold the potential to increase effect sizes, by targeting multiple aging pathways at the same time. More precisely, we tested pairwise combinations of four of our best hits, namely doxycycline (10 μM), LY‐294002 (50 μM), GSK2126458 (10 μM), and resveratrol (1 mM); both with live and UV‐killed OP50 diets. We found that many combinations did not yield any significant increase in lifespan extension, compared to the single compounds alone (13 out of 16 combinations, Figure <xref rid="acel14424-fig-0003" ref-type="fig">3a,b</xref>). Surprisingly, some combinations even canceled the positive effect of the single compounds alone. Combinations of resveratrol with GSK2126458 or LY‐294002 were largely inferior to resveratrol alone when fed live OP50. With a UV‐killed diet, the combination of resveratrol with GSK2126458 was inferior to both resveratrol and GSK2126458 alone, even reaching slight toxicity. On the other hand, combination of GSK2126458 with doxycycline or LY‐294002 dramatically increased the effect of each single drug alone with a live OP50 diet (<italic toggle="yes">p</italic> &lt; 0.001 or <italic toggle="yes">p</italic> = 0.01, respectively, for the combination compared to best single compound). With a UV‐killed diet, combining doxycycline and resveratrol also had an increased effect compared to single drugs alone (<italic toggle="yes">p</italic> = 0.0413, for the combination compared to best single compound, Figure <xref rid="acel14424-fig-0003" ref-type="fig">3a,b</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14424-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Combination studies identify beneficial drug pairs. (a) Survival curves for pairwise combinations of drugs tested on N2 lifespan at 20°C when fed live OP50. Control in black, single drugs in blue, gray, purple, pairwise combination in light green. “*”: <italic toggle="yes">p</italic> &lt; 0.05 for comparison of combination survival to all the single‐drug results. (b) Summary effect of the single drugs and combinations on N2 lifespan from the survival curves. Median extension of the single compounds for comparison to the GSK2126458 combinations is a representative result. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05). “*” indicates combination result is significant compared to each single drug alone.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ACEL-24-e14424-g003.jpg"><?image-name ACEL-24-e14424-g003.jpg?><?image-size 140319?><?image-md5 26601b115605dbe42c591cdb21270a09?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 825?><?image-original-width 1064?><?image-scaled-height 550?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/26601b115605/ACEL-24-e14424-g003.jpg?><?thumb-name ACEL-24-e14424-g003.gif?><?thumb-size 3788?><?thumb-md5 a707fa44f62200375edad6d805ecf9f6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 103?><?thumb-cloudpmc-urn urn:cdn:blobs/ac50/11984673/a707fa44f622/ACEL-24-e14424-g003.gif?></graphic></fig><p>Next, we tested pairwise combinations of two other drug triplets: minocycline (100 μM), caffeine (5 mM), and rifampicin (50 μM), with a live OP50 diet; and LY‐294002 (50 μM), caffeine (5 mM), and metformin (50 mM), with a UV‐killed OP50 diet. 5 out of 6 combinations did not yield any significant beneficial effect, compared to single molecules alone. However, the combination of rifampicin and caffeine had an additive impact on median lifespan (<italic toggle="yes">p</italic> &lt; 0.001, for the combination compared to best single compound, Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S3A,B</xref>). Lastly, we performed a 3 × 3 dose escalation study for the combination of doxycycline and resveratrol in UV‐killed conditions (Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S3C</xref>). Interestingly, 3 doses (2 mM + 5 μM, 0.5 mM + 10 μM, 2 mM + 20 μM) seem to reach comparable or greater effectiveness than the original selected dose (1 mM + 10 μM). Additionally, one dose (0.5 mM + 20 μM) did not yield to any positive effect. Taken altogether, these results demonstrate a relatively low hit rate for combination experiments, but suggest a possible benefit in the combination of GSK2126458 with LY‐294002 or doxycycline and argue against combinations of resveratrol with LY‐294002 or GSK2126458.</p></sec><sec id="acel14424-sec-0007"><label>2.5</label><title>Impact of resveratrol and <styled-content style="fixed-case" toggle="no">LY</styled-content>‐294002 on lifespan of other Caenorhabditis species, strains and mutants</title><p>As the effect of molecules in <italic toggle="yes">C. elegans</italic> has been reported to be strain‐dependent (Lucanic et al., <xref rid="acel14424-bib-0023" ref-type="bibr">2017</xref>), we sought to test the effect of two of our best compounds in multiple nematode species and strains. For this reason, we tested the effect of LY‐294002 and resveratrol in <italic toggle="yes">C. elegans</italic> (N2, JU775), as well as <italic toggle="yes">C. tropicalis</italic> (JU1373), and <italic toggle="yes">C. briggsae</italic> (AF16) with both live and UV‐killed OP50 diets. Interestingly, LY‐294002 (50 μM) significantly extended JU775 lifespan when fed live OP50 (ΔMed = 29%) and UV‐killed OP50 (ΔMed = 21%). Resveratrol (1 mM) extended JU775 lifespan with live OP50 (ΔMed = 84%) but did not impact lifespan when fed UV‐killed OP50 (Figure <xref rid="acel14424-fig-0004" ref-type="fig">4a,b</xref>). We found that LY‐294002 (50 μM) and resveratrol (1 mM) did not impact JU1373 when fed live OP50 (Figure <xref rid="acel14424-fig-0004" ref-type="fig">4a,b</xref>), but both compounds significantly increased JU1373 median lifespan when fed UV‐killed OP50 (ΔMed = 45% or 65%, respectively; Figure <xref rid="acel14424-fig-0004" ref-type="fig">4a,b</xref>). Interestingly, we found that AF16 did not tolerate the UV‐killed OP50 diet, and largely fled the wells containing this diet (data not shown). Additionally, both LY‐294002 (50 μM) and resveratrol (1 mM) significantly extended AF16 lifespan (ΔMed = 13% or 51%, respectively; Figure <xref rid="acel14424-fig-0004" ref-type="fig">4a,b</xref>). Overall, the lifespan‐extending effect of resveratrol, and more strongly LY‐294002, was conserved across most of the conditions tested in these different strains and diets.</p><fig position="float" fig-type="FIGURE" id="acel14424-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Impact of resveratrol and LY‐294002 on lifespan of other Caenorhabditis nematodes. (a) Survival curves for <italic toggle="yes">C. elegans</italic> (N2 or JU775), <italic toggle="yes">C. tropicalis</italic> (JU1373), and <italic toggle="yes">C. briggsae</italic> (AF16) treated with LY‐294002 (50 μM) or resveratrol (1000 μM), fed either live or UV‐killed OP50 at 20°C. P: <italic toggle="yes">p</italic>‐value in the logrank test. M: Median lifespan extension. N: Sample size of the treated group. “*”: <italic toggle="yes">p</italic> &lt; 0.05. Treated group in green, control group in black. Time in days from hatching. (b) Summary effect of LY‐294002 (50 μM) or resveratrol (1000 μM) on Caenorhabditis change in median survival relative to vehicle control. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05). (c) Survival curves for <italic toggle="yes">C. elegans daf‐2</italic> (<italic toggle="yes">e1370</italic>) and <italic toggle="yes">age‐1</italic> (<italic toggle="yes">hx546</italic>) mutants compared to N2 (left). Survival curves for <italic toggle="yes">C. elegans daf‐2</italic> and <italic toggle="yes">age‐1</italic> mutants, treated with LY‐294002 compared to vehicle controls.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ACEL-24-e14424-g004.jpg"><?image-name ACEL-24-e14424-g004.jpg?><?image-size 83781?><?image-md5 58e86783697178b80ac901a5f2b35f6e?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 498?><?image-original-width 1064?><?image-scaled-height 332?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/58e867836971/ACEL-24-e14424-g004.jpg?><?thumb-name ACEL-24-e14424-g004.gif?><?thumb-size 5186?><?thumb-md5 8f27f4991866635bffe6abc2f0b5aebc?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 170?><?thumb-cloudpmc-urn urn:cdn:blobs/ac50/11984673/8f27f4991866/ACEL-24-e14424-g004.gif?></graphic></fig><p>Since LY‐294002 is known to target the PI3K pathway, we next tested whether its lifespan‐extending effect would be abrogated in an <italic toggle="yes">age‐1</italic> (<italic toggle="yes">hx546</italic>) (PI3K) or <italic toggle="yes">daf‐2</italic> (<italic toggle="yes">e1370</italic>) (IGF1) mutant background, reinforcing its mechanism of action (MoA) in <italic toggle="yes">C. elegans</italic>. As expected, <italic toggle="yes">daf‐2</italic> extended lifespan by 236% when fed live OP50 and 152% when fed UV‐killed OP50, while <italic toggle="yes">age‐1</italic> also extended lifespan by only 5% when fed live food and 30% when fed UV‐killed food, compared to N2 controls. However, LY‐294002, which extends N2 lifespan, did not extend <italic toggle="yes">age‐1 or daf‐2</italic> lifespan compared to vehicle controls, except for <italic toggle="yes">age‐1</italic> with a live OP50 diet, suggesting that LY‐294002 may indeed also act through the PI3K or IGF1 pathway in worms (Figure <xref rid="acel14424-fig-0004" ref-type="fig">4c</xref>).</p></sec><sec id="acel14424-sec-0008"><label>2.6</label><title>Doxycycline, caffeine, and <styled-content style="fixed-case" toggle="no">GSK2126458</styled-content> extend lifespan when administered at day 1 of adulthood</title><p>When evaluating the effect of a compounds on the lifespan of organisms, the starting time of treatment is critical. While some compounds in the literature have been shown to be able to extend lifespan only when given during development, others are able to retain their effect even when given at a later stage in life (Aiello et al., <xref rid="acel14424-bib-0001" ref-type="bibr">2022</xref>; Bennett et al., <xref rid="acel14424-bib-0006" ref-type="bibr">2023</xref>). In this study, we exposed worms to the compounds for their entire adult lifespan starting at the late L4 stage, the final larval stage. The reason for this protocol is that this also coincides with the strict timing of FUdR, a chemical that suppresses progeny formation, which is used in most lifespan experiments. Thus, we wondered if by delaying compound treatment by just 1 day, allowing worms to fully reach adulthood, we would see a difference in the effect of the compounds on lifespan. Thus, we transferred day 1 adult N2 <italic toggle="yes">C. elegans</italic> to experimental plates containing a subset of our best positive compounds, fed a diet of live or UV‐killed OP50.</p><p>Notably, we found that doxycycline extended <italic toggle="yes">C. elegans</italic> lifespan when administered at L4 and day 1 adult stages, regardless of diet and concentration tested (Figure <xref rid="acel14424-fig-0005" ref-type="fig">5a–d</xref>, Table <xref rid="acel14424-supitem-0002" ref-type="supplementary-material">S1</xref>). Moreover, caffeine (5 mM), metformin (50 mM), resveratrol (800 μM), rifampicin (50 μM), and urolithin A (50 μM), still significantly extended N2 survival when administered at day 1 of adulthood and fed live OP50, however median extension was less than what we typically observed when administered at L4 (Figure <xref rid="acel14424-fig-0005" ref-type="fig">5a,b</xref>, Table <xref rid="acel14424-supitem-0002" ref-type="supplementary-material">S1</xref>). Interestingly, LY‐294002 (50 μM) and GSK2126458 (10 μM), did not extend N2 lifespan when administered at day 1 and fed live OP50 (Figure <xref rid="acel14424-fig-0005" ref-type="fig">5a,b</xref>). When fed UV‐killed OP50, caffeine (5 mM) and simvastatin (10 μM) still extended lifespan when administered at day 1 of adulthood, with only a slight decrease in median extension compared to L4 (Figure <xref rid="acel14424-fig-0005" ref-type="fig">5c,d</xref>). Metformin was no longer able to extend lifespan when fed UV‐killed OP50 at day 1 (Figure <xref rid="acel14424-fig-0005" ref-type="fig">5c,d</xref>). Importantly, GSK2126458 (10 μM) greatly extended lifespan when administered at day 1 of adulthood when fed UV‐killed OP50 (ΔMed = 68%), comparable to its effect at the L4 stage, while LY‐294002 (50 μM) was also not able to extend lifespan at this stage (Figure <xref rid="acel14424-fig-0005" ref-type="fig">5c,d</xref>). Overall, most of the compounds evaluated extend lifespan when administered at day 1 of adulthood, although sometimes at lower potency when tested at the same concentration as the L4 experiments.</p><fig position="float" fig-type="FIGURE" id="acel14424-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Doxycycline and caffeine extend lifespan when administered at day 1 of adulthood with both a live and UV‐killed OP50 diet. (a) Survival curves for N2 treated with “Drug [Concentration]” starting at day 1 of adulthood at 20°C, fed live OP50. P: <italic toggle="yes">p</italic>‐value in the logrank test. M: Median lifespan extension. N: Sample size of the treated group. “*”: <italic toggle="yes">p</italic> &lt; 0.05. Treated group in green, control group in black. Time in days from hatching. (b) Summary effect of each drug on median lifespan extension when administered at late L4 versus day 1 of adulthood, fed live OP50. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05). (c) Survival curves for N2 treated with “Drug [Concentration]” starting at day 1 of adulthood, fed UV‐killed OP50. P: <italic toggle="yes">p</italic>‐value in the CoxPH model. M: Median lifespan extension. N: Sample size of the treated group. “*”: <italic toggle="yes">p</italic> &lt; 0.05. Treated group in green, control group in black. Time in days from hatching. (d) Summary effect of each drug on median lifespan extension when administered at late L4 versus day 1 of adulthood, fed UV‐killed OP50. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ACEL-24-e14424-g007.jpg"><?image-name ACEL-24-e14424-g007.jpg?><?image-size 99046?><?image-md5 07d7e35f25567f04f76be5dda46985eb?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 709?><?image-original-width 1064?><?image-scaled-height 472?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/07d7e35f2556/ACEL-24-e14424-g007.jpg?><?thumb-name ACEL-24-e14424-g007.gif?><?thumb-size 3725?><?thumb-md5 9180c332ed75de03f5e6bf6bd55a8346?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 120?><?thumb-cloudpmc-urn urn:cdn:blobs/ac50/11984673/9180c332ed75/ACEL-24-e14424-g007.gif?></graphic></fig></sec><sec id="acel14424-sec-0009"><label>2.7</label><title>Effect of compounds on the size and shape of <italic toggle="no">C. elegans</italic>
+</title><p>Next, we tested whether the selected compounds had any effect on the size and shape of N2 <italic toggle="yes">C. elegans</italic> when treated starting at the late L4 stage. Towards this goal, we assessed the length, width, and area of worms treated with selected compounds, compared to controls, using the WormLab software (MBF Bioscience) (Table <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S2</xref>). First, we observed that worms fed UV‐killed OP50 were significantly bigger than worms fed live OP50, both in length (<italic toggle="yes">p</italic> &lt; 0.001) and area (<italic toggle="yes">p</italic> = 0.01). Next, we observed that most compounds did not significantly impact the shape of the worm. Yet, resveratrol treated worms with live OP50 were bigger, both in width (<italic toggle="yes">p</italic> &lt; 0.001) and area (<italic toggle="yes">p</italic> = 0.001) than untreated controls, and LY‐294002 treated worms were smaller, in length (<italic toggle="yes">p</italic> = 0.02). For worms fed UV‐killed OP50, GSK2126458 treated worms were smaller in length, width, and area than untreated controls (<italic toggle="yes">p</italic> &lt; 0.001 for all) and LY‐294002 treated worms were smaller in length (<italic toggle="yes">p</italic> &lt; 0.001) and area (<italic toggle="yes">p</italic> = 0.03) than controls. Overall, most of the lifespan‐extending compounds tested did not affect the worms' size and shape, but it is interesting to note that the ones that did, did so in opposite directions.</p></sec><sec id="acel14424-sec-0010"><label>2.8</label><title>Doxycycline, metformin, rifampicin, and <styled-content style="fixed-case" toggle="no">LY</styled-content>‐294002 extend D. Melanogaster lifespan</title><p>We next asked whether the lifespan‐extending effect we observed in <italic toggle="yes">C. elegans</italic> could be conserved across species. For this reason, we tested a subset of the <italic toggle="yes">C. elegans</italic> positive molecules in a larger model organism, the fly <italic toggle="yes">D. melanogaster</italic>. Towards this goal, we incorporated doxycycline, metformin, rifampicin, LY‐294002, or minocycline into the fly diet, and measured their impact on <italic toggle="yes">D. melanogaster</italic> lifespan. Interestingly, we found that doxycycline (500 μM) significantly extended both male and female fly lifespan (ΔMed = 34% and 29%, respectively), and extended lifespan at lower concentrations (Figure <xref rid="acel14424-fig-0006" ref-type="fig">6</xref>). Additionally, metformin (15 mM) increased male and female lifespan (Δmed = 16% and 27%, respectively; Figure <xref rid="acel14424-fig-0006" ref-type="fig">6</xref>). Similarly, rifampicin (50 μM) increased male and female lifespan (ΔMed = 18% and 18%, respectively; Figure <xref rid="acel14424-fig-0006" ref-type="fig">6</xref>). LY‐294002 (50 μM) led to lifespan extension in male (ΔMed = 13%) but not female flies (Figure <xref rid="acel14424-fig-0006" ref-type="fig">6</xref>). Conversely, minocycline (200 μM) did not extend neither male nor female lifespan. Out of the 5 compounds that we tested 4 had a conserved effect on <italic toggle="yes">D. melanogaster</italic> lifespan extension, and one did not.</p><fig position="float" fig-type="FIGURE" id="acel14424-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Doxycycline, metformin, rifampicin, and LY‐294002 extend <italic toggle="yes">D. melanogaster</italic> lifespan. (a) Survival curves for Canton S male or female <italic toggle="yes">Drosophila melanogaster</italic> at 25°C treated with “Drug [Concentration]”. P: <italic toggle="yes">p</italic>‐value in the logrank test. M: Median lifespan extension. N: Sample size of the treated group. “*”: <italic toggle="yes">p</italic> &lt; 0.05. Treated group in green, control group in black. Representative result. (b) Dose response for each drug. Median lifespan increase (<italic toggle="yes">p</italic> &lt; 0.05) in <italic toggle="yes">y</italic>‐axis, log of concentration in <italic toggle="yes">x</italic>‐axis in μM. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05). (c) Summary effect of each drug on median lifespan extension for male or female <italic toggle="yes">Drosophila</italic> compared to N2 <italic toggle="yes">C. elegans</italic> fed either live or UV‐killed OP50. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="ACEL-24-e14424-g001.jpg"><?image-name ACEL-24-e14424-g001.jpg?><?image-size 144163?><?image-md5 42899e8cb1ed055e9561ffcb3ce928d3?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1148?><?image-original-width 1064?><?image-scaled-height 765?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/42899e8cb1ed/ACEL-24-e14424-g001.jpg?><?thumb-name ACEL-24-e14424-g001.gif?><?thumb-size 4021?><?thumb-md5 731f8fc9e3bd4dc8660768cf96828aa6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 108?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/ac50/11984673/731f8fc9e3bd/ACEL-24-e14424-g001.gif?></graphic></fig></sec><sec id="acel14424-sec-0011"><label>2.9</label><title>Large‐scale screening of putative lifespan‐extending compounds in <italic toggle="no">C. elegans</italic> identifies miconazole, fenbendazole, tadalafil, lotilaner, and safinamide as novel candidates</title><p>We next expanded our study to screen more than 200 compounds for extension of N2 lifespan when administered at the late L4 stage and fed either live (195 compounds) or UV‐killed (228 compounds) OP50. Each compound was tested at a minimum of two different concentrations. Full survival results are included in Table <xref rid="acel14424-supitem-0002" ref-type="supplementary-material">S1</xref>. This small library contained compounds from different categories, such as antioxidants, anti‐inflammatories, antibiotics and anti‐fungals, PI3K inhibitors, anti‐diabetics, hormones, psychotropics, and anti‐hypertensives. Overall, of all the compounds and concentrations tested, 34/470 (7.2%) of experiments with live OP50 and 39/592 (6.7%) of experiments with UV‐killed OP50 yielded a significantly (<italic toggle="yes">p</italic> &lt; 0.05) positive median lifespan extension (Figure <xref rid="acel14424-fig-0007" ref-type="fig">7a</xref>, Table <xref rid="acel14424-supitem-0002" ref-type="supplementary-material">S1</xref>). We also observed a low variability within our control conditions, when fed either live or UV‐killed OP50, suggesting high consistency (Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S4</xref>).</p><fig position="float" fig-type="FIGURE" id="acel14424-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Large‐scale screening of putative lifespan‐extending compounds in <italic toggle="yes">C. elegans</italic>. (a) Dot‐plot of the impact of ≥200 compounds (≥2 concentrations tested) on N2 median lifespan at 20°C when fed live (left panel) or UV‐killed (right panel) OP50. Each dot represents and individual experiment. Median lifespan increase (%) in <italic toggle="yes">y</italic>‐axis and drugs in alphabetical order in <italic toggle="yes">x</italic>‐axis. (b) Survival curves for top lifespan‐extending drugs when N2 are fed live (left panel) or UV‐killed (right panel) OP50. (c) Summary of top survival results. Median extension = 0% if insignificant (<italic toggle="yes">p</italic> ≥ 0.05). The range of concentrations tested are listed with total number of concentrations tested in “()” for drugs that did not significantly change median lifespan.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="ACEL-24-e14424-g002.jpg"><?image-name ACEL-24-e14424-g002.jpg?><?image-size 139604?><?image-md5 5fe7d8a08d3be325d047730e8f649c3d?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1361?><?image-original-width 1064?><?image-scaled-height 907?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/ac50/11984673/5fe7d8a08d3b/ACEL-24-e14424-g002.jpg?><?thumb-name ACEL-24-e14424-g002.gif?><?thumb-size 4409?><?thumb-md5 9eb0e2f112b8ef1daa8aaa4d2d807472?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 128?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/ac50/11984673/9eb0e2f112b8/ACEL-24-e14424-g002.gif?></graphic></fig><p>We repeated the top hits from the screen and ultimately identified 11 compounds that reproducibly extended lifespan when fed live OP50 and 6 with UV‐killed OP50 (Figure <xref rid="acel14424-fig-0007" ref-type="fig">7b,c</xref>). 5 of these compounds extended lifespan when fed both live and UV‐killed OP50: the antifungal agent miconazole (ΔMed = 40% and 37%, respectively), the antiparasitic fenbendazole (ΔMed = 8% and 63%, respectively), the PDE5 inhibitor tadalafil (ΔMed = 38% and 26%, respectively), the MAO‐B inhibitor safinamide (ΔMed = 44% and 14%, respectively), and the tyrosine kinase inhibitor AG‐1478 (ΔMed = 27% and 17%, respectively; Figure <xref rid="acel14424-fig-0007" ref-type="fig">7b,c</xref>). Of these 5, only AG‐1478 had been previously tested and shown to extend lifespan in <italic toggle="yes">C. elegans</italic> (Ye et al., <xref rid="acel14424-bib-0035" ref-type="bibr">2014</xref>).</p><p>Of the 11 compounds found to reproducibly extend lifespan in N2 when fed live OP50, 6 did not extend N2 lifespan when fed UV‐killed OP50 at ≥3 concentrations tested. Namely, the p38 MAPK inhibitor adezmapimod (SB203580) (ΔMed = 32%), the antibiotic bacitracin (ΔMed = 11%), the antidepressant fluoxetine (ΔMed = 32%), the anti‐parasitic lotilaner (ΔMed = 30%), and the antipsychotic thioridazine (ΔMed = 25%) extended lifespan only when fed live OP50 (Figure <xref rid="acel14424-fig-0007" ref-type="fig">7b</xref>). Of these compounds, thioridazine, fluoxetine, and bacitracin have previously been tested and shown to extend lifespan in <italic toggle="yes">C. elegans</italic> (Bonuccelli et al., <xref rid="acel14424-bib-0008" ref-type="bibr">2023</xref>; Ye et al., <xref rid="acel14424-bib-0035" ref-type="bibr">2014</xref>; Zhou et al., <xref rid="acel14424-bib-0037" ref-type="bibr">2023</xref>), and adezmapimod has been shown to extend lifespan in <italic toggle="yes">D. melanogaster</italic> (Spindler et al., <xref rid="acel14424-bib-0027" ref-type="bibr">2012</xref>). Additionally, we identified one compound that extended <italic toggle="yes">C. elegans</italic> lifespan when fed UV‐killed OP50 but not live OP50 when tested at ≥3 concentrations, the antifungal ketoconazole (ΔMed = 23%, Figure <xref rid="acel14424-fig-0007" ref-type="fig">7b</xref>).</p><p>We thus identify miconazole, fenbendazole, tadalafil, safinamide, adezmapimod (SB203580), lotilaner, and ketoconazole as novel lifespan‐extending compounds in <italic toggle="yes">C. elegans</italic>. We also validate the lifespan‐extending effects of thioridazine, fluoxetine, and bacitracin, dependent on OP50 diet.</p></sec></sec><sec sec-type="discussion" id="acel14424-sec-0012"><label>3</label><title>DISCUSSION</title><p>In this study, we sought to validate a panel of 16 compounds reported to extend lifespan in <italic toggle="yes">C. elegans</italic>. We found that 11 compounds, including resveratrol, rifampicin, captopril, metformin, GSK2126458, and urolithin A, significantly extended lifespan when fed a live <italic toggle="yes">E. coli</italic> OP50 diet. We identified dose–response effects, particularly for caffeine and captopril, which required higher doses, while doxycycline and rifampicin were effective across a range of concentrations. We confirmed that a UV‐killed OP50 diet extends <italic toggle="yes">C. elegans</italic> lifespan, and revealed that only6 compounds (resveratrol, metformin, GSK2126458, LY‐294002, doxycycline, and caffeine) retained their lifespan‐extending effects with this diet. The reduced efficacy of rifampicin, captopril, CCCP, and minocycline with this diet suggests that their effect with live OP50 may be due to their antibiotic activity rather than a direct effect on <italic toggle="yes">C. elegans</italic>. This was further confirmed by assessing their impact on OP50 viability, where these compounds significantly reduced bacterial growth.</p><p>Combination studies identified beneficial drug pairs, notably rifampicin and caffeine, GSK2126458 and doxycycline, and GSK2126458 and LY‐294002, which together produced more than additive effects on lifespan extension. Conversely, combining resveratrol with LY‐294002 or GSK2126458 abolished their individual positive effects. In our study, combining two compounds with a positive effect on lifespan rarely led to an additive effect and sometimes canceled the positive effect observed in the single compounds. These results highlight the importance of combinatorial screenings for the identification of combinations of compounds with additive or synergistic effects of lifespan, and strongly suggest against the consumption of multiple supplements and drugs, which combined effects on health and lifespan have yet to be evaluated.</p><p>Moreover, we showed that resveratrol and LY‐294002 maintained their lifespan‐extending effects across various nematode species, strains, and diets, with some specific differences. However, the effect of LY‐294002 was canceled in a <italic toggle="yes">daf‐2</italic> mutant background, and partially in the <italic toggle="yes">age‐1</italic> mutant background, suggesting that it may extend lifespan through the IGF1/PI3K pathways. Furthermore, delayed compound administration, at day 1 of adulthood, generally retained efficacy, albeit sometimes with reduced potency. The effect of the compounds on worms' size and shape was also analyzed, and the compounds largely did not alter the worms shape, except GSK2126458 and LY‐294002 notably decreased worm size. Using <italic toggle="yes">D. melanogaster</italic>, we also show that the effect of some compounds on lifespan can be conserved across species, while others may be species dependent, increasing the potential translation of these discoveries to larger animals including companion animals and humans. Lastly, in a small proof‐of‐concept screening of ~200 compounds, we identified new compounds extending lifespan in <italic toggle="yes">C. elegans</italic>, including safinamide and fenbendazole. It is surprising to see that fenbendazole, an anthelmintic drug, extends <italic toggle="yes">C. elegans</italic> lifespan, and we can only suspect that this may be due to a hormetic effect. We also note that another anthelmintic drug, ivermectin, has also been shown to extend <italic toggle="yes">C. elegans</italic> lifespan (Zullo et al., <xref rid="acel14424-bib-0038" ref-type="bibr">2019</xref>). Overall, several potential anti‐aging pathways are highlighted in this study, including PI3K (GSK2126458, LY‐294002), MAO (safinamide) and PDE5 (tadalafil) (Table <xref rid="acel14424-supitem-0002" ref-type="supplementary-material">S1</xref>).</p><p>In this study, we highlight the complex relationship between lifespan‐extending compounds and the <italic toggle="yes">C. elegans</italic> diet. In this regard, we find examples of compounds that extend lifespan with a live OP50 diet andtoxic to the bacteria; that extend lifespan with a live OP50 diet and not toxic to the bacteria; and that extend lifespan with a live OP50 diet, toxic to the bacteria, but also extending lifespan with UV‐killed OP50. Based on these results, it is difficult to conclude on the role of the interactions between compounds and the bacteria on <italic toggle="yes">C. elegans</italic> lifespan extension. Furthermore, the fact that some compounds extend lifespan with UV‐killed bacteria but not with live bacteria is also puzzling (NDGA, simvastatin), or that some may extend lifespan more in UV‐killed conditions than in live (GSK2126458). A possible interpretation would be that the drug is metabolized by live bacteria, rendering it ineffective. Further studies will be needed to increase our understanding of this important aspect. Until then, we recommend testing compounds with both live and UV‐killed OP50, and separately assessing the effect of the compounds on bacteria alone.</p><p>Previous studies have found that <italic toggle="yes">C. elegans</italic> lifespan, and the effect of putative lifespan‐extending molecules, can vary due to even subtle changes in the environment, compound suppliers, and experimental conditions (Lithgow et al., <xref rid="acel14424-bib-0021" ref-type="bibr">2017</xref>; Stuhr &amp; Curran, <xref rid="acel14424-bib-0029" ref-type="bibr">2023</xref>; Urban et al., <xref rid="acel14424-bib-0031" ref-type="bibr">2021</xref>). For example, rapamycin, a popular lifespan‐extending drug candidate, has been shown to extend lifespan across different species including <italic toggle="yes">C. elegans</italic> (Harrison et al., <xref rid="acel14424-bib-0015" ref-type="bibr">2009</xref>; Robida‐Stubbs et al., <xref rid="acel14424-bib-0024" ref-type="bibr">2012</xref>). However, other research groups, including the CITP, which specifically tests compounds in <italic toggle="yes">C. elegans</italic> in three different sites to thoroughly interrogate a candidate, have similarly not reproduced lifespan extension by rapamycin in <italic toggle="yes">C. elegans</italic> (Lucanic et al., <xref rid="acel14424-bib-0023" ref-type="bibr">2017</xref>). Other groups have reported recently that the reason may be that rapamycin precipitates out of the agar, something we have also observed, depending on concentrations. Another drug, metformin, was shown to behave differently depending on the type of bacteria fed to the worm (Cabreiro et al., <xref rid="acel14424-bib-0009" ref-type="bibr">2013</xref>). Specifically, at a similar dose of 50 mM, metformin was found to shorten <italic toggle="yes">C. elegans</italic> lifespan when fed UV‐killed bacteria, but with a slightly different UV‐killing protocol. Although we observe a slightly reduced effect of metformin in UV‐killed conditions, we do not observe this toxicity. Interestingly, resveratrol extended <italic toggle="yes">C. elegans</italic> lifespan under normal feeding conditions, while in mice it was shown that a high‐fat diet was necessary to observe its lifespan‐extending effect (Baur et al., <xref rid="acel14424-bib-0005" ref-type="bibr">2006</xref>).</p><p>There are some limitations to this study. Since FUdR was used in all experiments to prevent progeny formation, we cannot exclude drug–drug interactions between the compounds tested and FUdR. Additionally, we did not assess whether the compounds tested were absorbed by the worms, or if the drug target (if known) was hit and to what degree, which might explain some negative results. Overall, our study demonstrates that while several compounds can extend lifespan in <italic toggle="yes">C. elegans</italic>, their efficacy is influenced by bacterial diet, dosage, strain, and starting age of the treatment. Our results underscore the importance of validating lifespan‐extending interventions under standardized conditions and exploring potential combinations for enhanced efficacy.</p></sec><sec sec-type="methods" id="acel14424-sec-0013"><label>4</label><title>METHODS</title><sec id="acel14424-sec-0014"><label>4.1</label><title>
+<italic toggle="no">C. elegans</italic> maintenance</title><p>Worms (N2, JU775, JU1373, AF16, TJ1052 [<italic toggle="yes">age‐1</italic> (<italic toggle="yes">hx546</italic>) II], CB1370 [<italic toggle="yes">daf‐2</italic> (<italic toggle="yes">e1370</italic>) III]) were obtained from the Caenorhabditis Genetics Center (CGC). Worms were maintained at 20°C and 80% humidity in standard solid NGM growth conditions (0.3% NaCl, 0.25% BactoPeptone, 2% agar, 1 mM MgSO₄, 1 mM CaCl₂, 5 μg/mL cholesterol, and 25 mM potassium phosphate buffer (pH 6.0]). Unless otherwise stated, worms were fed live OP50 obtained fresh from overnight inoculation of a single OP50 colony into LB at 37°C, concentrated to 30 mg/mL in ddH2O, and seeded on solid NGM agar plates. OP50 was obtained from the CGC.</p></sec><sec id="acel14424-sec-0015"><label>4.2</label><title>Compounds</title><p>A complete list of the compounds tested, and catalog numbers is provided in Table <xref rid="acel14424-supitem-0002" ref-type="supplementary-material">S1</xref>. All compounds were dissolved in H<sub>2</sub>O or DMSO dependent on solubility.</p></sec><sec id="acel14424-sec-0016"><label>4.3</label><title>Lifespan assay</title><p>Detailed and summarized data for all lifespan experiments carried out in this study can be found in Table <xref rid="acel14424-supitem-0002" ref-type="supplementary-material">S1</xref>. Worms were synchronized by 10‐min hypochlorite treatment (1% sodium hypochlorite, 800 mM sodium hydroxide, and water) and washed 4 times with M9 buffer to isolate embryos. Embryos were hatched overnight in M9 buffer on a rocker at 20°C (day = 0 on lifespan graphs). L1s were then transferred to NGM plates seeded with live OP50. Unless otherwise noted, worms were transferred to experimental plates at the late L4 stage (15 worms/well of a 24‐well plate; 3 wells per condition). For experiments that exposed worms to drug at day 1 of adulthood, late L4 worms were transferred to maintenance plates containing 150 μM 5‐Fluoro‐2′deoxyuridine (FUdR; calculated with respect to the volume of the agar to prevent progeny production). We chose a higher dose of FUdR to ensure consistent inhibition of progeny formation, but first confirmed that this dose does not influence <italic toggle="yes">C. elegans</italic> lifespan (Figure <xref rid="acel14424-supitem-0001" ref-type="supplementary-material">S1C</xref>). 24 h later, day 1 adult worms were transferred to experimental plates.</p><p>24‐well experimental plates were prepared by mixing drug or vehicle into NGM agar (1.5 mL/well) prior to solidification. Drug concentration was calculated with respect to the volume of the agar and treated and control wells contained an equal concentration of DMSO. Experimental plates were seeded with 30 μL of live or UV‐killed OP50 (60 mg/mL) mixed with 150 μM FUdR (calculated with respect to the volume of the agar). UV‐killed OP50 was prepared by exposing live OP50 diluted to 30 mg/mL to 254 nm high‐intensity UV light for 4 h on a UV transilluminator (TFS‐30 V) and subsequently concentrated to 60 mg/mL before seeding on experimental NGM plates. Of note, we have found that lower exposure times do not sufficiently inactivate the OP50. Experimental plates were wrapped in parafilm and kept at 20°C at 80% humidity for the duration of the experiment. Worm lifespan was assessed by movement over 48‐h periods using standard microscopy. All our lifespan experiments were done with <italic toggle="yes">N</italic> &gt; 45 worms per condition, which gives us power to detect a 10% median lifespan extension with a confidence of 90% and <italic toggle="yes">p</italic>‐value of 0.05. All our positive results were repeated at least twice. When possible, the experiments with live and UV‐killed bacteria for the same drug were performed at the same time.</p></sec><sec id="acel14424-sec-0017"><label>4.4</label><title>Survival analysis</title><p>Statistics for the survival analysis were obtained by fitting a proportional hazards regression model (Cox‐PH) on treated compared to control worms. Median extension, <italic toggle="yes">p</italic>‐value of the logrank test and sample size were reported.</p></sec><sec id="acel14424-sec-0018"><label>4.5</label><title>Interaction between the drug and the bacteria</title><p>To test whether the effect of the drug was dependent on the bacteria, we ran a Coxph model with interaction term, like so: “survival ~ drug + diet + drug:diet”. We further used the <italic toggle="yes">p</italic>‐value of the interaction term to assess whether the drug extends lifespan depending on the OP50 diet.</p></sec><sec id="acel14424-sec-0019"><label>4.6</label><title>Significance of combination assays</title><p>For combinatorial assays where we tested single compounds and combinations at the same time, the combination was deemed significant if it was significant compared to the best single compound. For combinatorial assays where we did not have the single compounds tested as part of the same experiment as the combination, we assessed significance using Fisher's <italic toggle="yes">Z</italic> test. Specifically, we first computed the <italic toggle="yes">Z</italic>‐statistics for each comparison, <italic toggle="yes">z</italic> = ln(HR)/SE, then to assess the statistical difference between the two <italic toggle="yes">z</italic>‐scores, we used the formula, z_diff = (z1‐z2)/sqrt(2), and calculated the <italic toggle="yes">p</italic>‐value, p_diff = 2*(1‐F[abs(z_diff)]), where F is the cumulative distribution function of the standard normal distribution.</p></sec><sec id="acel14424-sec-0020"><label>4.7</label><title>
+<styled-content style="fixed-case" toggle="no">OP50</styled-content> viability assay</title><p>A compound or vehicle was added at the desired concentration (max 0.5% DMSO) to a final volume of 100 μL of liquid LB in a round‐bottom 96‐well plate, 7 wells each per condition. 1 μL of 30 mg/mL OP50 was added to the first experimental well per condition, and 6 1:10 serial dilutions of OP50 were subsequently carried out. Plates were incubated in a shaker at 37°C overnight (18 h). The next day, OP50 was allowed to pellet, and plates were imaged to assess OP50 growth. The quality of the pellet was then manually assigned to “Normal”, “Small”: small circumference, but same thickness, “Sparse”: same circumference, but reduced thickness.</p></sec><sec id="acel14424-sec-0021"><label>4.8</label><title>Worm size analysis</title><p>The WormLab software (MBF Bioscience) was used to assess the length, width, and area of worms treated with compounds and controls. 20–45 worms were used per group for comparisons. Briefly, the WormLab software uses a set of thresholding methods, and image analysis tools to mask and calculate the length, width, and area of each worm in an image. Results were then statistically compared using a Tukey test with false‐discovery rate (FDR) correction.</p></sec><sec id="acel14424-sec-0022"><label>4.9</label><title>Drosophila lifespan assay</title><p>Canton S <italic toggle="yes">D. melanogaster</italic> flies were obtained from the Bloomington Drosophila Stock Center (BDSC). 45 male and female flies were sorted upon hatching (virgin flies) and maintained at 25°C on a 12‐h light/dark cycle, at constant 50% humidity. Expired animals were counted by visually assessing lack of movement inside the vial. The compound was mixed into a Cornmeal diet, supplemented with 0.05% ampicillin to prevent bacterial growth.</p></sec></sec><sec id="acel14424-sec-0023"><title>AUTHOR CONTRIBUTIONS</title><p>G.P. performed all the worm experiments and cowrote the manuscript. J. M. performed data and statistical analysis. C. P. performed the worm and fly experiments. L. S. helped with the worm experiments. S. G. helped prepare the worm and fly experiments. A. O. cosupervised the work, designed the study, and cowrote the manuscript. K. P. cosupervised the work, designed the study, performed data analysis and visualization, and cowrote the manuscript.</p></sec><sec id="acel14424-sec-0025"><title>FUNDING INFORMATION</title><p>This study was funded by EPITERNA.</p></sec><sec sec-type="COI-statement" id="acel14424-sec-0026"><title>CONFLICT OF INTEREST STATEMENT</title><p>None declared.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="acel14424-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Figure S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ACEL-24-e14424-s001.docx" position="float" orientation="portrait"><?suppdata-name ACEL-24-e14424-s001.docx?><?suppdata-size 2793241?><?suppdata-md5 ce0707efbb127a398d54f65ca21719c5?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.wordprocessingml.document?><?suppdata-cloudpmc-urn urn:app:ac50/11984673/ce0707efbb12/ACEL-24-e14424-s001.docx?></media></supplementary-material><supplementary-material id="acel14424-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Table S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ACEL-24-e14424-s002.xlsx" position="float" orientation="portrait"><?suppdata-name ACEL-24-e14424-s002.xlsx?><?suppdata-size 219953?><?suppdata-md5 bc21ec939cfeca956b3d772f08957678?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.spreadsheetml.sheet?><?suppdata-cloudpmc-urn urn:app:ac50/11984673/bc21ec939cfe/ACEL-24-e14424-s002.xlsx?></media></supplementary-material></sec></body><back><ack id="acel14424-sec-0024"><title>ACKNOWLEDGEMENTS</title><p>We thank all the team members of EPITERNA.</p></ack><sec sec-type="data-availability" id="acel14424-sec-0028"><title>DATA AVAILABILITY STATEMENT</title><p>All data produced in the present work are contained in the manuscript. No additional data available.</p></sec><ref-list content-type="cited-references" id="acel14424-bibl-0001"><title>REFERENCES</title><ref id="acel14424-bib-0001"><mixed-citation publication-type="journal" id="acel14424-cit-0001">
+<string-name name-style="western">
+<surname>Aiello</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sabino</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pernici</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Audano</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Antonica</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gianesello</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ballabio</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quattrone</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitro</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romanel</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soldano</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tiberi</surname>, <given-names>L.</given-names>
+</string-name> (<year>2022</year>). <article-title>Transient rapamycin treatment during developmental stage extends lifespan in Mus musculus and Drosophila melanogaster</article-title>. <source>EMBO Reports</source>, <volume>23</volume>(<issue>9</issue>), <elocation-id>e55299</elocation-id>. <pub-id pub-id-type="doi">10.15252/embr.202255299</pub-id>
+<pub-id pub-id-type="pmid">35796299</pub-id>
+<pub-id pub-id-type="pmcid">PMC9442325</pub-id></mixed-citation></ref><ref id="acel14424-bib-0002"><mixed-citation publication-type="journal" id="acel14424-cit-0002">
+<string-name name-style="western">
+<surname>Banse</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sedore</surname>, <given-names>C. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coleman‐Hulbert</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onken</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jackson</surname>, <given-names>E. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huynh</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foulger</surname>, <given-names>A. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garrett</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xue</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inman</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morshead</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plummer</surname>, <given-names>W. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhaumik</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harinath</surname>, <given-names>G.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Phillips</surname>, <given-names>P. C.</given-names>
+</string-name> (<year>2024</year>). <article-title>Antioxidants green tea extract and nordihydroguaiaretic acid confer species and strain‐specific lifespan and health effects in Caenorhabditis nematodes</article-title>. <source>GeroScience</source>, <volume>46</volume>(<issue>2</issue>), <fpage>2239</fpage>–<lpage>2251</lpage>. <pub-id pub-id-type="doi">10.1007/s11357-023-00978-0</pub-id>
+<pub-id pub-id-type="pmid">37923874</pub-id>
+<pub-id pub-id-type="pmcid">PMC10828308</pub-id></mixed-citation></ref><ref id="acel14424-bib-0003"><mixed-citation publication-type="journal" id="acel14424-cit-0003">
+<string-name name-style="western">
+<surname>Barardo</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thornton</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thoppil</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walsh</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharifi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferreira</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anžič</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernandes</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monteiro</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grum</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cordeiro</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De‐Souza</surname>, <given-names>E. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Budovsky</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Araujo</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gruber</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petrascheck</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fraifeld</surname>, <given-names>V. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhavoronkov</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moskalev</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>de Magalhães</surname>, <given-names>J. P.</given-names>
+</string-name> (<year>2017</year>). <article-title>The DrugAge database of aging‐related drugs</article-title>. <source>Aging Cell</source>, <volume>16</volume>(<issue>3</issue>), <fpage>594</fpage>–<lpage>597</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12585</pub-id>
+<pub-id pub-id-type="pmid">28299908</pub-id>
+<pub-id pub-id-type="pmcid">PMC5418190</pub-id></mixed-citation></ref><ref id="acel14424-bib-0004"><mixed-citation publication-type="journal" id="acel14424-cit-0004">
+<string-name name-style="western">
+<surname>Bass</surname>, <given-names>T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weinkove</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houthoofd</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gems</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Partridge</surname>, <given-names>L.</given-names>
+</string-name> (<year>2007</year>). <article-title>Effects of resveratrol on lifespan in Drosophila melanogaster and <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Mechanisms of Ageing and Development</source>, <volume>128</volume>(<issue>10</issue>), <fpage>546</fpage>–<lpage>552</lpage>. <pub-id pub-id-type="doi">10.1016/j.mad.2007.07.007</pub-id>
+<pub-id pub-id-type="pmid">17875315</pub-id>
+</mixed-citation></ref><ref id="acel14424-bib-0005"><mixed-citation publication-type="journal" id="acel14424-cit-0005">
+<string-name name-style="western">
+<surname>Baur</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pearson</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Price</surname>, <given-names>N. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jamieson</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lerin</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kalra</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prabhu</surname>, <given-names>V. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allard</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez‐Lluch</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pistell</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poosala</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker</surname>, <given-names>K. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boss</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gwinn</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramaswamy</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fishbein</surname>, <given-names>K. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spencer</surname>, <given-names>R. G.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Sinclair</surname>, <given-names>D. A.</given-names>
+</string-name> (<year>2006</year>). <article-title>Resveratrol improves health and survival of mice on a high‐calorie diet</article-title>. <source>Nature</source>, <volume>444</volume>(<issue>7117</issue>), <fpage>337</fpage>–<lpage>342</lpage>. <pub-id pub-id-type="doi">10.1038/nature05354</pub-id>
+<pub-id pub-id-type="pmid">17086191</pub-id>
+<pub-id pub-id-type="pmcid">PMC4990206</pub-id></mixed-citation></ref><ref id="acel14424-bib-0006"><mixed-citation publication-type="journal" id="acel14424-cit-0006">
+<string-name name-style="western">
+<surname>Bennett</surname>, <given-names>D. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goyala</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Statzer</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beckett</surname>, <given-names>C. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tyshkovskiy</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gladyshev</surname>, <given-names>V. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ewald</surname>, <given-names>C. Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>de Magalhães</surname>, <given-names>J. P.</given-names>
+</string-name> (<year>2023</year>). <article-title>Rilmenidine extends lifespan and healthspan in <italic toggle="yes">Caenorhabditis elegans</italic> via a nischarin I1‐imidazoline receptor</article-title>. <source>Aging Cell</source>, <volume>22</volume>(<issue>2</issue>), <elocation-id>e13774</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.13774</pub-id>
+<pub-id pub-id-type="pmid">36670049</pub-id>
+<pub-id pub-id-type="pmcid">PMC9924948</pub-id></mixed-citation></ref><ref id="acel14424-bib-0007"><mixed-citation publication-type="journal" id="acel14424-cit-0007">
+<string-name name-style="western">
+<surname>Beydoun</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dela‐Cruz</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kruempel</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bazopoulou</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schaller</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>, <given-names>C. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Leiser</surname>, <given-names>S. F.</given-names>
+</string-name> (<year>2021</year>). <article-title>An alternative food source for metabolism and longevity studies in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Communications Biology</source>, <volume>4</volume>(<issue>1</issue>), <fpage>258</fpage>. <pub-id pub-id-type="doi">10.1038/s42003-021-01764-4</pub-id>
+<pub-id pub-id-type="pmid">33637830</pub-id>
+<pub-id pub-id-type="pmcid">PMC7910432</pub-id></mixed-citation></ref><ref id="acel14424-bib-0008"><mixed-citation publication-type="journal" id="acel14424-cit-0008">
+<string-name name-style="western">
+<surname>Bonuccelli</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brooks</surname>, <given-names>D. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shepherd</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sotgia</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lisanti</surname>, <given-names>M. P.</given-names>
+</string-name> (<year>2023</year>). <article-title>Antibiotics that target mitochondria extend lifespan in <italic toggle="yes">C. elegans</italic>
+</article-title>. <source>Aging (Albany NY)</source>, <volume>15</volume>(<issue>21</issue>), <fpage>11764</fpage>–<lpage>11781</lpage>. <pub-id pub-id-type="doi">10.18632/aging.205229</pub-id>
+<pub-id pub-id-type="pmid">37950722</pub-id>
+<pub-id pub-id-type="pmcid">PMC10683609</pub-id></mixed-citation></ref><ref id="acel14424-bib-0009"><mixed-citation publication-type="journal" id="acel14424-cit-0009">
+<string-name name-style="western">
+<surname>Cabreiro</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Au</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leung</surname>, <given-names>K.‐Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vergara‐Irigaray</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cochemé</surname>, <given-names>H. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noori</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weinkove</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schuster</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greene</surname>, <given-names>N. D. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gems</surname>, <given-names>D.</given-names>
+</string-name> (<year>2013</year>). <article-title>Metformin retards aging in <italic toggle="yes">C. elegans</italic> by altering microbial folate and methionine metabolism</article-title>. <source>Cell</source>, <volume>153</volume>(<issue>1</issue>), <fpage>228</fpage>–<lpage>239</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2013.02.035</pub-id>
+<pub-id pub-id-type="pmid">23540700</pub-id>
+<pub-id pub-id-type="pmcid">PMC3898468</pub-id></mixed-citation></ref><ref id="acel14424-bib-0010"><mixed-citation publication-type="journal" id="acel14424-cit-0010">
+<string-name name-style="western">
+<surname>Calvert</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tacutu</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharifi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teixeira</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghosh</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>de Magalhães</surname>, <given-names>J. P.</given-names>
+</string-name> (<year>2016</year>). <article-title>A network pharmacology approach reveals new candidate caloric restriction mimetics in <italic toggle="yes">C. elegans</italic>
+</article-title>. <source>Aging Cell</source>, <volume>15</volume>(<issue>2</issue>), <fpage>256</fpage>–<lpage>266</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12432</pub-id>
+<pub-id pub-id-type="pmid">26676933</pub-id>
+<pub-id pub-id-type="pmcid">PMC4783339</pub-id></mixed-citation></ref><ref id="acel14424-bib-0011"><mixed-citation publication-type="journal" id="acel14424-cit-0011">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rezaizadehnajafi</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wink</surname>, <given-names>M.</given-names>
+</string-name> (<year>2013</year>). <article-title>Influence of resveratrol on oxidative stress resistance and life span in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Journal of Pharmacy and Pharmacology</source>, <volume>65</volume>(<issue>5</issue>), <fpage>682</fpage>–<lpage>688</lpage>. <pub-id pub-id-type="doi">10.1111/jphp.12023</pub-id>
+<pub-id pub-id-type="pmid">23600385</pub-id>
+</mixed-citation></ref><ref id="acel14424-bib-0012"><mixed-citation publication-type="journal" id="acel14424-cit-0012">
+<string-name name-style="western">
+<surname>Friedman</surname>, <given-names>D. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Johnson</surname>, <given-names>T. E.</given-names>
+</string-name> (<year>1988</year>). <article-title>A mutation in the age‐1 gene in <italic toggle="yes">Caenorhabditis elegans</italic> lengthens life and reduces hermaphrodite fertility</article-title>. <source>Genetics</source>, <volume>118</volume>(<issue>1</issue>), <fpage>75</fpage>–<lpage>86</lpage>. <pub-id pub-id-type="doi">10.1093/genetics/118.1.75</pub-id>
+<pub-id pub-id-type="pmid">8608934</pub-id>
+<pub-id pub-id-type="pmcid">PMC1203268</pub-id></mixed-citation></ref><ref id="acel14424-bib-0013"><mixed-citation publication-type="journal" id="acel14424-cit-0013">
+<string-name name-style="western">
+<surname>Gems</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Riddle</surname>, <given-names>D. L.</given-names>
+</string-name> (<year>2000</year>). <article-title>Genetic, behavioral and environmental determinants of male longevity in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Genetics</source>, <volume>154</volume>(<issue>4</issue>), <fpage>1597</fpage>–<lpage>1610</lpage>. <pub-id pub-id-type="doi">10.1093/genetics/154.4.1597</pub-id>
+<pub-id pub-id-type="pmid">10747056</pub-id>
+<pub-id pub-id-type="pmcid">PMC1461011</pub-id></mixed-citation></ref><ref id="acel14424-bib-0014"><mixed-citation publication-type="journal" id="acel14424-cit-0014">
+<string-name name-style="western">
+<surname>Golegaonkar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tabrez</surname>, <given-names>S. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pandit</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sethurathinam</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jagadeeshaprasad</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bansode</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sampathkumar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kulkarni</surname>, <given-names>M. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mukhopadhyay</surname>, <given-names>A.</given-names>
+</string-name> (<year>2015</year>). <article-title>Rifampicin reduces advanced glycation end products and activates DAF‐16 to increase lifespan in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Aging Cell</source>, <volume>14</volume>(<issue>3</issue>), <fpage>463</fpage>–<lpage>473</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12327</pub-id>
+<pub-id pub-id-type="pmid">25720500</pub-id>
+<pub-id pub-id-type="pmcid">PMC4406675</pub-id></mixed-citation></ref><ref id="acel14424-bib-0015"><mixed-citation publication-type="journal" id="acel14424-cit-0015">
+<string-name name-style="western">
+<surname>Harrison</surname>, <given-names>D. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strong</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharp</surname>, <given-names>Z. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Astle</surname>, <given-names>C. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Flurkey</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nadon</surname>, <given-names>N. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilkinson</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frenkel</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carter</surname>, <given-names>C. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pahor</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Javors</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernandez</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Miller</surname>, <given-names>R. A.</given-names>
+</string-name> (<year>2009</year>). <article-title>Rapamycin fed late in life extends lifespan in genetically heterogeneous mice</article-title>. <source>Nature</source>, <volume>460</volume>(<issue>7253</issue>), <fpage>392</fpage>–<lpage>395</lpage>. <pub-id pub-id-type="doi">10.1038/nature08221</pub-id>
+<pub-id pub-id-type="pmid">19587680</pub-id>
+<pub-id pub-id-type="pmcid">PMC2786175</pub-id></mixed-citation></ref><ref id="acel14424-bib-0016"><mixed-citation publication-type="journal" id="acel14424-cit-0016">
+<string-name name-style="western">
+<surname>Jahn</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scherer</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fritz</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Honnen</surname>, <given-names>S.</given-names>
+</string-name> (<year>2020</year>). <article-title>Statins induce a DAF‐16/Foxo‐dependent longevity phenotype via JNK‐1 through mevalonate depletion in <italic toggle="yes">C. Elegans</italic>
+</article-title>. <source>Aging and Disease</source>, <volume>11</volume>(<issue>1</issue>), <fpage>60</fpage>–<lpage>72</lpage>. <pub-id pub-id-type="doi">10.14336/ad.2019.0416</pub-id>
+<pub-id pub-id-type="pmid">32010481</pub-id>
+<pub-id pub-id-type="pmcid">PMC6961767</pub-id></mixed-citation></ref><ref id="acel14424-bib-0017"><mixed-citation publication-type="journal" id="acel14424-cit-0017">
+<string-name name-style="western">
+<surname>Kenyon</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gensch</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rudner</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tabtiang</surname>, <given-names>R.</given-names>
+</string-name> (<year>1993</year>). <article-title>A <italic toggle="yes">C. elegans</italic> mutant that lives twice as long as wild type</article-title>. <source>Nature</source>, <volume>366</volume>(<issue>6454</issue>), <fpage>461</fpage>–<lpage>464</lpage>. <pub-id pub-id-type="doi">10.1038/366461a0</pub-id>
+<pub-id pub-id-type="pmid">8247153</pub-id>
+</mixed-citation></ref><ref id="acel14424-bib-0018"><mixed-citation publication-type="journal" id="acel14424-cit-0018">
+<string-name name-style="western">
+<surname>Kumar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dietrich</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kornfeld</surname>, <given-names>K.</given-names>
+</string-name> (<year>2016</year>). <article-title>Angiotensin converting enzyme (ACE) inhibitor extends <italic toggle="yes">Caenorhabditis elegans</italic> life span</article-title>. <source>PLoS Genetics</source>, <volume>12</volume>(<issue>2</issue>), <elocation-id>e1005866</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pgen.1005866</pub-id>
+<pub-id pub-id-type="pmid">26918946</pub-id>
+<pub-id pub-id-type="pmcid">PMC4769152</pub-id></mixed-citation></ref><ref id="acel14424-bib-0019"><mixed-citation publication-type="journal" id="acel14424-cit-0019">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blue</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muir</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kaeberlein</surname>, <given-names>M.</given-names>
+</string-name> (<year>2023</year>). <article-title>The million‐molecule challenge: A moonshot project to rapidly advance longevity intervention discovery</article-title>. <source>GeroScience</source>, <volume>45</volume>, <fpage>3103</fpage>–<lpage>3113</lpage>. <pub-id pub-id-type="doi">10.1007/s11357-023-00867-6</pub-id>
+<pub-id pub-id-type="pmid">37432607</pub-id>
+<pub-id pub-id-type="pmcid">PMC10643437</pub-id></mixed-citation></ref><ref id="acel14424-bib-0020"><mixed-citation publication-type="journal" id="acel14424-cit-0020">
+<string-name name-style="western">
+<surname>Lemire</surname>, <given-names>B. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behrendt</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DeCorby</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gášková</surname>, <given-names>D.</given-names>
+</string-name> (<year>2009</year>). <article-title>
+<italic toggle="yes">C. Elegans</italic> longevity pathways converge to decrease mitochondrial membrane potential</article-title>. <source>Mechanisms of Ageing and Development</source>, <volume>130</volume>(<issue>7</issue>), <fpage>461</fpage>–<lpage>465</lpage>. <pub-id pub-id-type="doi">10.1016/j.mad.2009.05.001</pub-id>
+<pub-id pub-id-type="pmid">19442682</pub-id>
+</mixed-citation></ref><ref id="acel14424-bib-0021"><mixed-citation publication-type="journal" id="acel14424-cit-0021">
+<string-name name-style="western">
+<surname>Lithgow</surname>, <given-names>G. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Driscoll</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Phillips</surname>, <given-names>P.</given-names>
+</string-name> (<year>2017</year>). <article-title>A long journey to reproducible results</article-title>. <source>Nature</source>, <volume>548</volume>(<issue>7668</issue>), <fpage>387</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.1038/548387a</pub-id>
+<pub-id pub-id-type="pmid">28836615</pub-id>
+<pub-id pub-id-type="pmcid">PMC5762131</pub-id></mixed-citation></ref><ref id="acel14424-bib-0022"><mixed-citation publication-type="journal" id="acel14424-cit-0022">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Janssens</surname>, <given-names>G. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIntyre</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Molenaars</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kamble</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>, <given-names>A. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jongejan</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Weeghel</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacInnes</surname>, <given-names>A. W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Houtkooper</surname>, <given-names>R. H.</given-names>
+</string-name> (<year>2019</year>). <article-title>Glycine promotes longevity in <italic toggle="yes">Caenorhabditis elegans</italic> in a methionine cycle‐dependent fashion</article-title>. <source>PLoS Genetics</source>, <volume>15</volume>(<issue>3</issue>), <elocation-id>e1007633</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pgen.1007633</pub-id>
+<pub-id pub-id-type="pmid">30845140</pub-id>
+<pub-id pub-id-type="pmcid">PMC6424468</pub-id></mixed-citation></ref><ref id="acel14424-bib-0023"><mixed-citation publication-type="journal" id="acel14424-cit-0023">
+<string-name name-style="western">
+<surname>Lucanic</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plummer</surname>, <given-names>W. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harke</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foulger</surname>, <given-names>A. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onken</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coleman‐Hulbert</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dumas</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhaumik</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xue</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crist</surname>, <given-names>A. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Presley</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harinath</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sedore</surname>, <given-names>C. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chamoli</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kamat</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>M. K.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Phillips</surname>, <given-names>P. C.</given-names>
+</string-name> (<year>2017</year>). <article-title>Impact of genetic background and experimental reproducibility on identifying chemical compounds with robust longevity effects</article-title>. <source>Nature Communications</source>, <volume>8</volume>(<issue>1</issue>), <elocation-id>14256</elocation-id>. <pub-id pub-id-type="doi">10.1038/ncomms14256</pub-id>
+<pub-id pub-id-type="pmcid">PMC5321775</pub-id><pub-id pub-id-type="pmid">28220799</pub-id></mixed-citation></ref><ref id="acel14424-bib-0024"><mixed-citation publication-type="journal" id="acel14424-cit-0024">
+<string-name name-style="western">
+<surname>Robida‐Stubbs</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glover‐Cutter</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamming</surname>, <given-names>D. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mizunuma</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narasimhan</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neumann‐Haefelin</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sabatini</surname>, <given-names>D. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Blackwell</surname>, <given-names>T. K.</given-names>
+</string-name> (<year>2012</year>). <article-title>TOR signaling and rapamycin influence longevity by regulating SKN‐1/Nrf and DAF‐16/FoxO</article-title>. <source>Cell Metabolism</source>, <volume>15</volume>(<issue>5</issue>), <fpage>713</fpage>–<lpage>724</lpage>. <pub-id pub-id-type="doi">10.1016/j.cmet.2012.04.007</pub-id>
+<pub-id pub-id-type="pmid">22560223</pub-id>
+<pub-id pub-id-type="pmcid">PMC3348514</pub-id></mixed-citation></ref><ref id="acel14424-bib-0025"><mixed-citation publication-type="journal" id="acel14424-cit-0025">
+<string-name name-style="western">
+<surname>Ryu</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mouchiroud</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andreux</surname>, <given-names>P. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katsyuba</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moullan</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicolet‐dit‐Félix</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>, <given-names>E. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jha</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sasso</surname>, <given-names>G. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huzard</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aebischer</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sandi</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rinsch</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name> (<year>2016</year>). <article-title>Urolithin a induces mitophagy and prolongs lifespan in <italic toggle="yes">C. Elegans</italic> and increases muscle function in rodents</article-title>. <source>Nature Medicine</source>, <volume>22</volume>(<issue>8</issue>), <fpage>879</fpage>–<lpage>888</lpage>. <pub-id pub-id-type="doi">10.1038/nm.4132</pub-id>
+<pub-id pub-id-type="pmid">27400265</pub-id></mixed-citation></ref><ref id="acel14424-bib-0026"><mixed-citation publication-type="journal" id="acel14424-cit-0026">
+<string-name name-style="western">
+<surname>Solis</surname>, <given-names>G. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kardakaris</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valentine</surname>, <given-names>E. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bar‐Peled</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blewett</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCormick</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williamson</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kennedy</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cravatt</surname>, <given-names>B. F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Petrascheck</surname>, <given-names>M.</given-names>
+</string-name> (<year>2018</year>). <article-title>Translation attenuation by minocycline enhances longevity and proteostasis in old post‐stress‐responsive organisms</article-title>. <source>eLife</source>, <volume>7</volume>, <elocation-id>e40314</elocation-id>. <pub-id pub-id-type="doi">10.7554/elife.40314</pub-id>
+<pub-id pub-id-type="pmid">30479271</pub-id>
+<pub-id pub-id-type="pmcid">PMC6257811</pub-id></mixed-citation></ref><ref id="acel14424-bib-0027"><mixed-citation publication-type="journal" id="acel14424-cit-0027">
+<string-name name-style="western">
+<surname>Spindler</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dhahbi</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamakawa</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sauer</surname>, <given-names>F.</given-names>
+</string-name> (<year>2012</year>). <article-title>Novel protein kinase signaling systems regulating lifespan identified by small molecule library screening using drosophila</article-title>. <source>PLoS One</source>, <volume>7</volume>(<issue>2</issue>), <elocation-id>e29782</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0029782</pub-id>
+<pub-id pub-id-type="pmid">22363408</pub-id>
+<pub-id pub-id-type="pmcid">PMC3282711</pub-id></mixed-citation></ref><ref id="acel14424-bib-0028"><mixed-citation publication-type="journal" id="acel14424-cit-0028">
+<string-name name-style="western">
+<surname>Strong</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nelson</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gelfond</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Allani</surname>, <given-names>S. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diaz</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dorigatti</surname>, <given-names>A. O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dorigatti</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernandez</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galecki</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ginsburg</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamilton</surname>, <given-names>K. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Javors</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kornfeld</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaeberlein</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lombard</surname>, <given-names>D. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez‐Cruzan</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Harrison</surname>, <given-names>D. E.</given-names>
+</string-name> (<year>2022</year>). <article-title>Lifespan benefits for the combination of rapamycin plus acarbose and for captopril in genetically heterogeneous mice</article-title>. <source>Aging Cell</source>, <volume>21</volume>(<issue>12</issue>), <elocation-id>e13724</elocation-id>. <pub-id pub-id-type="doi">10.1111/acel.13724</pub-id>
+<pub-id pub-id-type="pmid">36179270</pub-id>
+<pub-id pub-id-type="pmcid">PMC9741502</pub-id></mixed-citation></ref><ref id="acel14424-bib-0029"><mixed-citation publication-type="journal" id="acel14424-cit-0029">
+<string-name name-style="western">
+<surname>Stuhr</surname>, <given-names>N. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Curran</surname>, <given-names>S. P.</given-names>
+</string-name> (<year>2023</year>). <article-title>Different methods of killing bacteria diets differentially influence <italic toggle="yes">Caenorhabditis elegans</italic> physiology</article-title>. <source>MicroPublication Biology</source>, <volume>2023</volume>. <pub-id pub-id-type="doi">10.17912/micropub.biology.000902</pub-id>
+<pub-id pub-id-type="pmcid">PMC10514698</pub-id><pub-id pub-id-type="pmid">37746065</pub-id></mixed-citation></ref><ref id="acel14424-bib-0030"><mixed-citation publication-type="journal" id="acel14424-cit-0030">
+<string-name name-style="western">
+<surname>Sutphin</surname>, <given-names>G. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bishop</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yanos</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moller</surname>, <given-names>R. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kaeberlein</surname>, <given-names>M.</given-names>
+</string-name> (<year>2012</year>). <article-title>Caffeine extends life span, improves healthspan, and delays age‐associated pathology in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Longevity &amp; Healthspan</source>, <volume>1</volume>(<issue>1</issue>), <elocation-id>9</elocation-id>. <pub-id pub-id-type="doi">10.1186/2046-2395-1-9</pub-id>
+<pub-id pub-id-type="pmid">24764514</pub-id>
+<pub-id pub-id-type="pmcid">PMC3922918</pub-id></mixed-citation></ref><ref id="acel14424-bib-0031"><mixed-citation publication-type="journal" id="acel14424-cit-0031">
+<string-name name-style="western">
+<surname>Urban</surname>, <given-names>N. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cavataio</surname>, <given-names>J. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berry</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vang</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maddali</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sukpraphrute</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schnell</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Truttmann</surname>, <given-names>M. C.</given-names>
+</string-name> (<year>2021</year>). <article-title>Explaining inter‐lab variance in <italic toggle="yes">C. Elegans</italic> N2 lifespan: Making a case for standardized reporting to enhance reproducibility</article-title>. <source>Experimental Gerontology</source>, <volume>156</volume>, <elocation-id>111622</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.exger.2021.111622</pub-id>
+<pub-id pub-id-type="pmid">34793939</pub-id>
+<pub-id pub-id-type="pmcid">PMC8938996</pub-id></mixed-citation></ref><ref id="acel14424-bib-0032"><mixed-citation publication-type="journal" id="acel14424-cit-0032">
+<string-name name-style="western">
+<surname>Wan</surname>, <given-names>Q.‐L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>, <given-names>S.‐Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>G.‐S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Luo</surname>, <given-names>H.‐R.</given-names>
+</string-name> (<year>2013</year>). <article-title>Aspirin extends the lifespan of <italic toggle="yes">Caenorhabditis elegans</italic> via AMPK and DAF‐16/FOXO in dietary restriction pathway</article-title>. <source>Experimental Gerontology</source>, <volume>48</volume>(<issue>5</issue>), <fpage>499</fpage>–<lpage>506</lpage>. <pub-id pub-id-type="doi">10.1016/j.exger.2013.02.020</pub-id>
+<pub-id pub-id-type="pmid">23485446</pub-id>
+</mixed-citation></ref><ref id="acel14424-bib-0033"><mixed-citation publication-type="journal" id="acel14424-cit-0033">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wang</surname>, <given-names>D.</given-names>
+</string-name> (<year>2010</year>). <article-title>Lifespan extension in <italic toggle="yes">Caenorhabditis elegans</italic> by DMSO is dependent on sir‐2.1 and daf‐16</article-title>. <source>Biochemical and Biophysical Research Communications</source>, <volume>400</volume>(<issue>4</issue>), <fpage>613</fpage>–<lpage>618</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbrc.2010.08.113</pub-id>
+<pub-id pub-id-type="pmid">20828537</pub-id>
+</mixed-citation></ref><ref id="acel14424-bib-0034"><mixed-citation publication-type="journal" id="acel14424-cit-0034">
+<string-name name-style="western">
+<surname>Wood</surname>, <given-names>J. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rogina</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lavu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Howitz</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Helfand</surname>, <given-names>S. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tatar</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sinclair</surname>, <given-names>D.</given-names>
+</string-name> (<year>2004</year>). <article-title>Sirtuin activators mimic caloric restriction and delay ageing in metazoans</article-title>. <source>Nature</source>, <volume>430</volume>(<issue>7000</issue>), <fpage>686</fpage>–<lpage>689</lpage>. <pub-id pub-id-type="doi">10.1038/nature02789</pub-id>
+<pub-id pub-id-type="pmid">15254550</pub-id>
+</mixed-citation></ref><ref id="acel14424-bib-0035"><mixed-citation publication-type="journal" id="acel14424-cit-0035">
+<string-name name-style="western">
+<surname>Ye</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Linton</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schork</surname>, <given-names>N. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buck</surname>, <given-names>L. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Petrascheck</surname>, <given-names>M.</given-names>
+</string-name> (<year>2014</year>). <article-title>A pharmacological network for lifespan extension in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Aging Cell</source>, <volume>13</volume>(<issue>2</issue>), <fpage>206</fpage>–<lpage>215</lpage>. <pub-id pub-id-type="doi">10.1111/acel.12163</pub-id>
+<pub-id pub-id-type="pmid">24134630</pub-id>
+<pub-id pub-id-type="pmcid">PMC3955372</pub-id></mixed-citation></ref><ref id="acel14424-bib-0036"><mixed-citation publication-type="journal" id="acel14424-cit-0036">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilliat</surname>, <given-names>A. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziehm</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turmaine</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ezcurra</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillips</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McBay</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>W. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Partridge</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pincus</surname>, <given-names>Z.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gems</surname>, <given-names>D.</given-names>
+</string-name> (<year>2017</year>). <article-title>Two forms of death in ageing <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>Nature Communications</source>, <volume>8</volume>(<issue>1</issue>), <elocation-id>15458</elocation-id>. <pub-id pub-id-type="doi">10.1038/ncomms15458</pub-id>
+<pub-id pub-id-type="pmcid">PMC5457527</pub-id><pub-id pub-id-type="pmid">28534519</pub-id></mixed-citation></ref><ref id="acel14424-bib-0037"><mixed-citation publication-type="journal" id="acel14424-cit-0037">
+<string-name name-style="western">
+<surname>Zhou</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wei</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Li</surname>, <given-names>G.</given-names>
+</string-name> (<year>2023</year>). <article-title>Fluoxetine promotes longevity via reactive oxygen species in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>The Journals of Gerontology: Series A</source>, <volume>79</volume>(<issue>1</issue>), <elocation-id>glad220</elocation-id>. <pub-id pub-id-type="doi">10.1093/gerona/glad220</pub-id>
+<pub-id pub-id-type="pmid">37708096</pub-id></mixed-citation></ref><ref id="acel14424-bib-0038"><mixed-citation publication-type="journal" id="acel14424-cit-0038">
+<string-name name-style="western">
+<surname>Zullo</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drake</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aron</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Hern</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dhamne</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davidsohn</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>, <given-names>C.‐A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klein</surname>, <given-names>W. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rotenberg</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bennett</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Church</surname>, <given-names>G. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colaiácovo</surname>, <given-names>M. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Yankner</surname>, <given-names>B. A.</given-names>
+</string-name> (<year>2019</year>). <article-title>Regulation of lifespan by neural excitation and REST</article-title>. <source>Nature</source>, <volume>574</volume>(<issue>7778</issue>), <fpage>359</fpage>–<lpage>364</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-019-1647-8</pub-id>
+<pub-id pub-id-type="pmid">31619788</pub-id>
+<pub-id pub-id-type="pmcid">PMC6893853</pub-id></mixed-citation></ref></ref-list></back></article>

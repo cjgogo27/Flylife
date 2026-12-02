@@ -1,0 +1,9 @@
+{
+  "name": "idelalisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/idelalisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 11625818,
+  "MolecularFormula": "C22H18FN7O",
+  "SMILES": "CC[C@@H](C1=NC2=C(C(=CC=C2)F)C(=O)N1C3=CC=CC=C3)NC4=NC=NC5=C4NC=N5",
+  "InChIKey": "IFSDAJWBUCMOAH-HNNXBMFYSA-N"
+}

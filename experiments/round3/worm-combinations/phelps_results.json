@@ -1,0 +1,982 @@
+{
+  "eligible": 12,
+  "combination_rows": 29,
+  "methods": "Timing, solvent, reference group size, median and tail jointly matched. Unknown direct p assigned 1 only for a conservative Holm bound. Tests versus best are not an IUT.",
+  "raw": [
+    {
+      "row": 2,
+      "combo": "Rifampicin + Minocycline",
+      "concentrations": "50uM + 100uM",
+      "diet": "Live",
+      "date": "2023-02-09",
+      "solvent": "0.2% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Rifampicin",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!4",
+            "Figure1_Live!118"
+          ],
+          "n": 58,
+          "median": 25.0
+        },
+        {
+          "name": "Minocycline",
+          "dose_uM": 100.0,
+          "source_rows": [
+            "Figure3_Combos!6",
+            "Figure1_Live!90"
+          ],
+          "n": 62,
+          "median": 19.7
+        }
+      ],
+      "combo_n": 47,
+      "control_n": 108,
+      "control_median": 15.2,
+      "combo_median": 19.5,
+      "published_vs_vehicle_p": 1.60618191181942e-11,
+      "delta_days_vs_best": -5.5,
+      "delta_pct_vs_best": -21.999999999999996
+    },
+    {
+      "row": 3,
+      "combo": "Rifampicin + Caffeine",
+      "concentrations": "50uM + 5000uM",
+      "diet": "Live",
+      "date": "2023-02-09",
+      "solvent": "0.2% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Rifampicin",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!4",
+            "Figure1_Live!118"
+          ],
+          "n": 58,
+          "median": 25.0
+        },
+        {
+          "name": "Caffeine",
+          "dose_uM": 5000.0,
+          "source_rows": [
+            "Figure3_Combos!7",
+            "Figure1_Live!7"
+          ],
+          "n": 57,
+          "median": 20.6
+        }
+      ],
+      "combo_n": 51,
+      "control_n": 108,
+      "control_median": 15.2,
+      "combo_median": 29.2,
+      "published_vs_vehicle_p": 4.23530471862693e-31,
+      "delta_days_vs_best": 4.199999999999999,
+      "delta_pct_vs_best": 16.799999999999994,
+      "published_vs_best": "<0.001",
+      "conservative_Holm_upper_or_bound": 0.012
+    },
+    {
+      "row": 5,
+      "combo": "Minocycline + Caffeine",
+      "concentrations": "100uM + 5000uM",
+      "diet": "Live",
+      "date": "2023-02-09",
+      "solvent": "0.2% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Minocycline",
+          "dose_uM": 100.0,
+          "source_rows": [
+            "Figure3_Combos!6",
+            "Figure1_Live!90"
+          ],
+          "n": 62,
+          "median": 19.7
+        },
+        {
+          "name": "Caffeine",
+          "dose_uM": 5000.0,
+          "source_rows": [
+            "Figure3_Combos!7",
+            "Figure1_Live!7"
+          ],
+          "n": 57,
+          "median": 20.6
+        }
+      ],
+      "combo_n": 57,
+      "control_n": 108,
+      "control_median": 15.2,
+      "combo_median": 22.1,
+      "published_vs_vehicle_p": 3.48141032670079e-26,
+      "delta_days_vs_best": 1.5,
+      "delta_pct_vs_best": 7.281553398058249
+    },
+    {
+      "row": 9,
+      "combo": "LY-294002 HCl + Metformin",
+      "concentrations": "50uM + 50000uM",
+      "diet": "UV",
+      "date": "2023-05-04",
+      "solvent": "0.25% DMSO",
+      "concurrent_single": [
+        {
+          "name": "LY-294002 HCl",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!11",
+            "Figure2_UV!82"
+          ],
+          "n": 49,
+          "median": 27.3
+        },
+        {
+          "name": "Metformin",
+          "dose_uM": 50000.0,
+          "source_rows": [
+            "Figure3_Combos!8",
+            "Figure2_UV!126"
+          ],
+          "n": 35,
+          "median": 27.4
+        }
+      ],
+      "combo_n": 56,
+      "control_n": 228,
+      "control_median": 23.0,
+      "combo_median": 26.3,
+      "published_vs_vehicle_p": 1.14701749994383e-06,
+      "delta_days_vs_best": -1.0999999999999979,
+      "delta_pct_vs_best": -4.014598540145975
+    },
+    {
+      "row": 10,
+      "combo": "LY-294002 HCl + Caffeine",
+      "concentrations": "50uM + 5000uM",
+      "diet": "UV",
+      "date": "2023-05-04",
+      "solvent": "0.25% DMSO",
+      "concurrent_single": [
+        {
+          "name": "LY-294002 HCl",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!11",
+            "Figure2_UV!82"
+          ],
+          "n": 49,
+          "median": 27.3
+        },
+        {
+          "name": "Caffeine",
+          "dose_uM": 5000.0,
+          "source_rows": [
+            "Figure3_Combos!12",
+            "Figure2_UV!10"
+          ],
+          "n": 53,
+          "median": 27.6
+        }
+      ],
+      "combo_n": 50,
+      "control_n": 228,
+      "control_median": 23.0,
+      "combo_median": 27.7,
+      "published_vs_vehicle_p": 0.000198000280236162,
+      "delta_days_vs_best": 0.09999999999999787,
+      "delta_pct_vs_best": 0.36231884057971175
+    },
+    {
+      "row": 14,
+      "combo": "Caffeine + Metformin",
+      "concentrations": "5000uM + 50000uM",
+      "diet": "UV",
+      "date": "2023-05-04",
+      "solvent": "H2O",
+      "concurrent_single": [
+        {
+          "name": "Caffeine",
+          "dose_uM": 5000.0,
+          "source_rows": [
+            "Figure3_Combos!15",
+            "Figure2_UV!12"
+          ],
+          "n": 57,
+          "median": 23.7
+        },
+        {
+          "name": "Metformin",
+          "dose_uM": 50000.0,
+          "source_rows": [
+            "Figure3_Combos!13",
+            "Figure2_UV!128"
+          ],
+          "n": 32,
+          "median": 27.0
+        }
+      ],
+      "combo_n": 52,
+      "control_n": 48,
+      "control_median": 20.7,
+      "combo_median": 28.8,
+      "published_vs_vehicle_p": 1.18604300391005e-17,
+      "delta_days_vs_best": 1.8000000000000007,
+      "delta_pct_vs_best": 6.666666666666665
+    },
+    {
+      "row": 18,
+      "combo": "LY-294002 HCl + Resveratrol",
+      "concentrations": "50uM + 1000uM",
+      "diet": "Live",
+      "date": "2023-12-15",
+      "solvent": "0.4% DMSO",
+      "concurrent_single": [
+        {
+          "name": "LY-294002 HCl",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!17",
+            "Figure1_Live!66"
+          ],
+          "n": 34,
+          "median": 19.0
+        },
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [
+            "Figure3_Combos!16",
+            "Figure1_Live!110"
+          ],
+          "n": 39,
+          "median": 26.3
+        }
+      ],
+      "combo_n": 30,
+      "control_n": 185,
+      "control_median": 15.4,
+      "combo_median": 20.8,
+      "published_vs_vehicle_p": 1.8430848878501e-07,
+      "delta_days_vs_best": -5.5,
+      "delta_pct_vs_best": -20.912547528517113
+    },
+    {
+      "row": 20,
+      "combo": "Doxycycline + Resveratrol",
+      "concentrations": "10uM + 1000uM",
+      "diet": "Live",
+      "date": "2023-12-15",
+      "solvent": "0.4% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [
+            "Figure3_Combos!19",
+            "Figure1_Live!30"
+          ],
+          "n": 39,
+          "median": 21.0
+        },
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [
+            "Figure3_Combos!16",
+            "Figure1_Live!110"
+          ],
+          "n": 39,
+          "median": 26.3
+        }
+      ],
+      "combo_n": 31,
+      "control_n": 185,
+      "control_median": 15.4,
+      "combo_median": 23.3,
+      "published_vs_vehicle_p": 8.48100568633133e-16,
+      "delta_days_vs_best": -3.0,
+      "delta_pct_vs_best": -11.406844106463875
+    },
+    {
+      "row": 21,
+      "combo": "Doxycycline + LY-294002 HCl",
+      "concentrations": "10uM + 50uM",
+      "diet": "Live",
+      "date": "2023-12-15",
+      "solvent": "0.4% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [
+            "Figure3_Combos!19",
+            "Figure1_Live!30"
+          ],
+          "n": 39,
+          "median": 21.0
+        },
+        {
+          "name": "LY-294002 HCl",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!17",
+            "Figure1_Live!66"
+          ],
+          "n": 34,
+          "median": 19.0
+        }
+      ],
+      "combo_n": 39,
+      "control_n": 185,
+      "control_median": 15.4,
+      "combo_median": 21.9,
+      "published_vs_vehicle_p": 4.97564091089624e-13,
+      "delta_days_vs_best": 0.8999999999999986,
+      "delta_pct_vs_best": 4.2857142857142705
+    },
+    {
+      "row": 24,
+      "combo": "LY-294002 HCl + Resveratrol",
+      "concentrations": "50uM + 1000uM",
+      "diet": "UV",
+      "date": "2023-12-15",
+      "solvent": "0.4% DMSO",
+      "concurrent_single": [
+        {
+          "name": "LY-294002 HCl",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!23",
+            "Figure2_UV!108"
+          ],
+          "n": 30,
+          "median": 25.7
+        },
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [
+            "Figure3_Combos!22",
+            "Figure2_UV!165"
+          ],
+          "n": 26,
+          "median": 24.0
+        }
+      ],
+      "combo_n": 24,
+      "control_n": 163,
+      "control_median": 22.5,
+      "combo_median": 20.0,
+      "published_vs_vehicle_p": 0.0745158021184639,
+      "delta_days_vs_best": -5.699999999999999,
+      "delta_pct_vs_best": -22.17898832684825
+    },
+    {
+      "row": 26,
+      "combo": "Doxycycline + Resveratrol",
+      "concentrations": "10uM + 1000uM",
+      "diet": "UV",
+      "date": "2023-12-15",
+      "solvent": "0.4% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [
+            "Figure3_Combos!25",
+            "Figure2_UV!50"
+          ],
+          "n": 27,
+          "median": 27.8
+        },
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [
+            "Figure3_Combos!22",
+            "Figure2_UV!165"
+          ],
+          "n": 26,
+          "median": 24.0
+        }
+      ],
+      "combo_n": 30,
+      "control_n": 163,
+      "control_median": 22.5,
+      "combo_median": 33.2,
+      "published_vs_vehicle_p": 6.29746293129449e-16,
+      "delta_days_vs_best": 5.400000000000002,
+      "delta_pct_vs_best": 19.424460431654687,
+      "published_vs_best": "0.0413",
+      "conservative_Holm_upper_or_bound": 0.45430000000000004
+    },
+    {
+      "row": 27,
+      "combo": "Doxycycline + LY-294002 HCl",
+      "concentrations": "10uM + 50uM",
+      "diet": "UV",
+      "date": "2023-12-15",
+      "solvent": "0.4% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [
+            "Figure3_Combos!25",
+            "Figure2_UV!50"
+          ],
+          "n": 27,
+          "median": 27.8
+        },
+        {
+          "name": "LY-294002 HCl",
+          "dose_uM": 50.0,
+          "source_rows": [
+            "Figure3_Combos!23",
+            "Figure2_UV!108"
+          ],
+          "n": 30,
+          "median": 25.7
+        }
+      ],
+      "combo_n": 39,
+      "control_n": 163,
+      "control_median": 22.5,
+      "combo_median": 28.9,
+      "published_vs_vehicle_p": 3.03820370930289e-11,
+      "delta_days_vs_best": 1.0999999999999979,
+      "delta_pct_vs_best": 3.9568345323740983
+    },
+    {
+      "row": 28,
+      "combo": "GSK2126458 + Resveratrol",
+      "concentrations": "10uM + 1mM",
+      "diet": "Live",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 55,
+      "control_n": 237,
+      "control_median": 15.8,
+      "combo_median": 20.2,
+      "published_vs_vehicle_p": 1.66023473267565e-06,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 29,
+      "combo": "GSK2126458 + LY-294002",
+      "concentrations": "10uM + 50uM",
+      "diet": "Live",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "LY-294002",
+          "dose_uM": 50.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 55,
+      "control_n": 237,
+      "control_median": 15.8,
+      "combo_median": 25.7,
+      "published_vs_vehicle_p": 1.34982947425105e-23,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 30,
+      "combo": "GSK2126458 + Forskolin",
+      "concentrations": "10uM + 10uM",
+      "diet": "Live",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Forskolin",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 77,
+      "control_n": 237,
+      "control_median": 15.8,
+      "combo_median": 23.5,
+      "published_vs_vehicle_p": 3.12405263454273e-24,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 31,
+      "combo": "GSK2126458 + Doxycycline",
+      "concentrations": "10uM + 10uM",
+      "diet": "Live",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 36,
+      "control_n": 237,
+      "control_median": 15.8,
+      "combo_median": 33.0,
+      "published_vs_vehicle_p": 7.7627484155744e-27,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 32,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "0.5mM + 10uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 500.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 16,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 42.0,
+      "published_vs_vehicle_p": 1.33676514377402e-06,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 33,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "0.5mM + 20uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 500.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 20.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 18,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 23.2,
+      "published_vs_vehicle_p": 0.730477781784589,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 34,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "0.5mM + 5uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 500.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 5.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 24,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 29.5,
+      "published_vs_vehicle_p": 0.0476177708055541,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 35,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "1mM + 10uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 30,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 35.5,
+      "published_vs_vehicle_p": 6.67702459280137e-08,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 36,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "1mM + 20uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 20.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 20,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 29.0,
+      "published_vs_vehicle_p": 0.0119919874081557,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 37,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "1mM + 5uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 5.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 27,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 28.5,
+      "published_vs_vehicle_p": 0.0105336784492419,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 38,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "2mM + 10uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 2000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 27,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 32.2,
+      "published_vs_vehicle_p": 0.00100897609113711,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 39,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "2mM + 20uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 2000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 20.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 22,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 37.0,
+      "published_vs_vehicle_p": 4.61374023309677e-08,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 40,
+      "combo": "Resveratrol + Doxycycline",
+      "concentrations": "2mM + 5uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "Resveratrol",
+          "dose_uM": 2000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 5.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 30,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 34.9,
+      "published_vs_vehicle_p": 5.82021151697003e-07,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 41,
+      "combo": "GSK2126458 + Resveratrol",
+      "concentrations": "10uM + 1mM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Resveratrol",
+          "dose_uM": 1000.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 29,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 21.0,
+      "published_vs_vehicle_p": 0.0139321079443597,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 42,
+      "combo": "GSK2126458 + LY-294002",
+      "concentrations": "10uM + 50uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "LY-294002",
+          "dose_uM": 50.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 37,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 42.4,
+      "published_vs_vehicle_p": 3.33249615836753e-14,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 43,
+      "combo": "GSK2126458 + Forskolin",
+      "concentrations": "10uM + 10uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Forskolin",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 34,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 32.8,
+      "published_vs_vehicle_p": 2.95981971724017e-06,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    },
+    {
+      "row": 44,
+      "combo": "GSK2126458 + Doxycycline",
+      "concentrations": "10uM + 10uM",
+      "diet": "UV",
+      "date": "2024-02-23",
+      "solvent": "0.5% DMSO",
+      "concurrent_single": [
+        {
+          "name": "GSK2126458",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        },
+        {
+          "name": "Doxycycline",
+          "dose_uM": 10.0,
+          "source_rows": [],
+          "n": null,
+          "median": null
+        }
+      ],
+      "combo_n": 41,
+      "control_n": 110,
+      "control_median": 23.8,
+      "combo_median": 39.7,
+      "published_vs_vehicle_p": 2.35757056445483e-16,
+      "delta_days_vs_best": null,
+      "delta_pct_vs_best": null
+    }
+  ]
+}

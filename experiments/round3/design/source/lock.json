@@ -1,0 +1,55 @@
+{
+  "question": "Does ring face change local C40-ether-O to terminal-hydroxyl-O distance in fixed side-chain chemistry?",
+  "panel": [
+    [
+      "sirolimus",
+      "O",
+      "reference"
+    ],
+    [
+      "everolimus",
+      "OCCO",
+      "reference"
+    ],
+    [
+      "C3_linear",
+      "OCCCO",
+      "prior_control"
+    ],
+    [
+      "C4_linear",
+      "OCCCCO",
+      "prior_control"
+    ],
+    [
+      "ring_A",
+      "O[C@H]5C[C@H](O)C5",
+      "new_hypothesis"
+    ],
+    [
+      "ring_B",
+      "O[C@H]5C[C@@H](O)C5",
+      "new_hypothesis"
+    ],
+    [
+      "alkene_E",
+      "OC/C=C/CO",
+      "new_hypothesis"
+    ],
+    [
+      "alkene_Z",
+      "OC/C=C\\CO",
+      "new_hypothesis"
+    ]
+  ],
+  "seeds": [
+    8137,
+    43019,
+    62581
+  ],
+  "n_attempts": 64,
+  "rms_prune_A": 0.15,
+  "relative_energy_window_kcal": 5,
+  "gap_threshold_A": 0.4,
+  "rule": "No removal after geometry or registry results. Count all four hypotheses; deduplicate exact InChIKey and keep both stereochemical members of each connectivity. Detect ring cis/trans from signed substituent heights. Local gate passes only if trans minus cis median oxygen distance >=0.40 angstrom at each fixed seed. Compare complete InChIKey and same-connectivity PubChem separately. Whole-molecule biological activity, safety, novelty and fitness are unmeasured."
+}

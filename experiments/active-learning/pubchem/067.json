@@ -1,0 +1,9 @@
+{
+  "name": "fenbendazole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fenbendazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3334,
+  "MolecularFormula": "C15H13N3O2S",
+  "SMILES": "COC(=O)NC1=NC2=C(N1)C=C(C=C2)SC3=CC=CC=C3",
+  "InChIKey": "HDDSHPAODJUKPD-UHFFFAOYSA-N"
+}

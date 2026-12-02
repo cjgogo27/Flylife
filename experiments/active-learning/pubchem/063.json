@@ -1,0 +1,9 @@
+{
+  "name": "estriol",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/estriol/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5756,
+  "MolecularFormula": "C18H24O3",
+  "SMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1C[C@H]([C@@H]2O)O)CCC4=C3C=CC(=C4)O",
+  "InChIKey": "PROQIPRRNZUXQM-ZXXIGWHRSA-N"
+}

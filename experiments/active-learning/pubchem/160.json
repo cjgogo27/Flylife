@@ -1,0 +1,9 @@
+{
+  "name": "propentofylline",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/propentofylline/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4938,
+  "MolecularFormula": "C15H22N4O3",
+  "SMILES": "CCCN1C=NC2=C1C(=O)N(C(=O)N2C)CCCCC(=O)C",
+  "InChIKey": "RBQOQRRFDPXAGN-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "samotolisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/samotolisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 57519748,
+  "MolecularFormula": "C23H26N4O3",
+  "SMILES": "C[C@@H](CN1C2=C3C=C(C=CC3=NC=C2N(C1=O)C)C4=CC(=CN=C4)C(C)(C)O)OC",
+  "InChIKey": "ACCFLVVUVBJNGT-AWEZNQCLSA-N"
+}

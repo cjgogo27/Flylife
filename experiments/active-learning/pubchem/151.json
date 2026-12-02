@@ -1,0 +1,9 @@
+{
+  "name": "pictilisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pictilisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 17755052,
+  "MolecularFormula": "C23H27N7O3S2",
+  "SMILES": "CS(=O)(=O)N1CCN(CC1)CC2=CC3=C(S2)C(=NC(=N3)C4=C5C=NNC5=CC=C4)N6CCOCC6",
+  "InChIKey": "LHNIIDJUOCFXAP-UHFFFAOYSA-N"
+}

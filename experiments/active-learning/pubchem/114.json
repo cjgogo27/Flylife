@@ -1,0 +1,9 @@
+{
+  "name": "methimazole",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methimazole/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 1349907,
+  "MolecularFormula": "C4H6N2S",
+  "SMILES": "CN1C=CNC1=S",
+  "InChIKey": "PMRYVIKBURPHAH-UHFFFAOYSA-N"
+}

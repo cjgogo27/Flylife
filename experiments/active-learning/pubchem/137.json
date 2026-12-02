@@ -1,0 +1,9 @@
+{
+  "name": "nitroflurbiprofen",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nitroflurbiprofen/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 119387,
+  "MolecularFormula": "C19H20FNO5",
+  "SMILES": "CC(C1=CC(=C(C=C1)C2=CC=CC=C2)F)C(=O)OCCCCO[N+](=O)[O-]",
+  "InChIKey": "DLWSRGHNJVLJAH-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "azd-8835",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/azd-8835/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 76685059,
+  "MolecularFormula": "C22H31N9O3",
+  "SMILES": "CCN1C(=NC(=N1)C2CCN(CC2)C(=O)CCO)C3=CN=C(C(=N3)C4=NN=C(O4)C(C)(C)C)N",
+  "InChIKey": "ZGRDYKFVDCFJCZ-UHFFFAOYSA-N"
+}

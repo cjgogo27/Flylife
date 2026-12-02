@@ -1,0 +1,9 @@
+{
+  "name": "iproniazid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/iproniazid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3748,
+  "MolecularFormula": "C9H13N3O",
+  "SMILES": "CC(C)NNC(=O)C1=CC=NC=C1",
+  "InChIKey": "NYMGNSNKLVNMIA-UHFFFAOYSA-N"
+}

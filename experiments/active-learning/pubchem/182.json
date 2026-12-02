@@ -1,0 +1,9 @@
+{
+  "name": "sodium 4-phenylbutyrate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%204-phenylbutyrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5258,
+  "MolecularFormula": "C10H11NaO2",
+  "SMILES": "C1=CC=C(C=C1)CCCC(=O)[O-].[Na+]",
+  "InChIKey": "VPZRWNZGLKXFOE-UHFFFAOYSA-M"
+}

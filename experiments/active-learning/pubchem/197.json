@@ -1,0 +1,9 @@
+{
+  "name": "tadalafil",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tadalafil/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 110635,
+  "MolecularFormula": "C22H19N3O4",
+  "SMILES": "CN1CC(=O)N2[C@@H](C1=O)CC3=C([C@H]2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36",
+  "InChIKey": "WOXKDUGGOYFFRN-IIBYNOLFSA-N"
+}

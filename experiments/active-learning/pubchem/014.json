@@ -1,0 +1,9 @@
+{
+  "name": "altrenogest",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/altrenogest/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10041070,
+  "MolecularFormula": "C21H26O2",
+  "SMILES": "C[C@]12C=CC3=C4CCC(=O)C=C4CC[C@H]3[C@@H]1CC[C@]2(CC=C)O",
+  "InChIKey": "VWAUPFMBXBWEQY-ANULTFPQSA-N"
+}

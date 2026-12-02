@@ -1,0 +1,13 @@
+{
+  "date_utc": "2026-12-02T05:17:51.018827+00:00",
+  "status": "no_record",
+  "http": 404,
+  "cids": [],
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/fastidentity/smiles/cids/JSON?smiles=CO%5BC%40H%5D1C%5BC%40%40H%5D2CC%5BC%40%40H%5D%28C%29%5BC%40%40%5D%28O%29%28O2%29C%28%3DO%29C%28%3DO%29N2CCCC%5BC%40H%5D2C%28%3DO%29O%5BC%40H%5D%28%5BC%40H%5D%28C%29C%5BC%40%40H%5D2CC%5BC%40%40H%5D%28O%5BC%40%40H%5D3CC%5BC%40H%5D3O%29%5BC%40H%5D%28OC%29C2%29CC%28%3DO%29%5BC%40H%5D%28C%29%2FC%3DC%28%5CC%29%5BC%40%40H%5D%28O%29%5BC%40%40H%5D%28OC%29C%28%3DO%29%5BC%40H%5D%28C%29C%5BC%40H%5D%28C%29%2FC%3DC%2FC%3DC%2FC%3DC%2F1C&identity_type=same_connectivity",
+  "reply": {
+    "Fault": {
+      "Code": "PUGREST.NotFound",
+      "Message": "Identity search returned no hits"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "gsk1059615",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/gsk1059615/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 23582824,
+  "MolecularFormula": "C18H11N3O2S",
+  "SMILES": "C1=CC2=NC=CC(=C2C=C1/C=C\\3/C(=O)NC(=O)S3)C4=CC=NC=C4",
+  "InChIKey": "QDITZBLZQQZVEE-YBEGLDIGSA-N"
+}

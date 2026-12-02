@@ -1,0 +1,9 @@
+{
+  "name": "irbesartan",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/irbesartan/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3749,
+  "MolecularFormula": "C25H28N6O",
+  "SMILES": "CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5",
+  "InChIKey": "YOSHYTLCDANDAN-UHFFFAOYSA-N"
+}

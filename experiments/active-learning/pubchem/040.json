@@ -1,0 +1,9 @@
+{
+  "name": "chlorphenesin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorphenesin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 7697,
+  "MolecularFormula": "C9H11ClO3",
+  "SMILES": "C1=CC(=CC=C1OCC(CO)O)Cl",
+  "InChIKey": "MXOAEAUPQDYUQM-UHFFFAOYSA-N"
+}

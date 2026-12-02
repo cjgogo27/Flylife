@@ -1,0 +1,9 @@
+{
+  "name": "nemiralisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nemiralisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 49784002,
+  "MolecularFormula": "C26H28N6O",
+  "SMILES": "CC(C)N1CCN(CC1)CC2=CN=C(O2)C3=C4C=NNC4=CC(=C3)C5=C6C=CNC6=CC=C5",
+  "InChIKey": "MCIDWGZGWVSZMK-UHFFFAOYSA-N"
+}

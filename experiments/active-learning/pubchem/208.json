@@ -1,0 +1,9 @@
+{
+  "name": "tolfenamic acid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tolfenamic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 610479,
+  "MolecularFormula": "C14H12ClNO2",
+  "SMILES": "CC1=C(C=CC=C1Cl)NC2=CC=CC=C2C(=O)O",
+  "InChIKey": "YEZNLOUZAIOMLT-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "sodium butyrate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%20butyrate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5222465,
+  "MolecularFormula": "C4H7NaO2",
+  "SMILES": "CCCC(=O)[O-].[Na+]",
+  "InChIKey": "MFBOGIVSZKQAPD-UHFFFAOYSA-M"
+}

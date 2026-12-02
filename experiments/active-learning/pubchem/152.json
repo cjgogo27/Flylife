@@ -1,0 +1,9 @@
+{
+  "name": "pioglitazone hydrochloride",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/pioglitazone%20hydrochloride/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 60560,
+  "MolecularFormula": "C19H21ClN2O3S",
+  "SMILES": "CCC1=CN=C(C=C1)CCOC2=CC=C(C=C2)CC3C(=O)NC(=O)S3.Cl",
+  "InChIKey": "GHUUBYQTCDQWRA-UHFFFAOYSA-N"
+}

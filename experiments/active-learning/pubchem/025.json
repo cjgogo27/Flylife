@@ -1,0 +1,9 @@
+{
+  "name": "berberine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/berberine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 2353,
+  "MolecularFormula": "C20H18NO4+",
+  "SMILES": "COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC",
+  "InChIKey": "YBHILYKTIRIUTE-UHFFFAOYSA-N"
+}

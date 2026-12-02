@@ -1,0 +1,9 @@
+{
+  "name": "dehydroepiandrosterone (dhea)",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dehydroepiandrosterone%20%28dhea%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5881,
+  "MolecularFormula": "C19H28O2",
+  "SMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CC=C4[C@@]3(CC[C@@H](C4)O)C",
+  "InChIKey": "FMGSKLZLMKYGDP-USOAJAOKSA-N"
+}

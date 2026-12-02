@@ -1,0 +1,9 @@
+{
+  "name": "mianserin hcl",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mianserin%20hcl/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 68551,
+  "MolecularFormula": "C18H21ClN2",
+  "SMILES": "CN1CCN2C(C1)C3=CC=CC=C3CC4=CC=CC=C42.Cl",
+  "InChIKey": "YNPFMWCWRVTGKJ-UHFFFAOYSA-N"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "u0126-etoh",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/u0126-etoh/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 16220066,
+  "MolecularFormula": "C20H22N6OS2",
+  "SMILES": "CCO.C1=CC=C(C(=C1)N)S/C(=C(/C(=C(/SC2=CC=CC=C2N)\\N)/C#N)\\C#N)/N",
+  "InChIKey": "CFQULUVMLGZVAF-OYJDLGDISA-N"
+}

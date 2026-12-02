@@ -1,0 +1,9 @@
+{
+  "name": "fucoxanthin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fucoxanthin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281239,
+  "MolecularFormula": "C42H58O6",
+  "SMILES": "C/C(=C\\C=C\\C=C(/C)\\C=C\\C=C(/C)\\C(=O)C[C@]12[C@](O1)(C[C@H](CC2(C)C)O)C)/C=C/C=C(\\C)/C=C=C3[C@](C[C@H](CC3(C)C)OC(=O)C)(C)O",
+  "InChIKey": "SJWWTRQNNRNTPU-ABBNZJFMSA-N"
+}

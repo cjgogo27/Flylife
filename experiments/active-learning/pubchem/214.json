@@ -1,0 +1,9 @@
+{
+  "name": "trolox",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/trolox/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 40634,
+  "MolecularFormula": "C14H18O4",
+  "SMILES": "CC1=C(C2=C(CCC(O2)(C)C(=O)O)C(=C1O)C)C",
+  "InChIKey": "GLEVLJDDWXEYCO-UHFFFAOYSA-N"
+}

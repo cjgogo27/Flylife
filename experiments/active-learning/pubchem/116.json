@@ -1,0 +1,9 @@
+{
+  "name": "methotrexate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methotrexate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 126941,
+  "MolecularFormula": "C20H22N8O5",
+  "SMILES": "CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+  "InChIKey": "FBOZXECLQNJBKD-ZDUSSCGKSA-N"
+}

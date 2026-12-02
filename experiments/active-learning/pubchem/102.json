@@ -1,0 +1,9 @@
+{
+  "name": "linperlisib",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/linperlisib/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 91754520,
+  "MolecularFormula": "C28H37FN6O5S",
+  "SMILES": "CC(C)(C1CCN(CC1)CC2=C3C(=CC(=C2)F)C(=NC(=N3)N4CCOCC4)C5=CC(=C(N=C5)OC)NS(=O)(=O)C)O",
+  "InChIKey": "NVWKNQGHVMMAJW-UHFFFAOYSA-N"
+}

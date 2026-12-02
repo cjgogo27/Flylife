@@ -1,0 +1,9 @@
+{
+  "name": "metergoline",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/metergoline/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 28693,
+  "MolecularFormula": "C25H29N3O2",
+  "SMILES": "CN1C[C@@H](C[C@H]2[C@H]1CC3=CN(C4=CC=CC2=C34)C)CNC(=O)OCC5=CC=CC=C5",
+  "InChIKey": "WZHJKEUHNJHDLS-QTGUNEKASA-N"
+}

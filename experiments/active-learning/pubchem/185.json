@@ -1,0 +1,9 @@
+{
+  "name": "sodium thiosulfate",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sodium%20thiosulfate/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 24477,
+  "MolecularFormula": "Na2O3S2",
+  "SMILES": "[O-]S(=O)(=S)[O-].[Na+].[Na+]",
+  "InChIKey": "AKHNMLFCWUSKQB-UHFFFAOYSA-L"
+}

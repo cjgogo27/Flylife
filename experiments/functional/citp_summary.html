@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      
+      <title>CITP Data Portal – Lifespan Summary Statistics</title>
+      
+      <!-- https://cdn.datatables.net/2.1.8/css/dataTables.dataTables.css -->
+      <link rel="stylesheet" href="/static/styles/dataTables.dataTables.css" type="text/css" />
+      <!-- https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css -->
+      <link rel="stylesheet" href="/static/styles/bootstrap.min.css" type="text/css" />
+      <!-- https://cdn.datatables.net/v/bs4/dt-1.13.5/datatables.min.css -->
+      <link rel="stylesheet" href="/static/styles/datatables.min.css" type="text/css" />
+      <!-- https://cdn.datatables.net/buttons/1.6.4/css/buttons.dataTables.min.css -->
+      <link rel="stylesheet" href="/static/styles/buttons.dataTables.min.css" type="text/css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" type="text/css" />
+      <link rel="stylesheet" href="/static/styles/portal.css" type="text/css" />
+      <link rel="stylesheet" href="/static/styles/navbar.css" type="text/css" />
+      <link rel="shortcut icon" href="/static/images/favicon.ico" />
+      
+<style>
+   div.dataTables_wrapper {
+   margin-right: 3em;
+   margin-left: 3em;
+   }
+   .length-menu {
+   margin-top: 2px;       
+   }
+</style>
+
+      <!-- https://code.jquery.com/jquery-3.7.1.js -->
+      <script src="/static/scripts/jquery-3.7.1.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/2.1.8/js/dataTables.js -->
+      <script src="/static/scripts/dataTables.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/2.1.8/js/dataTables.bootstrap.js -->
+      <script src="/static/scripts/dataTables.bootstrap.js" type="text/javascript"></script>
+      <!-- https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js -->
+      <script src="/static/scripts/bootstrap.min.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/v/bs4/dt-1.13.5/datatables.min.js -->
+      <script src="/static/scripts/datatables.min.js" type="text/javascript"></script>
+      <!-- https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js -->
+      <script src="/static/scripts/jszip.min.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/buttons/1.6.4/js/dataTables.buttons.min.js -->
+      <script src="/static/scripts/dataTables.buttons.min.js" type="text/javascript"></script>
+      <!-- https://cdn.datatables.net/buttons/1.6.5/js/buttons.html5.min.js -->
+      <script src="/static/scripts/buttons.html5.min.js" type="text/javascript"></script>
+      <script src="https://kit.fontawesome.com/7ffdf4acfc.js" type="text/javascript" crossorigin="anonymous"></script>
+   </head>
+   <!-- Google tag (gtag.js) -->
+   <script async src="https://www.googletagmanager.com/gtag/js?id=G-32TWVYYEEZ"></script>
+   <script>
+     window.dataLayer = window.dataLayer || [];
+     function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+
+     gtag('config', 'G-32TWVYYEEZ');
+   </script>
+   <body>
+      <div id="navbar-wrap">
+   <nav class="navbar navbar-light">
+      <div class="container-fluid">
+         <div class="navbar-header">
+            <a href="/home">
+            <img src="/static/images/citp_logo.png" alt="CITP logo">
+            </a>
+         </div>
+         <ul class="nav navbar-nav nav-top">
+            <li><a href="/home">CITP Home</a></li>
+            <li><a href="/research">Research</a></li>
+            <li><a href="/people">People</a></li>
+            <li><a href="/publications">Publications</a></li>
+            <li><a href="/submissions">Submit</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/portal">Data Portal</a></li>
+         </ul>
+      </div>
+   </nav>
+</div>
+      <div id="nav-btn-row">
+         <button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/home'">Portal Home</button>
+         <span class="btn-group"><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/dataset'">Lifespan Datasets</button><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/summary'">Summary Stats</button></span>
+         <span class="btn-group"><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/compound'">Compounds</button><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/strain'">Strains</button></span>
+         <span class="btn-group"><button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/rnaseq'">RNA-seq</button></span>
+         <button class="btn btn-primary btn-xs" onclick="window.location.href='/portal/info'"><i class="fa-solid fa-circle-info"></i></button>
+      </div>
+      <h2>Lifespan Summary Statistics</h2>
+      
+
+<div>
+   
+   <span>
+   
+   
+   </span>
+</div>
+<div id="main">
+   <table id="data" class="display compact nowrap" style="width: 100%;">
+      <thead>
+         <tr>
+            <th>Publication</th>
+            <th>Lab</th>
+            <th>Test Sites</th>
+            <th>Species</th>
+            <th>Strain</th>
+            <th>Compound</th>
+            <th>Symbol</th>
+            <th>Compound</th>
+            <th>Concentration</th>
+            <th>comp_n_dead</th>
+            <th>comp_n_censored</th>
+            <th>comp_n_total</th>
+            <th>comp_median</th>
+            <th>comp_LCL_95</th>
+            <th>comp_UCL_95</th>
+            <th>comp_mean</th>
+            <th>comp_se_mean</th>
+            <th>comp_quantile_90</th>
+            <th>ctrl_n_dead</th>
+            <th>ctrl_n_censored</th>
+            <th>ctrl_n_total</th>
+            <th>ctrl_median</th>
+            <th>ctrl_LCL_95</th>
+            <th>ctrl_UCL_95</th>
+            <th>ctrl_mean</th>
+            <th>ctrl_se_mean</th>
+            <th>ctrl_quantile_90</th>
+            <th>%Δ Median</th>
+            <th>%Δ Mean</th>
+            <th>%Δ Max</th>
+            <th>CPH P-value</th>
+            <th>Significant</th>
+            <th>Replication</th>
+            <th>doi</th>
+            <th>dataset_name</th>
+            <th>set_name</th>
+            <th>experiment_type</th>
+            <th>Manuscript ID</th>
+            <th>Replication</th>
+         </tr>
+      </thead>
+   </table>
+</div>
+<div id="bottom-info">
+   <p><em>Statistical significance based on p-value &le; 0.05 from Cox Proportional Hazards modeling.</em></p>
+   <p>
+      <em>
+      <span style="font-size: smaller; color: #ffcc33;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> replicated across multiple labs
+      <span style="font-size: smaller; color: #ffcc33; margin-left: 16px;"><i class="fas fa-star"></i><i class="fas fa-star"></i></span> replicated in a single lab
+      <span style="font-size: smaller; color: #ffcc33; margin-left: 16px;"><i class="fas fa-star"></i></span> unreplicated in a single lab, preliminary
+      </em>
+   </p>
+   <p><em><i class="fa-solid fa-circle-info"></i> To sort by multiple columns, SHIFT-click the column headings.</em></p>
+</div>
+<div style="text-align: center;">
+   <button style="margin-top: 1.5em;" type="button" class="btn btn-primary btn-xs" data-toggle="modal" data-target="#ackModal">Acknowledging the CITP</button>
+</div>
+<!-- Modal -->
+<div class="modal fade" id="ackModal" tabindex="-1" role="dialog" aria-hidden="true">
+   <div class="modal-dialog" role="document">
+      <div class="modal-content">
+         <div class="modal-body">
+            <p>Acknowledging the CITP in your publications will help us maintain our funding. Please use the following statement in any publications in which you used data obtained from the CITP, including the grant numbers: <strong>"Some data were downloaded from the CITP Data Portal (citpaging.org), which is supported by funding from NIH's NIA Division of Aging Biology grants (U01 AG045844, U01 AG045864, U01 AG045829, and U24 AG056052)."</strong></p>
+         </div>
+         <div class="modal-footer" style="text-align: center;">
+            <button type="button" class="btn btn-danger btn-sm" data-dismiss="modal">Close</button>
+         </div>
+      </div>
+   </div>
+</div>
+<script type="text/javascript">
+   $(document).ready(function () {
+      var table = $("#data").DataTable({
+         searching: true,
+         paging: true,
+         pageLength: -1,
+         lengthMenu: [ [-1, 20], ["All", 20]],
+         ordering: true,
+         scrollX: true,
+         scrollY: window.innerHeight - 540,
+         scrollCollapse: true,
+         autoWidth: true,
+         dom: 'Bfrt<"row"<"col-sm-4 length-menu"l><"col-sm-4"i><"col-sm-4"p>>',
+         ajax: {
+            url: "/static/data_tables/summary.json",
+            dataSrc: ""
+         },
+         columns: [{
+               data: "author",
+               render: function (data, type, row, meta) {
+                  if (type === "display") {
+                     data = data.replace("et al.", "<em>et al.</em>");
+                     pubDoi = row.doi;
+                     if (!pubDoi.startsWith("unpublished")) {
+                       pubUrl = "https://www.doi.org/" + pubDoi;
+                     } else {
+                       pubUrl = "https://www.micropublication.org/";
+                     }
+                     data = '<a href="' + pubUrl + '" target="new" data-toggle="tooltip" data-placement="right" title="View article at ' + row.journal + '">' + data + ' (' + row.year + ')</a>';
+                  }
+                  return data;
+               }
+            },
+            {
+               data: "Labs"
+            },
+            {
+               data: "Test_sites"
+            },
+            {
+               data: "Species",
+               render: function (data, type, row, meta) {
+                  if (type === "display") {
+                     data = '<em>' + data + '</em>';
+                  }
+                  return data;
+               }
+            },
+            {
+               data: "Strain",
+               render: function (data, type, row, meta) {
+                  if (type === "display") {
+                     data = '<a href="/portal/page/strain/' + data + '">' + data + '</a>';
+                  }
+                  return data;
+               }
+            },
+            {
+               data: "comp_display_name",
+               render: function (data, type, row, meta) {
+                  if (type === "display") {
+                     data = '<a href="/portal/page/comp/' + row.comp_abbr + '">' + data + '</a>';
+                  }
+                  return data;
+               }
+            },
+            {
+               data: "comp_abbr"
+            },
+            {
+               data: "Compound"
+            },
+            {
+               data: "Concentration"
+            },
+            {
+               data: "comp_n_dead"
+            },
+            {
+               data: "comp_n_censored"
+            },
+            {
+               data: "comp_n_total"
+            },
+            {
+               data: "comp_median"
+            },
+            {
+               data: "comp_LCL_95"
+            },
+            {
+               data: "comp_UCL_95"
+            },
+            {
+               data: "comp_mean",
+               render: DataTable.render.number("", ".", 2)
+            },
+            {
+               data: "comp_se_mean",
+               render: DataTable.render.number("", ".", 2)
+            },
+            {
+               data: "comp_quantile_90"
+            },
+            {
+               data: "ctrl_n_dead"
+            },
+            {
+               data: "ctrl_n_censored"
+            },
+            {
+               data: "ctrl_n_total"
+            },
+            {
+               data: "ctrl_median"
+            },
+            {
+               data: "ctrl_LCL_95"
+            },
+            {
+               data: "ctrl_UCL_95"
+            },
+            {
+               data: "ctrl_mean",
+               render: DataTable.render.number("", ".", 2)
+            },
+            {
+               data: "ctrl_se_mean",
+               render: DataTable.render.number("", ".", 2)
+            },
+            {
+               data: "ctrl_quantile_90"
+            },
+            {
+               data: "pct_change_median",
+               render: DataTable.render.number("", ".", 1)
+            },
+            {
+               data: "pct_change_mean",
+               render: DataTable.render.number("", ".", 1)
+            },
+            {
+               data: "pct_change_max",
+               render: DataTable.render.number("", ".", 1)
+            },
+            {
+               data: {
+                  _: "CPH_p_value.display",
+                  sort: "CPH_p_value.sort"
+               }
+            },
+            {
+               data: "Significant"
+            },
+            {
+               data: "Quality",
+               render: function (data, type, row, meta) {
+                  if (type === "display") {
+                     if (data) {
+                        data = data.replaceAll('*', '<i class="fas fa-star"></i>');
+                        data = '<span style="font-size: smaller; color: #ffcc33;">' + data + '</span>';
+                     } else {
+                        data = data;   
+                     }
+                  }
+                  return data;
+               }
+            },
+            {
+               data: "doi"
+            },
+            {
+               data: "dataset_name"
+            },
+            {
+               data: "set_name"
+            },
+            {
+               data: "experiment_type"
+            },
+            {
+               data: "manuscript_id"
+            },
+            {
+               data: "Quality"
+            }
+         ],
+         buttons: {
+            buttons: [{
+               extend: "excel",
+               text: "Export Table",
+               className: "excelButton",
+               titleAttr: "Export summary statistics table in XLSX format",
+               exportOptions: {
+                  columns: [2, 3, 4, 7, 8, 9, 27, 28, 29, 30, 31, 38, 33, 34, 35, 36]
+               }
+            },{
+               extend: "excel",
+               text: "Export with Raw Stats",
+               className: "excelButton",
+               titleAttr: "Export summary statistics table in XLSX format",
+               exportOptions: {
+                  columns: [1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 38, 33, 34, 35, 36]
+               }
+            }],
+            dom: {
+               button: {
+                  className: "btn btn-info"
+               }
+            }
+         },
+         order: [],
+         columnDefs: [{
+               targets: [1, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 33, 34, 35, 36, 37, 38],
+               visible: false
+            },
+            {
+               targets: [2, 30, 31, 32],
+               className: "dt-center"
+            },
+            {
+               targets: [8, 27, 28, 29],
+               className: "dt-right"
+            }
+         ],
+         drawCallback: function (settings) {
+            $('[data-toggle="tooltip"]').tooltip();
+         }
+      });
+      if ("9000") {
+         table.column(37).search("^" + "9000" + "$", true, false, true).draw();
+      } else if ("" !== "" && "" !== "" && "" !== "") {
+         table.column(34).search("^" + "" + "$", true, false, true);
+         table.column(6).search("^" + "" + "$", true, false, true);
+         table.column(4).search("^" + "" + "$", true, false, true).draw();
+      } else if ("" !== "") {
+         table.column(34).search("^" + "" + "$", true, false, true).draw();
+      } else if ("" !== "") {
+         table.column(6).search("^" + "" + "$", true, false, true).draw();
+      } else if ("" !== "") {
+         table.column(4).search("^" + "" + "$", true, false, true).draw();
+      }
+   });
+</script>
+
+   </body>
+</html>

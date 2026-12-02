@@ -1,0 +1,9 @@
+{
+  "name": "metoclopramide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/metoclopramide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 4168,
+  "MolecularFormula": "C14H22ClN3O2",
+  "SMILES": "CCN(CC)CCNC(=O)C1=CC(=C(C=C1OC)N)Cl",
+  "InChIKey": "TTWJBBZEZQICBI-UHFFFAOYSA-N"
+}

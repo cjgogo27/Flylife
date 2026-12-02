@@ -1,0 +1,9 @@
+{
+  "name": "medetomidine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/medetomidine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 68602,
+  "MolecularFormula": "C13H16N2",
+  "SMILES": "CC1=C(C(=CC=C1)C(C)C2=CN=CN2)C",
+  "InChIKey": "CUHVIMMYOGQXCV-UHFFFAOYSA-N"
+}

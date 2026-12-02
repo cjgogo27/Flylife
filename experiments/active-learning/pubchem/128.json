@@ -1,0 +1,9 @@
+{
+  "name": "mycophenolic acid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mycophenolic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 446541,
+  "MolecularFormula": "C17H20O6",
+  "SMILES": "CC1=C2COC(=O)C2=C(C(=C1OC)C/C=C(\\C)/CCC(=O)O)O",
+  "InChIKey": "HPNSFSBZBAHARI-RUDMXATFSA-N"
+}

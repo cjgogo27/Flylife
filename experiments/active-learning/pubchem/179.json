@@ -1,0 +1,9 @@
+{
+  "name": "sgc-cbp30",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sgc-cbp30/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 72201027,
+  "MolecularFormula": "C28H33ClN4O3",
+  "SMILES": "CC1=C(C(=NO1)C)C2=CC3=C(C=C2)N(C(=N3)CCC4=CC(=C(C=C4)OC)Cl)C[C@H](C)N5CCOCC5",
+  "InChIKey": "GEPYBHCJBORHCE-SFHVURJKSA-N"
+}

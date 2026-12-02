@@ -1,0 +1,9 @@
+{
+  "name": "abt-263 (navitoclax)",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/abt-263%20%28navitoclax%29/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 24978538,
+  "MolecularFormula": "C47H55ClF3N5O6S3",
+  "SMILES": "CC1(CCC(=C(C1)CN2CCN(CC2)C3=CC=C(C=C3)C(=O)NS(=O)(=O)C4=CC(=C(C=C4)N[C@H](CCN5CCOCC5)CSC6=CC=CC=C6)S(=O)(=O)C(F)(F)F)C7=CC=C(C=C7)Cl)C",
+  "InChIKey": "JLYAXFNOILIKPP-KXQOOQHDSA-N"
+}

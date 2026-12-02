@@ -1,0 +1,9 @@
+{
+  "name": "dichlorophen",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/dichlorophen/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 3037,
+  "MolecularFormula": "C13H10Cl2O2",
+  "SMILES": "C1=CC(=C(C=C1Cl)CC2=C(C=CC(=C2)Cl)O)O",
+  "InChIKey": "MDNWOSOZYLHTCG-UHFFFAOYSA-N"
+}

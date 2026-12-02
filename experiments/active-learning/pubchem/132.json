@@ -1,0 +1,9 @@
+{
+  "name": "nebivolol",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nebivolol/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 71301,
+  "MolecularFormula": "C22H25F2NO4",
+  "SMILES": "C1CC2=C(C=CC(=C2)F)OC1C(CNCC(C3CCC4=C(O3)C=CC(=C4)F)O)O",
+  "InChIKey": "KOHIRBRYDXPAMZ-UHFFFAOYSA-N"
+}

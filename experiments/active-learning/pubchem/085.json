@@ -1,0 +1,5 @@
+{
+  "name": "inulin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/inulin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "not_found"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "milbemycin oxime",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/milbemycin%20oxime/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 20056431,
+  "MolecularFormula": "C63H88N2O14",
+  "SMILES": "CC[C@@H]1[C@H](CC[C@@]2(O1)C[C@@H]3C[C@H](O2)C/C=C(/C[C@H](/C=C/C=C/4\\CO[C@H]\\5[C@@]4([C@@H](C=C(/C5=N/O)C)C(=O)O3)O)C)\\C)C.C[C@H]1CC[C@]2(C[C@@H]3C[C@H](O2)C/C=C(/C[C@H](/C=C/C=C/4\\CO[C@H]\\5[C@@]4([C@@H](C=C(/C5=N/O)C)C(=O)O3)O)C)\\C)O[C@@H]1C",
+  "InChIKey": "CKVMAPHTVCTEMM-ALPQRHTBSA-N"
+}

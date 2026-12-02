@@ -1,0 +1,9 @@
+{
+  "name": "bacitracin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bacitracin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10909430,
+  "MolecularFormula": "C66H103N17O16S",
+  "SMILES": "CC[C@H](C)[C@H]1C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)NCCCC[C@@H](C(=O)N[C@@H](C(=O)N1)CCCN)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]2CSC(=N2)[C@H]([C@@H](C)CC)N)CC(=O)N)CC(=O)O)CC3=CN=CN3)CC4=CC=CC=C4",
+  "InChIKey": "CLKOFPXJLQSYAH-ABRJDSQDSA-N"
+}

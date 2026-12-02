@@ -1,0 +1,5 @@
+population	sex	n_control	n_rapa	n_tram	n_both	p_versus_rapa	p_versus_tram	iut_upper	holm_upper	is_strict_bound
+lifespan	female	52	51	51	51	0.0004	<0.0001	0.0004	0.0008	False
+lifespan	male	52	52	52	51	0.0283	0.0006	0.0283	0.0283	False
+pooled	female	100	98	98	98	<0.0001	<0.0001	0.0001	0.0002	True
+pooled	male	121	120	121	120	0.0009	<0.0001	0.0009	0.0009	False

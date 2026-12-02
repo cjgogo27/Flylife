@@ -1,0 +1,9 @@
+{
+  "name": "l-citrulline",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/l-citrulline/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 9750,
+  "MolecularFormula": "C6H13N3O3",
+  "SMILES": "C(C[C@@H](C(=O)O)N)CNC(=O)N",
+  "InChIKey": "RHGKLRLOHDJJDR-BYPYZUCNSA-N"
+}

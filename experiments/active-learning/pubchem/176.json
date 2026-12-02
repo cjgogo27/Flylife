@@ -1,0 +1,9 @@
+{
+  "name": "selegiline",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/selegiline/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 26757,
+  "MolecularFormula": "C13H17N",
+  "SMILES": "C[C@H](CC1=CC=CC=C1)N(C)CC#C",
+  "InChIKey": "MEZLKOACVSPNER-GFCCVEGCSA-N"
+}

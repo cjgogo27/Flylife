@@ -1,0 +1,9 @@
+{
+  "name": "vorinostat",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/vorinostat/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5311,
+  "MolecularFormula": "C14H20N2O3",
+  "SMILES": "C1=CC=C(C=C1)NC(=O)CCCCCCC(=O)NO",
+  "InChIKey": "WAEXFXRVDQXREF-UHFFFAOYSA-N"
+}

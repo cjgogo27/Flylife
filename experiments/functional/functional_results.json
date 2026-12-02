@@ -1,0 +1,278 @@
+{
+  "input_manifest": [
+    {
+      "local_file": "glae196_suppl_supplementary_tables.xlsx",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11374883/supplementaryFiles",
+      "sha256": "15e3348b1851398d820958cb7b4e098e4952a95d5e1f9356fa74bd366815505e"
+    },
+    {
+      "local_file": "citp_raw.csv",
+      "source": "https://citpaging.org/static/downloads/by_dataset/citp_dataset_ATRA_computational_predictions.csv",
+      "sha256": "aaeecfc82faeb010cfb1f2693218525e4ab767574df649fd99537e8c9862c4d6"
+    },
+    {
+      "local_file": "citp_summary.json",
+      "source": "https://citpaging.org/static/data_tables/summary.json",
+      "sha256": "2bbb5e9b5435a6bd63a5191c25a0edc13743e624f7dc69e0bd300561da3f1fcd"
+    }
+  ],
+  "environment": {
+    "python": "3.12.5",
+    "scipy": "1.17.1",
+    "numpy": "2.0.2",
+    "pandas": "2.2.3",
+    "openpyxl": "3.1.5"
+  },
+  "discovery": {
+    "control": {
+      "n": 104,
+      "events": 98,
+      "censored": 6,
+      "km_median_days": 21.0,
+      "km_mean_days": 21.787962144283984,
+      "mean_change_vs_vehicle_pct": 0.0
+    },
+    "rapamycin": {
+      "n": 113,
+      "events": 100,
+      "censored": 13,
+      "km_median_days": 25.0,
+      "km_mean_days": 25.045562832371154,
+      "mean_change_vs_vehicle_pct": 14.951378502104617
+    },
+    "temsirolimus": {
+      "n": 103,
+      "events": 95,
+      "censored": 8,
+      "km_median_days": 25.0,
+      "km_mean_days": 24.805721087676226,
+      "mean_change_vs_vehicle_pct": 13.850579156545596
+    },
+    "everolimus": {
+      "n": 96,
+      "events": 89,
+      "censored": 7,
+      "km_median_days": 25.0,
+      "km_mean_days": 23.284623397435897,
+      "mean_change_vs_vehicle_pct": 6.869211738301817
+    }
+  },
+  "discovery_direct_tests_vs_rapamycin": {
+    "temsirolimus": {
+      "stratified_chi_square": 0.0918866180207976,
+      "unadjusted_two_sided_p": 0.7617922741990055,
+      "holm_two_sided_p": 0.7617922741990055,
+      "mean_difference_candidate_minus_parent_days": -0.23984174469492814
+    },
+    "everolimus": {
+      "stratified_chi_square": 4.743191262083455,
+      "unadjusted_two_sided_p": 0.029414459524875848,
+      "holm_two_sided_p": 0.058828919049751696,
+      "mean_difference_candidate_minus_parent_days": -1.7609394349352563
+    }
+  },
+  "external": [
+    {
+      "compound": "temsirolimus",
+      "concentration_uM": 1.0,
+      "trials": [
+        "PS_031221",
+        "PS_092120"
+      ],
+      "comp": {
+        "n": 315,
+        "events": 223,
+        "censored": 92,
+        "km_median_days": 17.0,
+        "km_mean_days": 16.62533517683832
+      },
+      "ctrl": {
+        "n": 602,
+        "events": 553,
+        "censored": 49,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.063620124429285
+      },
+      "mean_change_pct": 3.4968148403533794,
+      "median_change_pct": 6.25,
+      "portal_Cox_p_as_reported": "0.9997"
+    },
+    {
+      "compound": "temsirolimus",
+      "concentration_uM": 10.0,
+      "trials": [
+        "PS_031221",
+        "PS_092120"
+      ],
+      "comp": {
+        "n": 312,
+        "events": 215,
+        "censored": 97,
+        "km_median_days": 17.0,
+        "km_mean_days": 17.02700987430859
+      },
+      "ctrl": {
+        "n": 602,
+        "events": 553,
+        "censored": 49,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.063620124429285
+      },
+      "mean_change_pct": 5.997338971021837,
+      "median_change_pct": 6.25,
+      "portal_Cox_p_as_reported": "0.2692"
+    },
+    {
+      "compound": "temsirolimus",
+      "concentration_uM": 20.0,
+      "trials": [
+        "PS_031221",
+        "PS_092120"
+      ],
+      "comp": {
+        "n": 302,
+        "events": 276,
+        "censored": 26,
+        "km_median_days": 17.0,
+        "km_mean_days": 16.763147499063948
+      },
+      "ctrl": {
+        "n": 602,
+        "events": 553,
+        "censored": 49,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.063620124429285
+      },
+      "mean_change_pct": 4.354730560210607,
+      "median_change_pct": 6.25,
+      "portal_Cox_p_as_reported": "0.9998"
+    },
+    {
+      "compound": "temsirolimus",
+      "concentration_uM": 30.0,
+      "trials": [
+        "PS_031221",
+        "PS_092120"
+      ],
+      "comp": {
+        "n": 302,
+        "events": 254,
+        "censored": 48,
+        "km_median_days": 17.0,
+        "km_mean_days": 17.462845118146447
+      },
+      "ctrl": {
+        "n": 602,
+        "events": 553,
+        "censored": 49,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.063620124429285
+      },
+      "mean_change_pct": 8.710520934127697,
+      "median_change_pct": 6.25,
+      "portal_Cox_p_as_reported": "0.0888"
+    },
+    {
+      "compound": "everolimus",
+      "concentration_uM": 1.0,
+      "trials": [
+        "PS_100220",
+        "PS_100520"
+      ],
+      "comp": {
+        "n": 264,
+        "events": 177,
+        "censored": 87,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.87044407522605
+      },
+      "ctrl": {
+        "n": 608,
+        "events": 562,
+        "censored": 46,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.55790270482529
+      },
+      "mean_change_pct": 1.8875661729168325,
+      "median_change_pct": 0.0,
+      "portal_Cox_p_as_reported": "0.9192"
+    },
+    {
+      "compound": "everolimus",
+      "concentration_uM": 10.0,
+      "trials": [
+        "PS_100220",
+        "PS_100520"
+      ],
+      "comp": {
+        "n": 269,
+        "events": 250,
+        "censored": 19,
+        "km_median_days": 17.0,
+        "km_mean_days": 16.892884074881625
+      },
+      "ctrl": {
+        "n": 608,
+        "events": 562,
+        "censored": 46,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.55790270482529
+      },
+      "mean_change_pct": 2.0230905811441824,
+      "median_change_pct": 6.25,
+      "portal_Cox_p_as_reported": "0.7322"
+    },
+    {
+      "compound": "everolimus",
+      "concentration_uM": 20.0,
+      "trials": [
+        "PS_100220",
+        "PS_100520"
+      ],
+      "comp": {
+        "n": 268,
+        "events": 250,
+        "censored": 18,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.779203710582493
+      },
+      "ctrl": {
+        "n": 608,
+        "events": 562,
+        "censored": 46,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.55790270482529
+      },
+      "mean_change_pct": 1.3365279993625911,
+      "median_change_pct": 0.0,
+      "portal_Cox_p_as_reported": "0.9087"
+    },
+    {
+      "compound": "everolimus",
+      "concentration_uM": 25.0,
+      "trials": [
+        "PS_100220",
+        "PS_100520"
+      ],
+      "comp": {
+        "n": 270,
+        "events": 255,
+        "censored": 15,
+        "km_median_days": 17.0,
+        "km_mean_days": 16.921748681333874
+      },
+      "ctrl": {
+        "n": 608,
+        "events": 562,
+        "censored": 46,
+        "km_median_days": 16.0,
+        "km_mean_days": 16.55790270482529
+      },
+      "mean_change_pct": 2.1974158381940168,
+      "median_change_pct": 6.25,
+      "portal_Cox_p_as_reported": "0.8045"
+    }
+  ],
+  "external_concurrent_parent": false,
+  "external_matching_unique_animals": 3512
+}

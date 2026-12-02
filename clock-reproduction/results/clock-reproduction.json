@@ -1,0 +1,63 @@
+{
+  "per_panel": {
+    "S4": {
+      "published_rows": 480,
+      "matched": 480,
+      "mean_absolute_discrepancy_years": 1.7586662015567356e-09,
+      "max_absolute_discrepancy_years": 2.2505702190755983e-08
+    },
+    "2d": {
+      "published_rows": 51,
+      "matched": 51,
+      "mean_absolute_discrepancy_years": 4.26911626746852e-09,
+      "max_absolute_discrepancy_years": 2.2505702190755983e-08
+    },
+    "3a": {
+      "published_rows": 76,
+      "matched": 76,
+      "mean_absolute_discrepancy_years": 4.77582818613735e-09,
+      "max_absolute_discrepancy_years": 7.117959910374339e-08
+    }
+  },
+  "model_recalculated": {
+    "Train": {
+      "n": 306,
+      "mean_absolute_error_years": 3.29325161420025,
+      "median_absolute_error_years": 2.3443069697193977,
+      "root_mean_squared_error_years": 4.784367917323018
+    },
+    "Test": {
+      "n": 105,
+      "mean_absolute_error_years": 9.62679010656955,
+      "median_absolute_error_years": 5.382751216922301,
+      "root_mean_squared_error_years": 15.735327584966688
+    }
+  },
+  "model_fig1c": {
+    "Train": {
+      "n": 306,
+      "mean_absolute_error_years": 3.293251614193771,
+      "median_absolute_error_years": 2.344306970862,
+      "root_mean_squared_error_years": 4.78436791732529
+    },
+    "Test": {
+      "n": 105,
+      "mean_absolute_error_years": 9.626790106420492,
+      "median_absolute_error_years": 5.382751217741699,
+      "root_mean_squared_error_years": 15.735327584642057
+    }
+  },
+  "process_selection_compared": true,
+  "fixed_but_not_selected": [],
+  "selected_but_not_fixed": [],
+  "all_reference_rows_mapped": true,
+  "cohort_counts_match": true,
+  "n_all_samples": 1850,
+  "n_unique_samples_compared_to_published_per_sample": 556,
+  "n_by_role_in_applied": {
+    "Train": 306,
+    "Test": 158,
+    "Application": 1386
+  },
+  "model_sha256": "db783382b068e78ca188a385eeecef5f8855ce1c53a5377fc840cdd742dc667f"
+}

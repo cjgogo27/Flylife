@@ -1,0 +1,739 @@
+{
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6800352.1/pnas.1913212116.sd01.xlsx",
+  "sha256": "15fce55d6099b5092d2e7f433b0c71ff0289f58c820349ab02a05d9ec4c4d022",
+  "input_checks": [
+    {
+      "trial": "Fig. 2A",
+      "arm": "C",
+      "initial_reported": 134,
+      "events": 132,
+      "censors": 2,
+      "event_count_sum": 134,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "Fig. 2A",
+      "arm": "L",
+      "initial_reported": 130,
+      "events": 129,
+      "censors": 1,
+      "event_count_sum": 130,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "Fig. 2A",
+      "arm": "R",
+      "initial_reported": 131,
+      "events": 129,
+      "censors": 2,
+      "event_count_sum": 131,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "Fig. 2A",
+      "arm": "T",
+      "initial_reported": 126,
+      "events": 124,
+      "censors": 2,
+      "event_count_sum": 126,
+      "invalid_risk_row_days": [
+        3.0416666666666665,
+        5.0,
+        24.0,
+        25.916666666666668,
+        45.208333333333336,
+        47.083333333333336,
+        49.0,
+        52.0625,
+        55.166666666666664,
+        58.14583333333333,
+        60.20833333333333,
+        62.916666666666664,
+        66.0,
+        68.02777777777777,
+        70.08333333333333,
+        73.04166666666666,
+        75.99999999999999,
+        78.99999999999999,
+        80.99999999999999,
+        84.12499999999999,
+        86.95833333333331,
+        88.87499999999999,
+        90.99999999999999,
+        94.24999999999999,
+        95.99999999999999,
+        97.99999999999999
+      ],
+      "valid": false
+    },
+    {
+      "trial": "Fig. 2A",
+      "arm": "LR",
+      "initial_reported": 126,
+      "events": 128,
+      "censors": 2,
+      "event_count_sum": 130,
+      "invalid_risk_row_days": [
+        3.0416666666666665,
+        5.0,
+        24.0,
+        25.916666666666668,
+        47.083333333333336,
+        52.0625,
+        55.166666666666664,
+        58.14583333333333,
+        62.916666666666664,
+        66.0,
+        68.02777777777777,
+        70.08333333333333,
+        73.04166666666666,
+        75.99999999999999,
+        78.99999999999999,
+        80.99999999999999,
+        84.12499999999999,
+        86.95833333333331,
+        90.99999999999999,
+        94.24999999999999,
+        95.99999999999999,
+        97.99999999999999,
+        100.20833333333331
+      ],
+      "valid": false
+    },
+    {
+      "trial": "Fig. 2A",
+      "arm": "LT",
+      "initial_reported": 130,
+      "events": 128,
+      "censors": 2,
+      "event_count_sum": 130,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "Fig. 2A",
+      "arm": "RT",
+      "initial_reported": 133,
+      "events": 130,
+      "censors": 3,
+      "event_count_sum": 133,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "Fig. 2A",
+      "arm": "LRT",
+      "initial_reported": 131,
+      "events": 126,
+      "censors": 5,
+      "event_count_sum": 131,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E1. L+R",
+      "arm": "C",
+      "initial_reported": 206,
+      "events": 204,
+      "censors": 2,
+      "event_count_sum": 206,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E1. L+R",
+      "arm": "L",
+      "initial_reported": 214,
+      "events": 212,
+      "censors": 2,
+      "event_count_sum": 214,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E1. L+R",
+      "arm": "R",
+      "initial_reported": 178,
+      "events": 175,
+      "censors": 3,
+      "event_count_sum": 178,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E1. L+R",
+      "arm": "LR",
+      "initial_reported": 218,
+      "events": 216,
+      "censors": 2,
+      "event_count_sum": 218,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E2. L+T",
+      "arm": "C",
+      "initial_reported": 161,
+      "events": 158,
+      "censors": 3,
+      "event_count_sum": 161,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E2. L+T",
+      "arm": "L",
+      "initial_reported": 162,
+      "events": 161,
+      "censors": 1,
+      "event_count_sum": 162,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E2. L+T",
+      "arm": "T",
+      "initial_reported": 165,
+      "events": 165,
+      "censors": 0,
+      "event_count_sum": 165,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E2. L+T",
+      "arm": "LT",
+      "initial_reported": 162,
+      "events": 161,
+      "censors": 1,
+      "event_count_sum": 162,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E3. R+T",
+      "arm": "C",
+      "initial_reported": 161,
+      "events": 158,
+      "censors": 3,
+      "event_count_sum": 161,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E3. R+T",
+      "arm": "R",
+      "initial_reported": 168,
+      "events": 167,
+      "censors": 1,
+      "event_count_sum": 168,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E3. R+T",
+      "arm": "T",
+      "initial_reported": 164,
+      "events": 164,
+      "censors": 0,
+      "event_count_sum": 164,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E3. R+T",
+      "arm": "RT",
+      "initial_reported": 160,
+      "events": 160,
+      "censors": 0,
+      "event_count_sum": 160,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "C",
+      "initial_reported": 146,
+      "events": 143,
+      "censors": 3,
+      "event_count_sum": 146,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "L",
+      "initial_reported": 151,
+      "events": 149,
+      "censors": 2,
+      "event_count_sum": 151,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "R",
+      "initial_reported": 146,
+      "events": 145,
+      "censors": 1,
+      "event_count_sum": 146,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "T",
+      "initial_reported": 146,
+      "events": 146,
+      "censors": 0,
+      "event_count_sum": 146,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "LR",
+      "initial_reported": 150,
+      "events": 145,
+      "censors": 5,
+      "event_count_sum": 150,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "LT",
+      "initial_reported": 153,
+      "events": 152,
+      "censors": 1,
+      "event_count_sum": 153,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "RT",
+      "initial_reported": 151,
+      "events": 151,
+      "censors": 0,
+      "event_count_sum": 151,
+      "invalid_risk_row_days": [],
+      "valid": true
+    },
+    {
+      "trial": "E4. L+R+T(2)",
+      "arm": "LRT",
+      "initial_reported": 150,
+      "events": 148,
+      "censors": 2,
+      "event_count_sum": 150,
+      "invalid_risk_row_days": [],
+      "valid": true
+    }
+  ],
+  "main_clean_only": {
+    "LR": {
+      "comparators": [
+        "L",
+        "R"
+      ],
+      "per_trial": {
+        "E1. L+R": {
+          "medians": {
+            "LR": 73.33333333333333,
+            "L": 66.11111111111111,
+            "R": 69.125
+          },
+          "n_by_arm": {
+            "LR": 218,
+            "L": 214,
+            "R": 178
+          },
+          "days_above_largest_constituent": 4.208333333333329
+        },
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LR": 82.11,
+            "L": 79.06,
+            "R": 75.17
+          },
+          "n_by_arm": {
+            "LR": 150,
+            "L": 151,
+            "R": 146
+          },
+          "days_above_largest_constituent": 3.049999999999997
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "L": 7.108408493186238e-12,
+        "R": 1.684431007317368e-13
+      },
+      "iut_p": 7.108408493186238e-12,
+      "avg_trial_median_gain_days": 3.629166666666663,
+      "conditional_bootstrap_95pct": [
+        0.0,
+        6.68333333333333
+      ],
+      "holm_iut_p": 2.1325225479558712e-11
+    },
+    "LT": {
+      "comparators": [
+        "L",
+        "T"
+      ],
+      "per_trial": {
+        "E2. L+T": {
+          "medians": {
+            "LT": 76.01,
+            "L": 71.98,
+            "T": 71.98
+          },
+          "n_by_arm": {
+            "LT": 162,
+            "L": 162,
+            "T": 165
+          },
+          "days_above_largest_constituent": 4.030000000000001
+        },
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LT": 89.21,
+            "L": 79.06,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "LT": 153,
+            "L": 151,
+            "T": 146
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "L": 3.375311322974434e-11,
+        "T": 8.696769190430173e-05
+      },
+      "iut_p": 8.696769190430173e-05,
+      "avg_trial_median_gain_days": 4.619999999999997,
+      "conditional_bootstrap_95pct": [
+        0.8599999999999994,
+        7.024999999999999
+      ],
+      "holm_iut_p": 0.00017393538380860345
+    },
+    "RT": {
+      "comparators": [
+        "R",
+        "T"
+      ],
+      "per_trial": {
+        "E3. R+T": {
+          "medians": {
+            "RT": 89.21,
+            "R": 75.17,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "RT": 160,
+            "R": 168,
+            "T": 164
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        },
+        "E4. L+R+T(2)": {
+          "medians": {
+            "RT": 89.21,
+            "R": 75.17,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "RT": 151,
+            "R": 146,
+            "T": 146
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "R": 8.082215927077552e-51,
+        "T": 3.7825921392612896e-14
+      },
+      "iut_p": 3.7825921392612896e-14,
+      "avg_trial_median_gain_days": 5.209999999999994,
+      "conditional_bootstrap_95pct": [
+        2.8999999999999915,
+        10.003749999999972
+      ],
+      "holm_iut_p": 1.5130368557045158e-13
+    },
+    "LRT": {
+      "comparators": [
+        "LR",
+        "LT",
+        "RT"
+      ],
+      "per_trial": {
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LRT": 92.27,
+            "LR": 82.11,
+            "LT": 89.21,
+            "RT": 89.21
+          },
+          "n_by_arm": {
+            "LRT": 150,
+            "LR": 150,
+            "LT": 153,
+            "RT": 151
+          },
+          "days_above_largest_constituent": 3.0600000000000023
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "LR": 1.5016964279719493e-14,
+        "LT": 2.9164403198704807e-07,
+        "RT": 0.0013066956704552274
+      },
+      "iut_p": 0.0013066956704552274,
+      "avg_trial_median_gain_days": 3.0600000000000023,
+      "conditional_bootstrap_95pct": [
+        0.0,
+        5.210000000000008
+      ],
+      "holm_iut_p": 0.0013066956704552274
+    }
+  },
+  "sensitivity_trust_event_columns_even_when_alive_inconsistent": {
+    "LR": {
+      "comparators": [
+        "L",
+        "R"
+      ],
+      "per_trial": {
+        "Fig. 2A": {
+          "medians": {
+            "LR": 78.99999999999999,
+            "L": 73.04166666666666,
+            "R": 70.08333333333333
+          },
+          "n_by_arm": {
+            "LR": 130,
+            "L": 130,
+            "R": 131
+          },
+          "days_above_largest_constituent": 5.958333333333329
+        },
+        "E1. L+R": {
+          "medians": {
+            "LR": 73.33333333333333,
+            "L": 66.11111111111111,
+            "R": 69.125
+          },
+          "n_by_arm": {
+            "LR": 218,
+            "L": 214,
+            "R": 178
+          },
+          "days_above_largest_constituent": 4.208333333333329
+        },
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LR": 82.11,
+            "L": 79.06,
+            "R": 75.17
+          },
+          "n_by_arm": {
+            "LR": 150,
+            "L": 151,
+            "R": 146
+          },
+          "days_above_largest_constituent": 3.049999999999997
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "L": 4.881899531577196e-18,
+        "R": 2.6025403225186975e-19
+      },
+      "iut_p": 4.881899531577196e-18,
+      "avg_trial_median_gain_days": 4.4055555555555515,
+      "conditional_bootstrap_95pct": [
+        1.6666666666666667,
+        7.10833333333333
+      ],
+      "holm_iut_p": 1.464569859473159e-17
+    },
+    "LT": {
+      "comparators": [
+        "L",
+        "T"
+      ],
+      "per_trial": {
+        "Fig. 2A": {
+          "medians": {
+            "LT": 84.12499999999999,
+            "L": 73.04166666666666,
+            "T": 75.99999999999999
+          },
+          "n_by_arm": {
+            "LT": 130,
+            "L": 130,
+            "T": 126
+          },
+          "days_above_largest_constituent": 8.125
+        },
+        "E2. L+T": {
+          "medians": {
+            "LT": 76.01,
+            "L": 71.98,
+            "T": 71.98
+          },
+          "n_by_arm": {
+            "LT": 162,
+            "L": 162,
+            "T": 165
+          },
+          "days_above_largest_constituent": 4.030000000000001
+        },
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LT": 89.21,
+            "L": 79.06,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "LT": 153,
+            "L": 151,
+            "T": 146
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "L": 1.1350706501192187e-21,
+        "T": 4.661471889611377e-09
+      },
+      "iut_p": 4.661471889611377e-09,
+      "avg_trial_median_gain_days": 5.788333333333331,
+      "conditional_bootstrap_95pct": [
+        2.403333333333331,
+        8.352777777777774
+      ],
+      "holm_iut_p": 9.322943779222754e-09
+    },
+    "RT": {
+      "comparators": [
+        "R",
+        "T"
+      ],
+      "per_trial": {
+        "Fig. 2A": {
+          "medians": {
+            "RT": 90.99999999999999,
+            "R": 70.08333333333333,
+            "T": 75.99999999999999
+          },
+          "n_by_arm": {
+            "RT": 133,
+            "R": 131,
+            "T": 126
+          },
+          "days_above_largest_constituent": 15.0
+        },
+        "E3. R+T": {
+          "medians": {
+            "RT": 89.21,
+            "R": 75.17,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "RT": 160,
+            "R": 168,
+            "T": 164
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        },
+        "E4. L+R+T(2)": {
+          "medians": {
+            "RT": 89.21,
+            "R": 75.17,
+            "T": 84.0
+          },
+          "n_by_arm": {
+            "RT": 151,
+            "R": 146,
+            "T": 146
+          },
+          "days_above_largest_constituent": 5.209999999999994
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "R": 1.4291117795518633e-74,
+        "T": 1.8646031835452179e-26
+      },
+      "iut_p": 1.8646031835452179e-26,
+      "avg_trial_median_gain_days": 8.47333333333333,
+      "conditional_bootstrap_95pct": [
+        5.994999999999995,
+        12.126111111111106
+      ],
+      "holm_iut_p": 7.458412734180871e-26
+    },
+    "LRT": {
+      "comparators": [
+        "LR",
+        "LT",
+        "RT"
+      ],
+      "per_trial": {
+        "Fig. 2A": {
+          "medians": {
+            "LRT": 95.99999999999999,
+            "LR": 78.99999999999999,
+            "LT": 84.12499999999999,
+            "RT": 90.99999999999999
+          },
+          "n_by_arm": {
+            "LRT": 131,
+            "LR": 130,
+            "LT": 130,
+            "RT": 133
+          },
+          "days_above_largest_constituent": 5.0
+        },
+        "E4. L+R+T(2)": {
+          "medians": {
+            "LRT": 92.27,
+            "LR": 82.11,
+            "LT": 89.21,
+            "RT": 89.21
+          },
+          "n_by_arm": {
+            "LRT": 150,
+            "LR": 150,
+            "LT": 153,
+            "RT": 151
+          },
+          "days_above_largest_constituent": 3.0600000000000023
+        }
+      },
+      "signed_one_sided_logrank_p": {
+        "LR": 9.569884846970295e-33,
+        "LT": 1.256323214065471e-17,
+        "RT": 2.5417818803090136e-07
+      },
+      "iut_p": 2.5417818803090136e-07,
+      "avg_trial_median_gain_days": 4.030000000000001,
+      "conditional_bootstrap_95pct": [
+        1.5300000000000011,
+        6.542812499999995
+      ],
+      "holm_iut_p": 2.5417818803090136e-07
+    }
+  },
+  "bootstrap_draws": 2000,
+  "uncertainty": "Conditional on trials and animals sampled; no vial identifiers. Maximum observed comparator median per trial and bootstrap sample."
+}

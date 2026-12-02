@@ -1,0 +1,9 @@
+{
+  "name": "nicotinamide mononucleotide",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/nicotinamide%20mononucleotide/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 14180,
+  "MolecularFormula": "C11H15N2O8P",
+  "SMILES": "C1=CC(=C[N+](=C1)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)[O-])O)O)C(=O)N",
+  "InChIKey": "DAYLJWODMCOQEW-TURQNECASA-N"
+}

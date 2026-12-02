@@ -1,0 +1,9 @@
+{
+  "name": "tanespimycin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tanespimycin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 6505803,
+  "MolecularFormula": "C31H43N3O8",
+  "SMILES": "C[C@H]1C[C@@H]([C@@H]([C@H](/C=C(/[C@@H]([C@H](/C=C\\C=C(\\C(=O)NC2=CC(=O)C(=C(C1)C2=O)NCC=C)/C)OC)OC(=O)N)\\C)C)O)OC",
+  "InChIKey": "AYUNIORJHRXIBJ-TXHRRWQRSA-N"
+}

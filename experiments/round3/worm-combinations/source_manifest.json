@@ -1,0 +1,14 @@
+{
+  "phelps_s1.xlsx": {
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11984673/supplementaryFiles",
+    "sha256": "72f83d9adba4d48ba1c4ba8847c52b47a3459ac1d39d00ca802f0837e62f497f"
+  },
+  "phelps.xml": {
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11984673/fullTextXML",
+    "sha256": "8ca30a06884fa4eef2b9bded8db7dd4b7b408623890902479b7bef0bf26c67f4"
+  },
+  "pnas.1913212116.sd01.xlsx": {
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6800352.1/pnas.1913212116.sd01.xlsx",
+    "sha256": "15fce55d6099b5092d2e7f433b0c71ff0289f58c820349ab02a05d9ec4c4d022"
+  }
+}

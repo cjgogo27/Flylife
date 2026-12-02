@@ -1,0 +1,9 @@
+{
+  "name": "fisetin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fisetin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 5281614,
+  "MolecularFormula": "C15H10O6",
+  "SMILES": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(O2)C=C(C=C3)O)O)O)O",
+  "InChIKey": "XHEFDIBZLJXQHF-UHFFFAOYSA-N"
+}

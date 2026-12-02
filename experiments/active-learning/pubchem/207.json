@@ -1,0 +1,9 @@
+{
+  "name": "thymoquinone",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/thymoquinone/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10281,
+  "MolecularFormula": "C10H12O2",
+  "SMILES": "CC1=CC(=O)C(=CC1=O)C(C)C",
+  "InChIKey": "KEQHJBNSCLWCAE-UHFFFAOYSA-N"
+}

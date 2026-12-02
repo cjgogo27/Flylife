@@ -1,0 +1,9 @@
+{
+  "name": "rosuvastatin",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/rosuvastatin/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 446157,
+  "MolecularFormula": "C22H28FN3O6S",
+  "SMILES": "CC(C)C1=NC(=NC(=C1/C=C/[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C",
+  "InChIKey": "BPRHUIZQVSMCRT-VEUZHWNKSA-N"
+}

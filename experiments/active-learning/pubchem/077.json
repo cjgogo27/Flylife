@@ -1,0 +1,9 @@
+{
+  "name": "halofuginone",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/halofuginone/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 456390,
+  "MolecularFormula": "C16H17BrClN3O3",
+  "SMILES": "C1C[C@@H]([C@H](NC1)CC(=O)CN2C=NC3=CC(=C(C=C3C2=O)Cl)Br)O",
+  "InChIKey": "LVASCWIMLIKXLA-CABCVRRESA-N"
+}

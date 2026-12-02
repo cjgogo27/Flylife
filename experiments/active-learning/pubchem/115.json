@@ -1,0 +1,9 @@
+{
+  "name": "methionine",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methionine/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 6137,
+  "MolecularFormula": "C5H11NO2S",
+  "SMILES": "CSCC[C@@H](C(=O)O)N",
+  "InChIKey": "FFEARJCKVFRZRR-BYPYZUCNSA-N"
+}

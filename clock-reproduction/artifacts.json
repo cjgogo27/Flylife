@@ -1,0 +1,45 @@
+{
+  "upstream": "10.5281/zenodo.23570472",
+  "git": {
+    "GLM_model_R_1796117723178_1": {
+      "bytes": 673896,
+      "sha256": "db783382b068e78ca188a385eeecef5f8855ce1c53a5377fc840cdd742dc667f"
+    },
+    "GLM_model_R_1796117723178_1.zip": {
+      "bytes": 116099,
+      "sha256": "cc446edccbd8c08b45e08a4438fa74ffdee6710cd4371a3a9710df1d315fe376"
+    },
+    "glm-coefficients.tsv": {
+      "bytes": 10270,
+      "sha256": "ae194fd4f42d6abd907f4a71734631410104f5ad86936427ec2514a148ab49ee"
+    },
+    "GenesForTPMNorm.rds": {
+      "bytes": 60014,
+      "sha256": "cd20e8045e0f0257e03bdcb4b4515fd0a73541456257440d7a7942825c66dae1"
+    },
+    "GeneLengths.rds": {
+      "bytes": 337827,
+      "sha256": "a7fc524b714c57359a94decfcb42d3e5fcbc1048e97c2789ab08c13d61502c8a"
+    },
+    "TrainTestSamples.RData": {
+      "bytes": 1460,
+      "sha256": "463d0c4d81b18db2124e3840db5932fff706414aff5d6c5c105f7d1ddc714ee8"
+    },
+    "mojo-parity.tsv": {
+      "bytes": 167,
+      "sha256": "ba518e59590420a51231d12f87c173d6ca612b00b7121e7619e76c7cb06b5dc5"
+    }
+  },
+  "release": {
+    "SVAModel.RData": {
+      "bytes": 29689121,
+      "sha256": "6a4202a78282800f4defde26798ceed3185f85be81fa985d6961ca8135a40b62",
+      "url": "https://github.com/cjgogo27/Flylife/releases/download/research-2026-12-02/SVAModel.RData"
+    },
+    "mouse-frailty-posterior-draws.rds": {
+      "bytes": 98292693,
+      "sha256": "8879792cfb5405807cd7a678f9489cd93530d490603ac18c2040fa194bfc49c1",
+      "url": "https://github.com/cjgogo27/Flylife/releases/download/research-2026-12-02/mouse-frailty-posterior-draws.rds"
+    }
+  }
+}

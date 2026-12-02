@@ -1,0 +1,9 @@
+{
+  "name": "chenodeoxycholic acid",
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chenodeoxycholic%20acid/property/SMILES,InChIKey,MolecularFormula/JSON",
+  "status": "ok",
+  "CID": 10133,
+  "MolecularFormula": "C24H40O4",
+  "SMILES": "C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)C",
+  "InChIKey": "RUDATBOHQWOJDD-BSWAIDMHSA-N"
+}
