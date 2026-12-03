@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "UCB": {
+      "initial_sets": 455,
+      "aggregate_mean": 0.20906148307900047,
+      "aggregate_best": 0.6492889359189498,
+      "found_best_count": 453
+    },
+    "greedy": {
+      "initial_sets": 455,
+      "aggregate_mean": 0.20771881879258094,
+      "aggregate_best": 0.6490814611156318,
+      "found_best_count": 452
+    },
+    "uniform": {
+      "total_subsets": 3003,
+      "aggregate_mean": 0.04721486154183309,
+      "aggregate_best": 0.61383608821169,
+      "found_best_fraction": 0.6666666666666666
+    }
+  },
+  "predeclared_after_primary": true,
+  "primary_sdf_entries": 32,
+  "cap_strata_verified": 110,
+  "independently_recovered_primary_actions": 10,
+  "original_decision_sha256": "48a1747517ded70e66c0eafab8e41c217b0d37b09287ef0e9aff6ef8d4ccc079",
+  "plan_sha256": "d171e681dff0b621877d977cee8774b87fad1aa5956612e3f087cdbfdea4d934"
+}

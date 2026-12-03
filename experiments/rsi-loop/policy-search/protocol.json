@@ -1,0 +1,38 @@
+{
+  "version": "2026-12-03-v1",
+  "seed": 3122026,
+  "replicates": 128,
+  "initial": 16,
+  "budget": 24,
+  "primary": "thompson",
+  "policies": [
+    "uniform",
+    "knn5",
+    "posterior_mean",
+    "epsilon_greedy",
+    "thompson",
+    "exp3",
+    "uniform_experts",
+    "no_context"
+  ],
+  "population": "Use all and only the 120 old N2 pool compounds. Exclude all 40 terminal holdout compounds and their groups. Use the full remaining selectable pool after the 16 randomized seed observations (104 compounds). No old sentinel reservation in this new experiment. Each paid query is unique. Earlier runs on the same public data are acknowledged.",
+  "primary_endpoint": "Mean archived change in live-condition median lifespan, % relative to contemporaneous vehicle, across the first 24 paid post-initialization acquisitions. Higher is better. Group estimates average across randomized warm-start panels and policy RNG; this is algorithm randomization conditional on this finite measured library.",
+  "comparators": [
+    "exact expected mean of 24 uniformly chosen from the remaining 104 in each run",
+    "fixed knn5 at same budget",
+    "posterior_mean to isolate posterior sampling",
+    "uniform_experts to isolate EXP3 adaptation"
+  ],
+  "nomination": "Advance the prespecified Thompson policy for further prospective study only when its estimated gain is at least +1 percentage point over BOTH exact uniform and fixed KNN in N2 and in the independent external cold-start CF512 replay. The one-point threshold is a project screening convention, not a biological efficacy threshold. No winner substitution.",
+  "secondary": [
+    "rate with live reward >=10%",
+    "UV mean on the identical selections, never supplied to the policy",
+    "conditional mean trajectories at budgets 1,4,8,16,24",
+    "realized best possible mean given the same pool (descriptive only)",
+    "two paired ablation contrasts",
+    "never revisit the old terminal test set"
+  ],
+  "uncertainty": "Report paired seed-level Monte Carlo uncertainty (1.96 standard errors), descriptive 5th and 95th percentiles. No P-value or CI for biological/clinical effects is inferred from repeated seeds. Full chronological retrospective trajectories available; new labels never created.",
+  "negative_control": "Permute fingerprint rows within the 120-compound pool, without replacement, keeping observed chemical rewards, warm-start and random seed matched, using a different independently seeded permutation in each of the 128 replays. Run thompson, posterior_mean and knn5 in this scrambled-feature world; report same policies' actual-feature minus scrambled-feature reward as a descriptive paired contrast. The null is diagnostic, not a biochemical permutation test.",
+  "updates": "No deep neural weights or GPT calls. All policies update only after an observation. No expansion of the current live work orders. Keep all original ledgers immutable."
+}

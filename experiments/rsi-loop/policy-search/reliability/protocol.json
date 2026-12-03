@@ -1,0 +1,10 @@
+{
+  "locked": "2026-12-03 before reading individual outcome cells for this diagnostic; this corpus and its summary labels were previously analysed",
+  "source": "Phelps et al., doi:10.1111/acel.14424, supplemental workbook S2, Figure7_Screen_Live and Figure7_Screen_UV",
+  "eligible": "Only the 120 IDs assigned 'pool' in data/features.npz; gate on source drug ID before decoding K/L outcomes; no access to terminal 40 outcome cells.",
+  "endpoint": "100*(treated median / concurrent control median - 1), one observed point per row. N2, L4, 20 C, 10uM, matching named diet. Other concentrations are metadata only, never paired to make repeats.",
+  "repeat": "Separate Live and UV. Match exact vehicle within a compound. Equal weight same-date rows then equal weight later dates. Compare first date vs mean of all strictly later dates at same vehicle. If there are multiple eligible vehicle series choose most distinct dates then lexicographic vehicle to give each drug one vote. Also count repeating at any vehicle. Separate start dates do not establish independent laboratories.",
+  "metrics": "n, signs (zero as own category with 1e-9 pp tolerance), fraction matching among nonzero pairs, 3x3 direction table, median signed difference and mean/median absolute first-to-later difference in percentage points, Spearman rank if estimable. Leave-one-compound-out range for sensitivity where at least 4 compounds. No independent p-value: small nonrandomly remeasured set, possible shared controls. These metrics are descriptive, not a causal effect or a performance ceiling.",
+  "cross_diet": "Among all 120 pool compounds, compare within-diet row-weighted mean effects for Live and UV at 10uM as in the replay; count conditions with differing vehicle sets, distances/agreements and rank correlation. This is a change of conditions, not same-diet repeat reliability.",
+  "uncertainty": "No individual censoring or survival trajectories in the selected worksheet; do not derive drug-effect CIs from midpoints or claim drug replication from many animals in one batch."
+}

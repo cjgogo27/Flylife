@@ -1,0 +1,8 @@
+{
+  "challenger": "r4_12_p0_d1",
+  "anchor": "r4_12_p0_d0",
+  "discovery_pass": true,
+  "challenger_discovery_gap": 1.3412234867404793,
+  "anchor_discovery_gap": 0.6257001787643452,
+  "rankings_sha256": "2c0fbdf8b9ba5015afb76752d6f46b101fc1388aa545969617321226ead4de6f"
+}

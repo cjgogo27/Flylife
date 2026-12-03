@@ -109,3 +109,7 @@ $PY flywheel.py run --run-root runs/new-campaign --geometry-out geometry-new --a
 
 `loop.py plan` 只写下一张票，`step` 揭晓一轮，`run` 继续直至预算用完。已完成的目录重跑会读取已封存的决策。新的运行使用独立目录；对相同公开数据的多次重跑不能增加独立样本量。[统一入口](flywheel.py) · [封存与晋级代码](loop.py) · [GPT 提案与反馈代码](evolution.py)
 
+
+## 后续实验
+
+2026-12-03 开始直接以选中分子的实测寿命收益训练和比较在线策略，另将结构搜索扩大到 15 对新设计。[强化学习选药与两步规划](policy-search/README.md) · [30 个新结构与完整母体复验](geometry/expanded-search/README.md)

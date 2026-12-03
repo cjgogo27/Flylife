@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-03",
+  "design": "Post hoc new study following fragment campaign: all frozen 15 novel pairs plus the original zero-spacer cyclobutyl anchor, scored directly in intact fixed-core sirolimus. Prior full outputs for one of the 15 pairs and the anchor are known. No full-molecule structure/distance outcome from the new seed is used to set the protocol.",
+  "inputs": "../results/structures.tsv and pool order from ../results/full_pool_rewards.tsv",
+  "discovery": {
+    "template": "1FAP",
+    "seeds": [
+      12403101
+    ],
+    "pairs": 15,
+    "anchor": "r4_12_p0_d0",
+    "reward": "trans minus cis median C40 ether O to terminal hydroxyl O distance across low-energy RMS-deduplicated intact poses (A). Rank all 15 by descending new-template gap, lexicographic ties; freeze exactly first valid complete pair."
+  },
+  "held": {
+    "primary_unseen_template": "1FKB",
+    "templates": [
+      "1FKB",
+      "1FAP"
+    ],
+    "seeds": [
+      12403511,
+      12403519
+    ],
+    "gate": "Discovery and all four held template/seed blocks: challenger signed geometric gap >=+0.40 A AND strictly greater than the concurrent anchor. No replacing a failed winner."
+  },
+  "numerical": {
+    "attempts": 32,
+    "starts": 3,
+    "rotations": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "window_kcal": 5,
+    "prune_A": 0.2,
+    "core_fixed": 65
+  },
+  "comparison": "Spearman correlation of 15 prior minimum discovery fragment rewards vs new intact discovery rewards. Report overlap and fold enrichment with the top 3 intact designs for top 10 fragment-ranked or 10 prior GP-UCB selections, chance overlap expectation 10*3/15. Report best intact rank/reward reachable in each set. Descriptive fixed population, no biology or independence claims. Also report top-3 overlap and all individual ranks."
+}

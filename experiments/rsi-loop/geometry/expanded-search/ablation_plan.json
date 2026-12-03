@@ -1,0 +1,15 @@
+{
+  "scope": "Secondary, retrospective policy sensitivity on the now-complete 15-pair discovery reward table. Chemical confirmation remains locked and unchanged.",
+  "algorithms": [
+    "GP-UCB as in primary run",
+    "same GP with exploration bonus removed (beta=0)",
+    "uniform random after initial trio"
+  ],
+  "design": "Exhaust all 455 unordered size-3 initial sets at fixed total budget 10. For each set, choose 7 further arms using only labels from previously selected members of that episode. Same GP parameters and lexicographic ties. No changes to the search space, beta, chemical outcome, or rule after looking at these ablations.",
+  "outcomes": [
+    "mean worst-seed gap of the ten queried pairs",
+    "best worst-seed gap",
+    "fraction of starts reaching the finite-table optimum"
+  ],
+  "limits": "All episodes reuse one fixed geometric reward table. Frequencies characterize this population and initialization only; no biological or other between-study uncertainty inference."
+}

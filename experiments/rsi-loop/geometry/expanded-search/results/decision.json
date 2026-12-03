@@ -1,0 +1,11 @@
+{
+  "challenger": "r5_12_p1_d0",
+  "anchor": "r4_12_p0_d0",
+  "cap_passes": 1,
+  "cap_required": 5,
+  "full_passes": 0,
+  "full_required": 4,
+  "promoted": false,
+  "full_attempted": 192,
+  "full_ok": 192
+}

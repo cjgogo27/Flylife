@@ -1,0 +1,29 @@
+{
+  "comparable": 15,
+  "all_15_available": true,
+  "spearman": 0.2321428571428571,
+  "fragment_top10": {
+    "budget": 10,
+    "hits_in_full_top3": 2,
+    "expected_uniform_hits": 2.0,
+    "fold_enrichment": 1.0,
+    "best_full_rank": 1,
+    "mean_full_gap": 0.3390413148175856
+  },
+  "prior_UCB_10": {
+    "budget": 10,
+    "hits_in_full_top3": 2,
+    "expected_uniform_hits": 2.0,
+    "fold_enrichment": 1.0,
+    "best_full_rank": 1,
+    "mean_full_gap": 0.3719404050919818
+  },
+  "fragment_top3": {
+    "budget": 3,
+    "hits_in_full_top3": 1,
+    "expected_uniform_hits": 0.6,
+    "fold_enrichment": 1.6666666666666667,
+    "best_full_rank": 1,
+    "mean_full_gap": 0.8063829045192819
+  }
+}

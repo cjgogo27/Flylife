@@ -1,0 +1,21 @@
+{
+  "challenger": "r4_12_p0_d1",
+  "anchor": "r4_12_p0_d0",
+  "discovery": {
+    "expected_jobs": 32,
+    "failed_jobs": 0,
+    "observed_starts": 384,
+    "converged": 384
+  },
+  "validation": {
+    "expected_jobs": 16,
+    "failed_jobs": 0,
+    "observed_starts": 192,
+    "converged": 192
+  },
+  "discovery_pass": true,
+  "held_passes": 0,
+  "held_required": 4,
+  "unseen_template_passes": 0,
+  "promoted": false
+}

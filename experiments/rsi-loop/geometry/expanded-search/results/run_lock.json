@@ -1,0 +1,32 @@
+{
+  "protocol_sha256": "142b6cb675a07596cbe842b24acacfd47fd024490e59bec6043f1f821305e2c7",
+  "code_sha256": "3c56cf8053abf2b1e8f7132b94dadbc5373e71f8bae29f05d1dcfae01e817d94",
+  "shared_code_sha256": "2b993600e9acf46490b62e2ac1f951e3039400cb053aaf9d22b1b795e312a2cf",
+  "full_engine_sha256": "fbda6c555005f38dbd7f180bd30d17b3600e4429797eb9b383697009ddd286bf",
+  "template_sha256": {
+    "1FAP.pdb": "77e30d6e7ce518b22c2e8978d2d9315590da454fc5b3d9aeabeebf39bdff6fb4",
+    "1FAP.sdf": "c1200132ce376b5a2fea5692fc9f41d911d5bd3c2ce8db4462cd56ad558e343c",
+    "1FKB.pdb": "564c290706b50fb51e0c0a1ac517ff4eb600a5e8bbc056571fe997d4e49984c3",
+    "1FKB.sdf": "bf3be26ce64fd6d2ce7cd5babf7679723782ac8a4cff19508e644c9058c5ac90"
+  },
+  "rdkit": "2026.09.3",
+  "numpy": "2.0.2",
+  "candidate_names": [
+    "r4_12_p0_d1",
+    "r4_12_p1_d0",
+    "r4_12_p1_d1",
+    "r5_12_p0_d1",
+    "r5_12_p1_d0",
+    "r5_12_p1_d1",
+    "r5_13_p0_d1",
+    "r5_13_p1_d0",
+    "r5_13_p1_d1",
+    "r6_12_p0_d1",
+    "r6_12_p1_d0",
+    "r6_12_p1_d1",
+    "r6_13_p0_d1",
+    "r6_13_p1_d0",
+    "r6_13_p1_d1"
+  ],
+  "budget": 10
+}

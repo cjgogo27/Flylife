@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-03",
+  "objective": "maximize trans minus cis median ether-O to terminal hydroxyl-O distance in angstroms; a geometric sensitivity proxy only",
+  "anchor": [
+    4,
+    1,
+    0,
+    0
+  ],
+  "ring_and_offset": [
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ]
+  ],
+  "methylene_edits": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "parameters": "spec = [ring size, offset from substituted ring carbon, proximal CH2 count, distal CH2 count]. New isomers are local catalog novelty only.",
+  "initial": [
+    [
+      4,
+      1,
+      1,
+      0
+    ],
+    [
+      5,
+      2,
+      0,
+      1
+    ],
+    [
+      6,
+      1,
+      1,
+      1
+    ]
+  ],
+  "acquisition_budget": 10,
+  "seed_panels": {
+    "discovery": [
+      12031703,
+      12031717,
+      12031733
+    ],
+    "validation": [
+      12031901,
+      12031909,
+      12031921,
+      12031939,
+      12031951
+    ],
+    "full": [
+      12032101,
+      12032107
+    ]
+  },
+  "algorithm": "Discrete Gaussian-process UCB, RBF kernel on [size/2,offset,proximal,distal] with lengthscale 1, observation regularizer 0.12 in normalized reward units. Rewards standardized on observed new arms (scale floor 0.15 A), UCB=posterior mean + 1.0 sd. Fixed action budget then freeze at most one arm (maximum observed minimum of 3 discovery gaps, lexicographic tie).",
+  "cap": {
+    "attempts": 48,
+    "energy_window_kcal": 5,
+    "prune_heavy_rms_A": 0.15,
+    "force_field": "ETKDGv3/MMFF94s, fixed atom correspondence after optimal rotation; verify ring stereochemistry from oriented tetrahedrons at both substituted ring carbons."
+  },
+  "full": {
+    "templates": [
+      "1FAP",
+      "1FKB"
+    ],
+    "attempts": 32,
+    "starts": 3,
+    "rotations": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "verification": "Evaluate frozen challenger and four-membered ring anchor on new seeds, require challenger's trans-minus-cis gap >=0.40 A AND strictly larger than anchor on 5/5 fragment seeds AND 4/4 template-by-seed full comparisons. No biological p-values. Validation and final checks cannot alter acquisition.",
+  "audit": "Evaluate remaining five unqueried structures on discovery seeds only after sealing winner and validation; exactly enumerate all equally likely size-10 subsets of 15 pair labels to summarize random mean discovery reward and random best reward. No selection is reopened. Three fixed initialization designs included in additional matched random reference."
+}

@@ -1,0 +1,34 @@
+{
+  "workers": [
+    7,
+    4
+  ],
+  "byte_identical_outputs": {
+    "acquisitions.json": "664a2f86f4edf1cf2cd616018f10029f1fb745094c7a67c71f29e07c5768eb42",
+    "decision.json": "48a1747517ded70e66c0eafab8e41c217b0d37b09287ef0e9aff6ef8d4ccc079",
+    "fragment_strata.tsv": "a4663013c275285b45e67c73ed3e51576347f3cb98a77f001248b7eb98c16ffe",
+    "fragment_trace.tsv": "3d1a158f520ffc735ea3c1f29202868e23ddc81ccc8630122924190c9177afaa",
+    "freeze.json": "ceb181553873741abce0dc7dfcb05e56751ae37a05aa60e38a265300284121b4",
+    "full_atom_map.tsv": "8648e4fd3bd01797aeebfcb48e5cdc8d8dc47bec54d70598845889fde66cedfd",
+    "full_comparisons.tsv": "f604a65910f23325cb6356ee96c2d7e7fb8419236c74db973a3bd66c0b24cc43",
+    "full_pool_rewards.tsv": "4f36ae18e80a688d34fb62ea4203c128b6e1b281a90ea38671ad17fc6bcee168",
+    "full_poses.sdf": "7208a7c174a8815561b932af0917ff51e57ba96de6ca8f7940186200f08cca55",
+    "full_strata.tsv": "3a250f284ca38fcfd4735b376031c02e3e47be45ac9f5cff808ba76111b0bd9a",
+    "full_trace.tsv": "f3c8a9f6f10897bf5fc218132250161a57477c3d2c512b3a3df4775bc74a13b3",
+    "held.json": "8b2971d084aaddb863ec10714cb284c11436a6c74e0407c62ae2b0896b8c1db0",
+    "plan_01.json": "11dd20fb4d2932f9366ba40f512704ae5b29ddee1644eddb8ea2ab7a5617ff84",
+    "plan_02.json": "06c186a6605e2e5579d34a973a4a0b8c55bc7defde54295a00f16ea633545b43",
+    "plan_03.json": "0a2fd698864e2758a6fba4449a269dbf0803c0254008c2097590ae196cee1c5e",
+    "plan_04.json": "f24e3882d168f13a631cc5986df39a5ebdfca0577c1627914e41482e3be9cc80",
+    "plan_05.json": "4bd73c47e4e13f131271fcc6f9eb1eff54939ecaadaef62ffa5e09405f1c3230",
+    "plan_06.json": "085c2317a1a01aa028ffc4b75dcbfdfa981e3459a16e87d510c0d084ca1ee196",
+    "plan_07.json": "ea51e4e3ccb577e39653c42570f0749c246d432c1e2ee8c9a49b4aeb338c33c1",
+    "plan_08.json": "4aeb3b2267310af56ea13ae4b0f6e5561ef3295feebc086066a9735aa96aa6e9",
+    "plan_09.json": "46db6844bed2d7aa76649541b6b94d840f98977ea1cd2113e9080b5018ac6612",
+    "plan_10.json": "f687ec27000e6f5d2f4e1caee3feede34d5f611866e4bd24d61d4240d8c73c44",
+    "random_reference.json": "95568e37dbf0b2c90333dba0fa0f195c86239374d1b8f29df769e9f24a9cda73",
+    "run_lock.json": "ec303fac69e2f4a4ef135f2775f56567368b186e2ab54dc0f8822078b8c3e1cd",
+    "structures.sdf": "e7b48c3f3319ee61b5903364c8ba79123800f72c49ddb446660188cd9c5e5f64",
+    "structures.tsv": "213b2f6cc7a87634d0595a63eeef87b3c34298e4866db5e82f06536159c2e2ee"
+  }
+}

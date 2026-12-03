@@ -1,0 +1,40 @@
+{
+  "version": "2026-12-03-v1",
+  "scope": "Previously scored CF512 public worms, mean lifespan change (%) at 10 µM in S3, one compound per unique connectivity/identity in the old external cohort. Retrospective test of adapting chemical selection. Never used for tuning here.",
+  "source_doi": "10.1126/sciadv.aaz7628",
+  "population": "Regenerate the historical pre-outcome 72-molecule identity/feature table from S1/S2. Cross-check original S3 rows, missing Genistein, and legacy numeric values. 71 usable compounds in 62 previously frozen structural groups; fixed study composition rather than representative population.",
+  "seed": 3122026,
+  "replicates": 128,
+  "initial": 16,
+  "budget": 24,
+  "primary": "thompson",
+  "policies": [
+    "uniform",
+    "knn5",
+    "posterior_mean",
+    "epsilon_greedy",
+    "thompson",
+    "exp3",
+    "uniform_experts",
+    "no_context"
+  ],
+  "modes": [
+    "external_only",
+    "source_plus_external",
+    "source_frozen"
+  ],
+  "source_prior": "Use only 120 N2 live 10µM source pool labels (median lifespan %) and structures. No terminal 40 internal labels or UV outcome. No cross-species/endpoint calibration. Source_plus_external and external_only both consume the same 16+24 target observations, source prior is free historical information, not a matched total-label budget across modes.",
+  "frozen": "Source-frozen KNN5 and posterior_mean rank the available external structures with only the original 120 source observations. The same 16 external molecules are masked for opportunity alignment; no local effects are available to the frozen policy before, during or after a pick.",
+  "primary_endpoint": "Arithmetic mean of the actual percent change in mean lifespan over the 24 paid selections after initialization. Compare thompson to exact expected reward of a random subset of remaining molecules and to paired KNN5 in each adaptive mode. Record actual random arm results too.",
+  "advancement": "A candidate practical advantage requires >=1 percentage point above BOTH exact random expectation and paired KNN5. Do not change thresholds. Insufficient to validate pharmacology. Parent joint gate additionally requires a matching direction internally; signs in this study do not isolate which condition or endpoint differs.",
+  "secondary": [
+    "Count observed effects >=10% (descriptive only)",
+    "Count distinct structure groups among 24 purchases",
+    "Observed per-trajectory mean and 5/95 percentiles",
+    "Effect of source prior within each policy",
+    "Diagnostic restricted to one molecule per scaffold is not a primary result; no change of eligibility after scoring"
+  ],
+  "uncertainty": "Seeds randomize initialization, label-blind compound order and policy RNG; conditional Monte Carlo uncertainty on this one historical panel, not 128 independent animal studies. Report paired Monte Carlo intervals and distributions; no p-values based on repeated seeds for biological efficacy.",
+  "leakage": "Policy receives features, optional source-only prior, and available indices. The acquisition wrapper exposes target labels only after plan selection has been recorded in chronology. All policies are evaluated with the same available molecules and initial 16 for each seed. Perturb all still-unseen target outcomes in audit to check first chosen ID is unchanged under fixed seeds.",
+  "release": "Freeze this protocol before policy scoring; retain trajectories, evidence hashes, round-by-round decisions and results. Do not change production orders."
+}

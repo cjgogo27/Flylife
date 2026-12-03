@@ -1,0 +1,2049 @@
+rep,initial_order,compound_id
+0,1,maropitant
+0,2,alacepril
+0,3,phloroglucinol
+0,4,amlodipine
+0,5,sulfamerazine
+0,6,dexamethasone
+0,7,adezmapimod
+0,8,iwp-2
+0,9,carprofen
+0,10,rosmarinic acid
+0,11,colchicine
+0,12,prifinium bromide
+0,13,srt 2104
+0,14,pterostilbene
+0,15,tg100-115
+0,16,mycophenolic acid
+1,1,prednisone
+1,2,chir-99021
+1,3,abiraterone acetate
+1,4,sonolisib
+1,5,estriol
+1,6,methimazole
+1,7,enflicoxib
+1,8,pi-103
+1,9,amlodipine
+1,10,rosuvastatin
+1,11,mifepristone
+1,12,bilirubin
+1,13,adezmapimod
+1,14,safinamide
+1,15,nitroflurbiprofen
+1,16,prednisolone
+2,1,astaxanthin
+2,2,azd-8835
+2,3,pirlindole
+2,4,moxidectin
+2,5,phloroglucinol
+2,6,sonolisib
+2,7,rosuvastatin
+2,8,propentofylline
+2,9,zuranolone
+2,10,srt 2104
+2,11,maropitant
+2,12,dexamethasone
+2,13,flavone
+2,14,sildenafil
+2,15,promethazine hcl
+2,16,baicalin
+3,1,fucoxanthin
+3,2,propentofylline
+3,3,amg319
+3,4,methimazole
+3,5,spironolactone
+3,6,safinamide
+3,7,miconazole
+3,8,moxidectin
+3,9,prednisolone
+3,10,theophylline
+3,11,levamisole
+3,12,chir-99021
+3,13,febantel
+3,14,phenylbutazone
+3,15,serabelisib
+3,16,astaxanthin
+4,1,astaxanthin
+4,2,alacepril
+4,3,zuranolone
+4,4,sulfabrom
+4,5,samotolisib
+4,6,nitroflurbiprofen
+4,7,furosemide
+4,8,nebivolol
+4,9,miconazole
+4,10,fasudil (ha-1077) hcl
+4,11,everolimus (rad001)
+4,12,l-tryptophan
+4,13,maropitant
+4,14,dehydroepiandrosterone (dhea)
+4,15,tadalafil
+4,16,lotilaner
+5,1,selegiline
+5,2,theophylline
+5,3,mln2238
+5,4,chir-99021
+5,5,samotolisib
+5,6,montelukast sodium
+5,7,mifepristone
+5,8,acalisib
+5,9,linperlisib
+5,10,(-)-epicatechin
+5,11,altrenogest
+5,12,pirlindole
+5,13,hydralazine hcl
+5,14,bilirubin
+5,15,adezmapimod
+5,16,empagliflozin (bi 10773)
+6,1,methylprednisolone acetate
+6,2,bezafibrate
+6,3,sodium 4-phenylbutyrate
+6,4,spironolactone
+6,5,naltrexone hcl
+6,6,astaxanthin
+6,7,metoclopramide
+6,8,metergoline
+6,9,pi-103
+6,10,zuranolone
+6,11,chlorothiazide
+6,12,sonolisib
+6,13,acalisib
+6,14,chir-99021
+6,15,pirlindole
+6,16,tppu
+7,1,metoclopramide
+7,2,maropitant
+7,3,sildenafil
+7,4,enflicoxib
+7,5,montelukast sodium
+7,6,metergoline
+7,7,curcumin
+7,8,osthole
+7,9,chlorhexidine
+7,10,levamisole
+7,11,fasudil (ha-1077) hcl
+7,12,tppu
+7,13,baicalin
+7,14,cimicoxib
+7,15,spironolactone
+7,16,biotin
+8,1,metoclopramide
+8,2,montelukast sodium
+8,3,loperamide hcl
+8,4,methimazole
+8,5,mycophenolic acid
+8,6,quercetin
+8,7,xanthine
+8,8,prifinium bromide
+8,9,amlodipine
+8,10,altrenogest
+8,11,sulfabrom
+8,12,samotolisib
+8,13,sodium 4-phenylbutyrate
+8,14,naltrexone hcl
+8,15,nebivolol
+8,16,chlorphenesin
+9,1,serabelisib
+9,2,capsaicin
+9,3,pirlindole
+9,4,colchicine
+9,5,furosemide
+9,6,berberine
+9,7,everolimus (rad001)
+9,8,methimazole
+9,9,cimicoxib
+9,10,meclizine dihydrochloride
+9,11,lotilaner
+9,12,msdc 0160
+9,13,tadalafil
+9,14,fenbendazole
+9,15,loperamide hcl
+9,16,metergoline
+10,1,l-tryptophan
+10,2,phloroglucinol
+10,3,torsemide
+10,4,berberine
+10,5,bezafibrate
+10,6,promethazine hcl
+10,7,fenbendazole
+10,8,nitroflurbiprofen
+10,9,seletalisib
+10,10,n-acetyl-d-glucosamine
+10,11,lutein
+10,12,eprobemide
+10,13,isocarboxazid
+10,14,lotilaner
+10,15,everolimus (rad001)
+10,16,dexamethasone
+11,1,propentofylline
+11,2,sodium 4-phenylbutyrate
+11,3,methylprednisolone acetate
+11,4,gsk1059615
+11,5,phloroglucinol
+11,6,l-tryptophan
+11,7,colchicine
+11,8,(-)-epicatechin
+11,9,acalisib
+11,10,miconazole
+11,11,osthole
+11,12,moclobemide
+11,13,montelukast sodium
+11,14,beclometasone
+11,15,samotolisib
+11,16,estriol
+12,1,osthole
+12,2,methylprednisolone acetate
+12,3,propofol
+12,4,dehydroepiandrosterone (dhea)
+12,5,febantel
+12,6,prednisone
+12,7,maropitant
+12,8,fasudil (ha-1077) hcl
+12,9,scopolamine butylbromide
+12,10,astaxanthin
+12,11,phenylbutazone
+12,12,naltrexone hcl
+12,13,alacepril
+12,14,beclometasone
+12,15,samotolisib
+12,16,chlorhexidine
+13,1,hydralazine hcl
+13,2,vanillin
+13,3,mln2238
+13,4,moclobemide
+13,5,bilirubin
+13,6,daidzein
+13,7,trametinib
+13,8,enflicoxib
+13,9,montelukast sodium
+13,10,nitroflurbiprofen
+13,11,biotin
+13,12,acalisib
+13,13,sulfabrom
+13,14,serabelisib
+13,15,metergoline
+13,16,moxidectin
+14,1,maropitant
+14,2,metergoline
+14,3,daidzein
+14,4,sulfamerazine
+14,5,seletalisib
+14,6,phenylbutazone
+14,7,bezafibrate
+14,8,fucoxanthin
+14,9,theophylline
+14,10,colchicine
+14,11,bilirubin
+14,12,tppu
+14,13,lutein
+14,14,astaxanthin
+14,15,prednisone
+14,16,promethazine hcl
+15,1,linperlisib
+15,2,tg100-115
+15,3,altrenogest
+15,4,bezafibrate
+15,5,dehydroepiandrosterone (dhea)
+15,6,srt 2104
+15,7,sodium 4-phenylbutyrate
+15,8,phenylbutazone
+15,9,loperamide hcl
+15,10,oxfendazole
+15,11,xanthine
+15,12,montelukast sodium
+15,13,metergoline
+15,14,phloroglucinol
+15,15,hydralazine hcl
+15,16,valsartan
+16,1,lactulose
+16,2,oxfendazole
+16,3,tg100-115
+16,4,everolimus (rad001)
+16,5,baicalin
+16,6,bupivacaine
+16,7,amg319
+16,8,daidzein
+16,9,astaxanthin
+16,10,loperamide hcl
+16,11,fenbendazole
+16,12,furosemide
+16,13,theophylline
+16,14,candesartan cilexetil
+16,15,phloroglucinol
+16,16,sulfamerazine
+17,1,estriol
+17,2,metergoline
+17,3,acalisib
+17,4,carprofen
+17,5,sulfabrom
+17,6,amg319
+17,7,tg100-115
+17,8,acetaminophen
+17,9,chenodeoxycholic acid
+17,10,chlorphenesin
+17,11,seletalisib
+17,12,amlodipine
+17,13,furosemide
+17,14,moclobemide
+17,15,prednisone
+17,16,loperamide hcl
+18,1,loperamide hcl
+18,2,dehydroepiandrosterone (dhea)
+18,3,msdc 0160
+18,4,acarbose
+18,5,fasudil (ha-1077) hcl
+18,6,nebivolol
+18,7,valsartan
+18,8,gsk1059615
+18,9,eprobemide
+18,10,altrenogest
+18,11,fluoxetine
+18,12,montelukast sodium
+18,13,acalisib
+18,14,miconazole
+18,15,hydralazine hcl
+18,16,baicalin
+19,1,abiraterone acetate
+19,2,safinamide
+19,3,meclizine dihydrochloride
+19,4,thymoquinone
+19,5,samotolisib
+19,6,tppu
+19,7,moxidectin
+19,8,estriol
+19,9,quercetin
+19,10,moclobemide
+19,11,prifinium bromide
+19,12,berberine
+19,13,prednisone
+19,14,methylprednisolone acetate
+19,15,sulfamerazine
+19,16,furosemide
+20,1,mycophenolic acid
+20,2,enflicoxib
+20,3,amg319
+20,4,eganelisib
+20,5,methylprednisolone acetate
+20,6,acetaminophen
+20,7,candesartan cilexetil
+20,8,bezafibrate
+20,9,quercetin
+20,10,bupivacaine
+20,11,methimazole
+20,12,acarbose
+20,13,fucoxanthin
+20,14,thymoquinone
+20,15,zuranolone
+20,16,adezmapimod
+21,1,pirlindole
+21,2,seletalisib
+21,3,dexamethasone
+21,4,fasudil (ha-1077) hcl
+21,5,colchicine
+21,6,sodium 4-phenylbutyrate
+21,7,beclometasone
+21,8,metergoline
+21,9,everolimus (rad001)
+21,10,chir-99021
+21,11,rosmarinic acid
+21,12,cimicoxib
+21,13,mycophenolic acid
+21,14,mln2238
+21,15,nitroflurbiprofen
+21,16,metoclopramide
+22,1,sildenafil
+22,2,acarbose
+22,3,meclizine dihydrochloride
+22,4,azd-8835
+22,5,tenalisib
+22,6,flavone
+22,7,nebivolol
+22,8,mycophenolic acid
+22,9,oxfendazole
+22,10,hydralazine hcl
+22,11,phenylbutazone
+22,12,montelukast sodium
+22,13,mifepristone
+22,14,osthole
+22,15,seletalisib
+22,16,linperlisib
+23,1,baicalin
+23,2,lotilaner
+23,3,capsaicin
+23,4,methimazole
+23,5,candesartan cilexetil
+23,6,pi-103
+23,7,chlorothiazide
+23,8,flavone
+23,9,fenbendazole
+23,10,maropitant
+23,11,altrenogest
+23,12,gsk1059615
+23,13,moxidectin
+23,14,abt-263 (navitoclax)
+23,15,hydralazine hcl
+23,16,oclacitinib
+24,1,rosuvastatin
+24,2,quercetin
+24,3,lotilaner
+24,4,trametinib
+24,5,eprobemide
+24,6,zuranolone
+24,7,astaxanthin
+24,8,sulfamerazine
+24,9,azd-8835
+24,10,phloroglucinol
+24,11,chenodeoxycholic acid
+24,12,isocarboxazid
+24,13,levamisole
+24,14,moclobemide
+24,15,colchicine
+24,16,miconazole
+25,1,rosmarinic acid
+25,2,spironolactone
+25,3,furosemide
+25,4,enflicoxib
+25,5,amg319
+25,6,bilirubin
+25,7,loperamide hcl
+25,8,biotin
+25,9,pterostilbene
+25,10,moxidectin
+25,11,tg100-115
+25,12,lutein
+25,13,naltrexone hcl
+25,14,sodium 4-phenylbutyrate
+25,15,montelukast sodium
+25,16,febantel
+26,1,carprofen
+26,2,nitroflurbiprofen
+26,3,meclizine dihydrochloride
+26,4,chlorhexidine
+26,5,rosmarinic acid
+26,6,capsaicin
+26,7,cimicoxib
+26,8,nebivolol
+26,9,estriol
+26,10,thymoquinone
+26,11,phloroglucinol
+26,12,empagliflozin (bi 10773)
+26,13,acarbose
+26,14,fenbendazole
+26,15,febantel
+26,16,oclacitinib
+27,1,daidzein
+27,2,mifepristone
+27,3,fucoxanthin
+27,4,sildenafil
+27,5,valsartan
+27,6,abiraterone acetate
+27,7,beclometasone
+27,8,bezafibrate
+27,9,chlorothiazide
+27,10,sulfamerazine
+27,11,pterostilbene
+27,12,l-tryptophan
+27,13,sonolisib
+27,14,miconazole
+27,15,amlodipine
+27,16,moxidectin
+28,1,altrenogest
+28,2,prednisolone
+28,3,moclobemide
+28,4,xanthine
+28,5,flavone
+28,6,scopolamine butylbromide
+28,7,quercetin
+28,8,n-acetyl-d-glucosamine
+28,9,lutein
+28,10,moxidectin
+28,11,curcumin
+28,12,tg100-115
+28,13,adezmapimod
+28,14,gsk1059615
+28,15,bupivacaine
+28,16,astaxanthin
+29,1,enflicoxib
+29,2,propentofylline
+29,3,alacepril
+29,4,phenylbutazone
+29,5,seletalisib
+29,6,colchicine
+29,7,pterostilbene
+29,8,bupivacaine
+29,9,levamisole
+29,10,cimicoxib
+29,11,sonolisib
+29,12,rosmarinic acid
+29,13,tadalafil
+29,14,amg319
+29,15,dehydroepiandrosterone (dhea)
+29,16,febantel
+30,1,abt-263 (navitoclax)
+30,2,torsemide
+30,3,berberine
+30,4,astaxanthin
+30,5,propofol
+30,6,phloroglucinol
+30,7,sulfabrom
+30,8,fucoxanthin
+30,9,estriol
+30,10,trametinib
+30,11,spironolactone
+30,12,levamisole
+30,13,xanthine
+30,14,rosuvastatin
+30,15,bupivacaine
+30,16,flavone
+31,1,baicalin
+31,2,meclizine dihydrochloride
+31,3,levamisole
+31,4,everolimus (rad001)
+31,5,eganelisib
+31,6,montelukast sodium
+31,7,scopolamine butylbromide
+31,8,dexamethasone
+31,9,propofol
+31,10,adezmapimod
+31,11,sonolisib
+31,12,prifinium bromide
+31,13,abiraterone acetate
+31,14,spironolactone
+31,15,promethazine hcl
+31,16,naltrexone hcl
+32,1,samotolisib
+32,2,chenodeoxycholic acid
+32,3,gsk1059615
+32,4,beclometasone
+32,5,chlorhexidine
+32,6,empagliflozin (bi 10773)
+32,7,fluoxetine
+32,8,miconazole
+32,9,amg319
+32,10,azd-8835
+32,11,chir-99021
+32,12,flavone
+32,13,seletalisib
+32,14,fucoxanthin
+32,15,theophylline
+32,16,loperamide hcl
+33,1,curcumin
+33,2,amlodipine
+33,3,dehydroepiandrosterone (dhea)
+33,4,linperlisib
+33,5,oclacitinib
+33,6,biotin
+33,7,acarbose
+33,8,estriol
+33,9,xanthine
+33,10,chlorphenesin
+33,11,mln2238
+33,12,trametinib
+33,13,methylprednisolone acetate
+33,14,mycophenolic acid
+33,15,acetaminophen
+33,16,tppu
+34,1,serabelisib
+34,2,selegiline
+34,3,mln2238
+34,4,propofol
+34,5,chlorhexidine
+34,6,n-acetyl-d-glucosamine
+34,7,febantel
+34,8,theophylline
+34,9,naltrexone hcl
+34,10,berberine
+34,11,fluoxetine
+34,12,fucoxanthin
+34,13,sodium 4-phenylbutyrate
+34,14,flavone
+34,15,acetaminophen
+34,16,pi-103
+35,1,hydralazine hcl
+35,2,metoclopramide
+35,3,lotilaner
+35,4,lutein
+35,5,seletalisib
+35,6,acetaminophen
+35,7,safinamide
+35,8,bezafibrate
+35,9,naltrexone hcl
+35,10,moxidectin
+35,11,gsk1059615
+35,12,propentofylline
+35,13,dehydroepiandrosterone (dhea)
+35,14,vanillin
+35,15,miconazole
+35,16,mycophenolic acid
+36,1,amlodipine
+36,2,lactulose
+36,3,osthole
+36,4,promethazine hcl
+36,5,hydralazine hcl
+36,6,montelukast sodium
+36,7,lotilaner
+36,8,phenylbutazone
+36,9,vanillin
+36,10,oxfendazole
+36,11,furosemide
+36,12,xanthine
+36,13,dexamethasone
+36,14,enflicoxib
+36,15,selegiline
+36,16,moclobemide
+37,1,lutein
+37,2,montelukast sodium
+37,3,azd-8835
+37,4,osthole
+37,5,sildenafil
+37,6,propentofylline
+37,7,oxfendazole
+37,8,sodium 4-phenylbutyrate
+37,9,biotin
+37,10,nitroflurbiprofen
+37,11,furosemide
+37,12,carprofen
+37,13,acalisib
+37,14,safinamide
+37,15,dexamethasone
+37,16,loperamide hcl
+38,1,chenodeoxycholic acid
+38,2,sodium 4-phenylbutyrate
+38,3,quercetin
+38,4,xanthine
+38,5,gsk1059615
+38,6,lactulose
+38,7,pirlindole
+38,8,moxidectin
+38,9,rasagiline
+38,10,scopolamine butylbromide
+38,11,msdc 0160
+38,12,sulfabrom
+38,13,tg100-115
+38,14,lotilaner
+38,15,loperamide hcl
+38,16,abt-263 (navitoclax)
+39,1,astaxanthin
+39,2,moclobemide
+39,3,eprobemide
+39,4,dexamethasone
+39,5,enflicoxib
+39,6,phenylbutazone
+39,7,maropitant
+39,8,altrenogest
+39,9,(-)-epicatechin
+39,10,adezmapimod
+39,11,chir-99021
+39,12,colchicine
+39,13,sildenafil
+39,14,estriol
+39,15,moxidectin
+39,16,tg100-115
+40,1,trametinib
+40,2,prednisolone
+40,3,acarbose
+40,4,daidzein
+40,5,biotin
+40,6,fasudil (ha-1077) hcl
+40,7,bilirubin
+40,8,gsk1059615
+40,9,propofol
+40,10,fluoxetine
+40,11,fenbendazole
+40,12,prifinium bromide
+40,13,naltrexone hcl
+40,14,n-acetyl-d-glucosamine
+40,15,estriol
+40,16,xanthine
+41,1,rosuvastatin
+41,2,fluoxetine
+41,3,estriol
+41,4,dehydroepiandrosterone (dhea)
+41,5,spironolactone
+41,6,propofol
+41,7,pi-103
+41,8,pirlindole
+41,9,promethazine hcl
+41,10,nebivolol
+41,11,fenbendazole
+41,12,eprobemide
+41,13,isocarboxazid
+41,14,astaxanthin
+41,15,sulfamerazine
+41,16,capsaicin
+42,1,prednisolone
+42,2,beclometasone
+42,3,(-)-epicatechin
+42,4,carprofen
+42,5,biotin
+42,6,thymoquinone
+42,7,enflicoxib
+42,8,tg100-115
+42,9,mln2238
+42,10,oclacitinib
+42,11,loperamide hcl
+42,12,safinamide
+42,13,chlorhexidine
+42,14,sulfabrom
+42,15,levamisole
+42,16,moclobemide
+43,1,moclobemide
+43,2,fasudil (ha-1077) hcl
+43,3,(-)-epicatechin
+43,4,methimazole
+43,5,osthole
+43,6,spironolactone
+43,7,oxfendazole
+43,8,valsartan
+43,9,prifinium bromide
+43,10,flavone
+43,11,selegiline
+43,12,methylprednisolone acetate
+43,13,prednisone
+43,14,oclacitinib
+43,15,abiraterone acetate
+43,16,isocarboxazid
+44,1,abt-263 (navitoclax)
+44,2,empagliflozin (bi 10773)
+44,3,seletalisib
+44,4,trametinib
+44,5,msdc 0160
+44,6,methylprednisolone acetate
+44,7,chenodeoxycholic acid
+44,8,safinamide
+44,9,phloroglucinol
+44,10,furosemide
+44,11,prednisolone
+44,12,oclacitinib
+44,13,samotolisib
+44,14,candesartan cilexetil
+44,15,loperamide hcl
+44,16,chlorphenesin
+45,1,chlorhexidine
+45,2,rosmarinic acid
+45,3,acetaminophen
+45,4,mycophenolic acid
+45,5,naltrexone hcl
+45,6,l-tryptophan
+45,7,amlodipine
+45,8,fucoxanthin
+45,9,beclometasone
+45,10,zuranolone
+45,11,chir-99021
+45,12,everolimus (rad001)
+45,13,selegiline
+45,14,miconazole
+45,15,abt-263 (navitoclax)
+45,16,(-)-epicatechin
+46,1,selegiline
+46,2,naltrexone hcl
+46,3,acetaminophen
+46,4,miconazole
+46,5,mln2238
+46,6,everolimus (rad001)
+46,7,isocarboxazid
+46,8,lactulose
+46,9,tppu
+46,10,azd-8835
+46,11,amlodipine
+46,12,scopolamine butylbromide
+46,13,chlorhexidine
+46,14,adezmapimod
+46,15,acalisib
+46,16,torsemide
+47,1,thymoquinone
+47,2,chlorhexidine
+47,3,scopolamine butylbromide
+47,4,n-acetyl-d-glucosamine
+47,5,colchicine
+47,6,bezafibrate
+47,7,acetaminophen
+47,8,oxfendazole
+47,9,metergoline
+47,10,nebivolol
+47,11,maropitant
+47,12,berberine
+47,13,xanthine
+47,14,estriol
+47,15,daidzein
+47,16,sulfabrom
+48,1,thymoquinone
+48,2,hydralazine hcl
+48,3,dexamethasone
+48,4,fucoxanthin
+48,5,rasagiline
+48,6,alacepril
+48,7,febantel
+48,8,sildenafil
+48,9,tadalafil
+48,10,safinamide
+48,11,chenodeoxycholic acid
+48,12,abt-263 (navitoclax)
+48,13,flavone
+48,14,chlorothiazide
+48,15,miconazole
+48,16,abiraterone acetate
+49,1,tppu
+49,2,adezmapimod
+49,3,chenodeoxycholic acid
+49,4,moxidectin
+49,5,chlorhexidine
+49,6,mycophenolic acid
+49,7,prifinium bromide
+49,8,selegiline
+49,9,pirlindole
+49,10,astaxanthin
+49,11,flavone
+49,12,samotolisib
+49,13,tadalafil
+49,14,thymoquinone
+49,15,seletalisib
+49,16,amlodipine
+50,1,selegiline
+50,2,adezmapimod
+50,3,prifinium bromide
+50,4,linperlisib
+50,5,beclometasone
+50,6,meclizine dihydrochloride
+50,7,altrenogest
+50,8,miconazole
+50,9,azd-8835
+50,10,nemiralisib
+50,11,amg319
+50,12,propofol
+50,13,moxidectin
+50,14,chlorphenesin
+50,15,chlorhexidine
+50,16,bezafibrate
+51,1,metergoline
+51,2,(-)-epicatechin
+51,3,fucoxanthin
+51,4,moxidectin
+51,5,linperlisib
+51,6,valsartan
+51,7,rasagiline
+51,8,adezmapimod
+51,9,colchicine
+51,10,maropitant
+51,11,prifinium bromide
+51,12,biotin
+51,13,levamisole
+51,14,estriol
+51,15,candesartan cilexetil
+51,16,bilirubin
+52,1,cimicoxib
+52,2,oxfendazole
+52,3,promethazine hcl
+52,4,acalisib
+52,5,phenylbutazone
+52,6,daidzein
+52,7,mycophenolic acid
+52,8,empagliflozin (bi 10773)
+52,9,xanthine
+52,10,samotolisib
+52,11,fucoxanthin
+52,12,levamisole
+52,13,quercetin
+52,14,bupivacaine
+52,15,furosemide
+52,16,methylprednisolone acetate
+53,1,quercetin
+53,2,empagliflozin (bi 10773)
+53,3,flavone
+53,4,pi-103
+53,5,sulfamerazine
+53,6,febantel
+53,7,thymoquinone
+53,8,rosmarinic acid
+53,9,n-acetyl-d-glucosamine
+53,10,oxfendazole
+53,11,serabelisib
+53,12,mifepristone
+53,13,maropitant
+53,14,(-)-epicatechin
+53,15,msdc 0160
+53,16,abt-263 (navitoclax)
+54,1,altrenogest
+54,2,furosemide
+54,3,samotolisib
+54,4,isocarboxazid
+54,5,chlorphenesin
+54,6,nemiralisib
+54,7,adezmapimod
+54,8,scopolamine butylbromide
+54,9,serabelisib
+54,10,bupivacaine
+54,11,sodium 4-phenylbutyrate
+54,12,rasagiline
+54,13,(-)-epicatechin
+54,14,oxfendazole
+54,15,tppu
+54,16,prednisone
+55,1,tppu
+55,2,abt-263 (navitoclax)
+55,3,acetaminophen
+55,4,prednisone
+55,5,phenylbutazone
+55,6,fluoxetine
+55,7,promethazine hcl
+55,8,furosemide
+55,9,safinamide
+55,10,mifepristone
+55,11,propofol
+55,12,bupivacaine
+55,13,carprofen
+55,14,meclizine dihydrochloride
+55,15,rosuvastatin
+55,16,dehydroepiandrosterone (dhea)
+56,1,oclacitinib
+56,2,mifepristone
+56,3,chlorphenesin
+56,4,sildenafil
+56,5,fucoxanthin
+56,6,dehydroepiandrosterone (dhea)
+56,7,naltrexone hcl
+56,8,acarbose
+56,9,selegiline
+56,10,adezmapimod
+56,11,montelukast sodium
+56,12,meclizine dihydrochloride
+56,13,msdc 0160
+56,14,moclobemide
+56,15,levamisole
+56,16,linperlisib
+57,1,propentofylline
+57,2,dehydroepiandrosterone (dhea)
+57,3,hydralazine hcl
+57,4,sodium 4-phenylbutyrate
+57,5,carprofen
+57,6,xanthine
+57,7,azd-8835
+57,8,vanillin
+57,9,samotolisib
+57,10,gsk1059615
+57,11,alacepril
+57,12,levamisole
+57,13,lotilaner
+57,14,osthole
+57,15,mycophenolic acid
+57,16,metoclopramide
+58,1,flavone
+58,2,scopolamine butylbromide
+58,3,thymoquinone
+58,4,montelukast sodium
+58,5,astaxanthin
+58,6,sodium 4-phenylbutyrate
+58,7,tenalisib
+58,8,mycophenolic acid
+58,9,phenylbutazone
+58,10,zuranolone
+58,11,fluoxetine
+58,12,pirlindole
+58,13,lutein
+58,14,msdc 0160
+58,15,promethazine hcl
+58,16,sulfabrom
+59,1,capsaicin
+59,2,nemiralisib
+59,3,altrenogest
+59,4,dexamethasone
+59,5,bezafibrate
+59,6,zuranolone
+59,7,promethazine hcl
+59,8,meclizine dihydrochloride
+59,9,fucoxanthin
+59,10,seletalisib
+59,11,prednisone
+59,12,propofol
+59,13,rasagiline
+59,14,nitroflurbiprofen
+59,15,nebivolol
+59,16,furosemide
+60,1,sildenafil
+60,2,lotilaner
+60,3,seletalisib
+60,4,capsaicin
+60,5,phenylbutazone
+60,6,msdc 0160
+60,7,thymoquinone
+60,8,eganelisib
+60,9,daidzein
+60,10,hydralazine hcl
+60,11,fluoxetine
+60,12,tg100-115
+60,13,iwp-2
+60,14,empagliflozin (bi 10773)
+60,15,altrenogest
+60,16,baicalin
+61,1,moxidectin
+61,2,pirlindole
+61,3,n-acetyl-d-glucosamine
+61,4,tppu
+61,5,safinamide
+61,6,sonolisib
+61,7,mifepristone
+61,8,loperamide hcl
+61,9,srt 2104
+61,10,sulfamerazine
+61,11,enflicoxib
+61,12,everolimus (rad001)
+61,13,azd-8835
+61,14,estriol
+61,15,dexamethasone
+61,16,mycophenolic acid
+62,1,metergoline
+62,2,flavone
+62,3,naltrexone hcl
+62,4,astaxanthin
+62,5,chlorothiazide
+62,6,everolimus (rad001)
+62,7,miconazole
+62,8,phloroglucinol
+62,9,selegiline
+62,10,febantel
+62,11,rosuvastatin
+62,12,meclizine dihydrochloride
+62,13,chlorphenesin
+62,14,msdc 0160
+62,15,lotilaner
+62,16,estriol
+63,1,rosmarinic acid
+63,2,trametinib
+63,3,carprofen
+63,4,serabelisib
+63,5,alacepril
+63,6,selegiline
+63,7,xanthine
+63,8,pi-103
+63,9,dexamethasone
+63,10,colchicine
+63,11,methimazole
+63,12,empagliflozin (bi 10773)
+63,13,cimicoxib
+63,14,abiraterone acetate
+63,15,phloroglucinol
+63,16,isocarboxazid
+64,1,eprobemide
+64,2,osthole
+64,3,bezafibrate
+64,4,(-)-epicatechin
+64,5,rasagiline
+64,6,torsemide
+64,7,serabelisib
+64,8,promethazine hcl
+64,9,msdc 0160
+64,10,phloroglucinol
+64,11,pirlindole
+64,12,abt-263 (navitoclax)
+64,13,adezmapimod
+64,14,gsk1059615
+64,15,chir-99021
+64,16,beclometasone
+65,1,valsartan
+65,2,chlorphenesin
+65,3,metoclopramide
+65,4,maropitant
+65,5,hydralazine hcl
+65,6,oclacitinib
+65,7,furosemide
+65,8,safinamide
+65,9,selegiline
+65,10,gsk1059615
+65,11,dehydroepiandrosterone (dhea)
+65,12,bezafibrate
+65,13,vanillin
+65,14,everolimus (rad001)
+65,15,levamisole
+65,16,isocarboxazid
+66,1,fucoxanthin
+66,2,hydralazine hcl
+66,3,pterostilbene
+66,4,trametinib
+66,5,fasudil (ha-1077) hcl
+66,6,chenodeoxycholic acid
+66,7,safinamide
+66,8,pi-103
+66,9,tenalisib
+66,10,prednisolone
+66,11,srt 2104
+66,12,iwp-2
+66,13,osthole
+66,14,flavone
+66,15,tadalafil
+66,16,bupivacaine
+67,1,bupivacaine
+67,2,chlorphenesin
+67,3,msdc 0160
+67,4,fluoxetine
+67,5,chir-99021
+67,6,everolimus (rad001)
+67,7,cimicoxib
+67,8,flavone
+67,9,naltrexone hcl
+67,10,acetaminophen
+67,11,amg319
+67,12,sonolisib
+67,13,amlodipine
+67,14,moxidectin
+67,15,azd-8835
+67,16,tg100-115
+68,1,hydralazine hcl
+68,2,curcumin
+68,3,prednisone
+68,4,nebivolol
+68,5,trametinib
+68,6,tg100-115
+68,7,beclometasone
+68,8,levamisole
+68,9,everolimus (rad001)
+68,10,propentofylline
+68,11,montelukast sodium
+68,12,baicalin
+68,13,fucoxanthin
+68,14,capsaicin
+68,15,cimicoxib
+68,16,moxidectin
+69,1,nemiralisib
+69,2,maropitant
+69,3,propentofylline
+69,4,bupivacaine
+69,5,scopolamine butylbromide
+69,6,theophylline
+69,7,dehydroepiandrosterone (dhea)
+69,8,naltrexone hcl
+69,9,azd-8835
+69,10,methimazole
+69,11,sodium 4-phenylbutyrate
+69,12,acetaminophen
+69,13,tppu
+69,14,n-acetyl-d-glucosamine
+69,15,beclometasone
+69,16,sulfabrom
+70,1,isocarboxazid
+70,2,lactulose
+70,3,mycophenolic acid
+70,4,alacepril
+70,5,propofol
+70,6,fenbendazole
+70,7,baicalin
+70,8,miconazole
+70,9,fluoxetine
+70,10,candesartan cilexetil
+70,11,loperamide hcl
+70,12,prednisone
+70,13,moclobemide
+70,14,phenylbutazone
+70,15,trametinib
+70,16,amg319
+71,1,rosmarinic acid
+71,2,mln2238
+71,3,bezafibrate
+71,4,valsartan
+71,5,acarbose
+71,6,enflicoxib
+71,7,montelukast sodium
+71,8,rasagiline
+71,9,azd-8835
+71,10,febantel
+71,11,daidzein
+71,12,sildenafil
+71,13,sonolisib
+71,14,tadalafil
+71,15,chlorhexidine
+71,16,cimicoxib
+72,1,sonolisib
+72,2,fucoxanthin
+72,3,prifinium bromide
+72,4,tppu
+72,5,fluoxetine
+72,6,n-acetyl-d-glucosamine
+72,7,phenylbutazone
+72,8,srt 2104
+72,9,acetaminophen
+72,10,theophylline
+72,11,miconazole
+72,12,mifepristone
+72,13,pirlindole
+72,14,samotolisib
+72,15,tg100-115
+72,16,chlorhexidine
+73,1,metergoline
+73,2,adezmapimod
+73,3,miconazole
+73,4,chlorphenesin
+73,5,febantel
+73,6,estriol
+73,7,biotin
+73,8,flavone
+73,9,tadalafil
+73,10,n-acetyl-d-glucosamine
+73,11,baicalin
+73,12,lutein
+73,13,promethazine hcl
+73,14,acetaminophen
+73,15,thymoquinone
+73,16,beclometasone
+74,1,bilirubin
+74,2,cimicoxib
+74,3,colchicine
+74,4,prednisone
+74,5,vanillin
+74,6,trametinib
+74,7,pterostilbene
+74,8,serabelisib
+74,9,everolimus (rad001)
+74,10,daidzein
+74,11,abt-263 (navitoclax)
+74,12,mycophenolic acid
+74,13,pi-103
+74,14,biotin
+74,15,azd-8835
+74,16,safinamide
+75,1,vanillin
+75,2,berberine
+75,3,amg319
+75,4,quercetin
+75,5,abiraterone acetate
+75,6,azd-8835
+75,7,loperamide hcl
+75,8,rosuvastatin
+75,9,moxidectin
+75,10,trametinib
+75,11,miconazole
+75,12,scopolamine butylbromide
+75,13,phenylbutazone
+75,14,lotilaner
+75,15,promethazine hcl
+75,16,iwp-2
+76,1,meclizine dihydrochloride
+76,2,eprobemide
+76,3,enflicoxib
+76,4,thymoquinone
+76,5,pirlindole
+76,6,gsk1059615
+76,7,sildenafil
+76,8,acalisib
+76,9,dehydroepiandrosterone (dhea)
+76,10,scopolamine butylbromide
+76,11,tadalafil
+76,12,bezafibrate
+76,13,valsartan
+76,14,flavone
+76,15,nemiralisib
+76,16,everolimus (rad001)
+77,1,serabelisib
+77,2,astaxanthin
+77,3,furosemide
+77,4,lutein
+77,5,oclacitinib
+77,6,prednisone
+77,7,eganelisib
+77,8,chir-99021
+77,9,amlodipine
+77,10,sodium 4-phenylbutyrate
+77,11,gsk1059615
+77,12,capsaicin
+77,13,naltrexone hcl
+77,14,adezmapimod
+77,15,berberine
+77,16,empagliflozin (bi 10773)
+78,1,oclacitinib
+78,2,pirlindole
+78,3,samotolisib
+78,4,fasudil (ha-1077) hcl
+78,5,baicalin
+78,6,fucoxanthin
+78,7,levamisole
+78,8,colchicine
+78,9,tenalisib
+78,10,rasagiline
+78,11,thymoquinone
+78,12,daidzein
+78,13,lactulose
+78,14,serabelisib
+78,15,quercetin
+78,16,msdc 0160
+79,1,prednisolone
+79,2,safinamide
+79,3,serabelisib
+79,4,estriol
+79,5,sodium 4-phenylbutyrate
+79,6,sildenafil
+79,7,xanthine
+79,8,chlorphenesin
+79,9,(-)-epicatechin
+79,10,linperlisib
+79,11,thymoquinone
+79,12,baicalin
+79,13,valsartan
+79,14,tppu
+79,15,oxfendazole
+79,16,maropitant
+80,1,lotilaner
+80,2,maropitant
+80,3,zuranolone
+80,4,nebivolol
+80,5,mycophenolic acid
+80,6,empagliflozin (bi 10773)
+80,7,fasudil (ha-1077) hcl
+80,8,vanillin
+80,9,biotin
+80,10,bezafibrate
+80,11,amlodipine
+80,12,levamisole
+80,13,febantel
+80,14,fenbendazole
+80,15,osthole
+80,16,pirlindole
+81,1,curcumin
+81,2,enflicoxib
+81,3,abiraterone acetate
+81,4,capsaicin
+81,5,naltrexone hcl
+81,6,maropitant
+81,7,amlodipine
+81,8,bilirubin
+81,9,fasudil (ha-1077) hcl
+81,10,dexamethasone
+81,11,mycophenolic acid
+81,12,acalisib
+81,13,candesartan cilexetil
+81,14,gsk1059615
+81,15,altrenogest
+81,16,dehydroepiandrosterone (dhea)
+82,1,eprobemide
+82,2,dehydroepiandrosterone (dhea)
+82,3,daidzein
+82,4,prifinium bromide
+82,5,sildenafil
+82,6,phloroglucinol
+82,7,propofol
+82,8,fasudil (ha-1077) hcl
+82,9,metoclopramide
+82,10,moxidectin
+82,11,pirlindole
+82,12,chenodeoxycholic acid
+82,13,naltrexone hcl
+82,14,alacepril
+82,15,srt 2104
+82,16,miconazole
+83,1,pirlindole
+83,2,montelukast sodium
+83,3,acarbose
+83,4,methylprednisolone acetate
+83,5,bezafibrate
+83,6,torsemide
+83,7,isocarboxazid
+83,8,daidzein
+83,9,serabelisib
+83,10,eganelisib
+83,11,metoclopramide
+83,12,enflicoxib
+83,13,rosmarinic acid
+83,14,biotin
+83,15,sonolisib
+83,16,pterostilbene
+84,1,theophylline
+84,2,azd-8835
+84,3,astaxanthin
+84,4,propentofylline
+84,5,quercetin
+84,6,iwp-2
+84,7,tppu
+84,8,amg319
+84,9,meclizine dihydrochloride
+84,10,moxidectin
+84,11,dehydroepiandrosterone (dhea)
+84,12,rosmarinic acid
+84,13,phenylbutazone
+84,14,thymoquinone
+84,15,lotilaner
+84,16,levamisole
+85,1,astaxanthin
+85,2,rosuvastatin
+85,3,scopolamine butylbromide
+85,4,dehydroepiandrosterone (dhea)
+85,5,prifinium bromide
+85,6,lutein
+85,7,naltrexone hcl
+85,8,metergoline
+85,9,tg100-115
+85,10,bilirubin
+85,11,fenbendazole
+85,12,gsk1059615
+85,13,theophylline
+85,14,fucoxanthin
+85,15,tenalisib
+85,16,propentofylline
+86,1,pterostilbene
+86,2,fasudil (ha-1077) hcl
+86,3,metergoline
+86,4,msdc 0160
+86,5,empagliflozin (bi 10773)
+86,6,levamisole
+86,7,vanillin
+86,8,lactulose
+86,9,nitroflurbiprofen
+86,10,febantel
+86,11,biotin
+86,12,carprofen
+86,13,mifepristone
+86,14,azd-8835
+86,15,iwp-2
+86,16,loperamide hcl
+87,1,quercetin
+87,2,mifepristone
+87,3,linperlisib
+87,4,iwp-2
+87,5,tadalafil
+87,6,propentofylline
+87,7,propofol
+87,8,candesartan cilexetil
+87,9,abiraterone acetate
+87,10,seletalisib
+87,11,promethazine hcl
+87,12,lutein
+87,13,azd-8835
+87,14,torsemide
+87,15,acalisib
+87,16,hydralazine hcl
+88,1,pirlindole
+88,2,torsemide
+88,3,promethazine hcl
+88,4,linperlisib
+88,5,sonolisib
+88,6,hydralazine hcl
+88,7,prifinium bromide
+88,8,sildenafil
+88,9,azd-8835
+88,10,metoclopramide
+88,11,levamisole
+88,12,colchicine
+88,13,tppu
+88,14,berberine
+88,15,baicalin
+88,16,abiraterone acetate
+89,1,pterostilbene
+89,2,carprofen
+89,3,nebivolol
+89,4,acalisib
+89,5,fucoxanthin
+89,6,phloroglucinol
+89,7,lotilaner
+89,8,sulfabrom
+89,9,methimazole
+89,10,baicalin
+89,11,tg100-115
+89,12,scopolamine butylbromide
+89,13,lactulose
+89,14,xanthine
+89,15,seletalisib
+89,16,acarbose
+90,1,flavone
+90,2,lactulose
+90,3,prifinium bromide
+90,4,sulfamerazine
+90,5,oclacitinib
+90,6,msdc 0160
+90,7,thymoquinone
+90,8,prednisolone
+90,9,meclizine dihydrochloride
+90,10,seletalisib
+90,11,hydralazine hcl
+90,12,l-tryptophan
+90,13,everolimus (rad001)
+90,14,amg319
+90,15,azd-8835
+90,16,chir-99021
+91,1,baicalin
+91,2,iwp-2
+91,3,phenylbutazone
+91,4,everolimus (rad001)
+91,5,fasudil (ha-1077) hcl
+91,6,rasagiline
+91,7,mycophenolic acid
+91,8,xanthine
+91,9,prednisone
+91,10,propofol
+91,11,acarbose
+91,12,eprobemide
+91,13,levamisole
+91,14,propentofylline
+91,15,febantel
+91,16,sodium 4-phenylbutyrate
+92,1,furosemide
+92,2,capsaicin
+92,3,maropitant
+92,4,spironolactone
+92,5,amlodipine
+92,6,sildenafil
+92,7,bilirubin
+92,8,rosuvastatin
+92,9,theophylline
+92,10,rasagiline
+92,11,linperlisib
+92,12,abiraterone acetate
+92,13,berberine
+92,14,tenalisib
+92,15,pirlindole
+92,16,bupivacaine
+93,1,xanthine
+93,2,cimicoxib
+93,3,osthole
+93,4,bupivacaine
+93,5,nemiralisib
+93,6,pterostilbene
+93,7,altrenogest
+93,8,safinamide
+93,9,theophylline
+93,10,beclometasone
+93,11,eprobemide
+93,12,iwp-2
+93,13,bezafibrate
+93,14,dexamethasone
+93,15,metergoline
+93,16,naltrexone hcl
+94,1,naltrexone hcl
+94,2,adezmapimod
+94,3,quercetin
+94,4,dehydroepiandrosterone (dhea)
+94,5,sodium 4-phenylbutyrate
+94,6,levamisole
+94,7,sonolisib
+94,8,moclobemide
+94,9,bupivacaine
+94,10,torsemide
+94,11,chlorothiazide
+94,12,curcumin
+94,13,nemiralisib
+94,14,selegiline
+94,15,sulfabrom
+94,16,everolimus (rad001)
+95,1,bezafibrate
+95,2,prifinium bromide
+95,3,acarbose
+95,4,sulfamerazine
+95,5,fasudil (ha-1077) hcl
+95,6,moxidectin
+95,7,everolimus (rad001)
+95,8,torsemide
+95,9,chlorothiazide
+95,10,dehydroepiandrosterone (dhea)
+95,11,zuranolone
+95,12,rosuvastatin
+95,13,enflicoxib
+95,14,loperamide hcl
+95,15,miconazole
+95,16,osthole
+96,1,fucoxanthin
+96,2,xanthine
+96,3,rosuvastatin
+96,4,methylprednisolone acetate
+96,5,oclacitinib
+96,6,linperlisib
+96,7,pirlindole
+96,8,spironolactone
+96,9,lutein
+96,10,quercetin
+96,11,bezafibrate
+96,12,chlorhexidine
+96,13,vanillin
+96,14,propentofylline
+96,15,chenodeoxycholic acid
+96,16,mln2238
+97,1,propentofylline
+97,2,biotin
+97,3,meclizine dihydrochloride
+97,4,enflicoxib
+97,5,acalisib
+97,6,propofol
+97,7,sodium 4-phenylbutyrate
+97,8,methimazole
+97,9,nemiralisib
+97,10,serabelisib
+97,11,moxidectin
+97,12,xanthine
+97,13,dexamethasone
+97,14,quercetin
+97,15,bupivacaine
+97,16,adezmapimod
+98,1,mln2238
+98,2,phloroglucinol
+98,3,thymoquinone
+98,4,acarbose
+98,5,safinamide
+98,6,zuranolone
+98,7,flavone
+98,8,seletalisib
+98,9,fenbendazole
+98,10,altrenogest
+98,11,tadalafil
+98,12,azd-8835
+98,13,biotin
+98,14,moxidectin
+98,15,beclometasone
+98,16,tppu
+99,1,amg319
+99,2,furosemide
+99,3,prednisolone
+99,4,chlorhexidine
+99,5,tppu
+99,6,iwp-2
+99,7,phenylbutazone
+99,8,fenbendazole
+99,9,sodium 4-phenylbutyrate
+99,10,moxidectin
+99,11,chenodeoxycholic acid
+99,12,phloroglucinol
+99,13,miconazole
+99,14,seletalisib
+99,15,msdc 0160
+99,16,rasagiline
+100,1,chlorphenesin
+100,2,maropitant
+100,3,fasudil (ha-1077) hcl
+100,4,sulfabrom
+100,5,fucoxanthin
+100,6,phloroglucinol
+100,7,colchicine
+100,8,tg100-115
+100,9,zuranolone
+100,10,rosmarinic acid
+100,11,nemiralisib
+100,12,candesartan cilexetil
+100,13,valsartan
+100,14,biotin
+100,15,torsemide
+100,16,safinamide
+101,1,nemiralisib
+101,2,loperamide hcl
+101,3,rasagiline
+101,4,furosemide
+101,5,eganelisib
+101,6,prednisolone
+101,7,samotolisib
+101,8,seletalisib
+101,9,amg319
+101,10,maropitant
+101,11,febantel
+101,12,sodium 4-phenylbutyrate
+101,13,mln2238
+101,14,cimicoxib
+101,15,tenalisib
+101,16,fenbendazole
+102,1,acalisib
+102,2,mycophenolic acid
+102,3,serabelisib
+102,4,propofol
+102,5,srt 2104
+102,6,rasagiline
+102,7,rosmarinic acid
+102,8,quercetin
+102,9,vanillin
+102,10,beclometasone
+102,11,eprobemide
+102,12,theophylline
+102,13,meclizine dihydrochloride
+102,14,pirlindole
+102,15,prednisone
+102,16,promethazine hcl
+103,1,abt-263 (navitoclax)
+103,2,xanthine
+103,3,pterostilbene
+103,4,propofol
+103,5,prifinium bromide
+103,6,mifepristone
+103,7,miconazole
+103,8,propentofylline
+103,9,samotolisib
+103,10,srt 2104
+103,11,linperlisib
+103,12,nebivolol
+103,13,trametinib
+103,14,tppu
+103,15,methimazole
+103,16,berberine
+104,1,linperlisib
+104,2,mifepristone
+104,3,samotolisib
+104,4,rasagiline
+104,5,lactulose
+104,6,zuranolone
+104,7,selegiline
+104,8,osthole
+104,9,pterostilbene
+104,10,lotilaner
+104,11,altrenogest
+104,12,furosemide
+104,13,amg319
+104,14,estriol
+104,15,adezmapimod
+104,16,montelukast sodium
+105,1,scopolamine butylbromide
+105,2,oxfendazole
+105,3,tg100-115
+105,4,l-tryptophan
+105,5,eganelisib
+105,6,mln2238
+105,7,moxidectin
+105,8,berberine
+105,9,tppu
+105,10,dexamethasone
+105,11,torsemide
+105,12,nemiralisib
+105,13,nitroflurbiprofen
+105,14,serabelisib
+105,15,cimicoxib
+105,16,sildenafil
+106,1,phloroglucinol
+106,2,tppu
+106,3,hydralazine hcl
+106,4,acalisib
+106,5,mycophenolic acid
+106,6,seletalisib
+106,7,naltrexone hcl
+106,8,mln2238
+106,9,amlodipine
+106,10,oclacitinib
+106,11,loperamide hcl
+106,12,bupivacaine
+106,13,mifepristone
+106,14,serabelisib
+106,15,flavone
+106,16,levamisole
+107,1,phloroglucinol
+107,2,iwp-2
+107,3,quercetin
+107,4,sonolisib
+107,5,alacepril
+107,6,mifepristone
+107,7,lutein
+107,8,l-tryptophan
+107,9,enflicoxib
+107,10,everolimus (rad001)
+107,11,furosemide
+107,12,meclizine dihydrochloride
+107,13,pirlindole
+107,14,rasagiline
+107,15,chlorphenesin
+107,16,osthole
+108,1,spironolactone
+108,2,fenbendazole
+108,3,fasudil (ha-1077) hcl
+108,4,carprofen
+108,5,flavone
+108,6,sonolisib
+108,7,mifepristone
+108,8,mln2238
+108,9,rosmarinic acid
+108,10,pterostilbene
+108,11,furosemide
+108,12,acarbose
+108,13,moxidectin
+108,14,dehydroepiandrosterone (dhea)
+108,15,sodium 4-phenylbutyrate
+108,16,trametinib
+109,1,n-acetyl-d-glucosamine
+109,2,empagliflozin (bi 10773)
+109,3,safinamide
+109,4,zuranolone
+109,5,oclacitinib
+109,6,mln2238
+109,7,nemiralisib
+109,8,samotolisib
+109,9,trametinib
+109,10,msdc 0160
+109,11,linperlisib
+109,12,azd-8835
+109,13,chlorhexidine
+109,14,daidzein
+109,15,vanillin
+109,16,sulfabrom
+110,1,msdc 0160
+110,2,samotolisib
+110,3,tenalisib
+110,4,febantel
+110,5,lotilaner
+110,6,spironolactone
+110,7,meclizine dihydrochloride
+110,8,eprobemide
+110,9,carprofen
+110,10,n-acetyl-d-glucosamine
+110,11,sulfabrom
+110,12,maropitant
+110,13,phenylbutazone
+110,14,fasudil (ha-1077) hcl
+110,15,sildenafil
+110,16,amg319
+111,1,dehydroepiandrosterone (dhea)
+111,2,chenodeoxycholic acid
+111,3,febantel
+111,4,levamisole
+111,5,iwp-2
+111,6,chlorphenesin
+111,7,nitroflurbiprofen
+111,8,phloroglucinol
+111,9,adezmapimod
+111,10,chlorhexidine
+111,11,tppu
+111,12,xanthine
+111,13,acetaminophen
+111,14,quercetin
+111,15,valsartan
+111,16,gsk1059615
+112,1,rosmarinic acid
+112,2,eganelisib
+112,3,baicalin
+112,4,tg100-115
+112,5,estriol
+112,6,alacepril
+112,7,mln2238
+112,8,chenodeoxycholic acid
+112,9,torsemide
+112,10,prednisone
+112,11,flavone
+112,12,quercetin
+112,13,methylprednisolone acetate
+112,14,mycophenolic acid
+112,15,phenylbutazone
+112,16,serabelisib
+113,1,azd-8835
+113,2,phloroglucinol
+113,3,estriol
+113,4,fucoxanthin
+113,5,acetaminophen
+113,6,(-)-epicatechin
+113,7,phenylbutazone
+113,8,linperlisib
+113,9,trametinib
+113,10,fluoxetine
+113,11,n-acetyl-d-glucosamine
+113,12,serabelisib
+113,13,propofol
+113,14,fasudil (ha-1077) hcl
+113,15,nebivolol
+113,16,chlorothiazide
+114,1,(-)-epicatechin
+114,2,rosuvastatin
+114,3,vanillin
+114,4,meclizine dihydrochloride
+114,5,dehydroepiandrosterone (dhea)
+114,6,tadalafil
+114,7,prifinium bromide
+114,8,methylprednisolone acetate
+114,9,rasagiline
+114,10,sonolisib
+114,11,propentofylline
+114,12,chlorhexidine
+114,13,baicalin
+114,14,nitroflurbiprofen
+114,15,eprobemide
+114,16,sildenafil
+115,1,acetaminophen
+115,2,tenalisib
+115,3,spironolactone
+115,4,lactulose
+115,5,nitroflurbiprofen
+115,6,vanillin
+115,7,sildenafil
+115,8,bupivacaine
+115,9,febantel
+115,10,nemiralisib
+115,11,mycophenolic acid
+115,12,nebivolol
+115,13,prednisolone
+115,14,empagliflozin (bi 10773)
+115,15,carprofen
+115,16,serabelisib
+116,1,msdc 0160
+116,2,acetaminophen
+116,3,tadalafil
+116,4,capsaicin
+116,5,phloroglucinol
+116,6,osthole
+116,7,fluoxetine
+116,8,colchicine
+116,9,mifepristone
+116,10,metergoline
+116,11,biotin
+116,12,seletalisib
+116,13,theophylline
+116,14,acarbose
+116,15,quercetin
+116,16,astaxanthin
+117,1,moclobemide
+117,2,sulfabrom
+117,3,mifepristone
+117,4,oclacitinib
+117,5,biotin
+117,6,srt 2104
+117,7,azd-8835
+117,8,gsk1059615
+117,9,phenylbutazone
+117,10,theophylline
+117,11,promethazine hcl
+117,12,miconazole
+117,13,carprofen
+117,14,sulfamerazine
+117,15,chir-99021
+117,16,linperlisib
+118,1,fucoxanthin
+118,2,tenalisib
+118,3,altrenogest
+118,4,estriol
+118,5,beclometasone
+118,6,enflicoxib
+118,7,iwp-2
+118,8,propentofylline
+118,9,mifepristone
+118,10,valsartan
+118,11,safinamide
+118,12,curcumin
+118,13,furosemide
+118,14,fenbendazole
+118,15,quercetin
+118,16,acarbose
+119,1,linperlisib
+119,2,baicalin
+119,3,phenylbutazone
+119,4,adezmapimod
+119,5,l-tryptophan
+119,6,eprobemide
+119,7,oxfendazole
+119,8,sulfamerazine
+119,9,quercetin
+119,10,curcumin
+119,11,lutein
+119,12,mifepristone
+119,13,torsemide
+119,14,srt 2104
+119,15,abt-263 (navitoclax)
+119,16,capsaicin
+120,1,bilirubin
+120,2,sodium 4-phenylbutyrate
+120,3,samotolisib
+120,4,methimazole
+120,5,estriol
+120,6,phenylbutazone
+120,7,carprofen
+120,8,tadalafil
+120,9,tppu
+120,10,cimicoxib
+120,11,berberine
+120,12,meclizine dihydrochloride
+120,13,chlorothiazide
+120,14,febantel
+120,15,xanthine
+120,16,eganelisib
+121,1,moclobemide
+121,2,nitroflurbiprofen
+121,3,febantel
+121,4,chir-99021
+121,5,quercetin
+121,6,rosmarinic acid
+121,7,fluoxetine
+121,8,pterostilbene
+121,9,l-tryptophan
+121,10,rasagiline
+121,11,eganelisib
+121,12,biotin
+121,13,oxfendazole
+121,14,sulfabrom
+121,15,sildenafil
+121,16,fasudil (ha-1077) hcl
+122,1,oclacitinib
+122,2,isocarboxazid
+122,3,methylprednisolone acetate
+122,4,everolimus (rad001)
+122,5,sildenafil
+122,6,scopolamine butylbromide
+122,7,naltrexone hcl
+122,8,seletalisib
+122,9,tadalafil
+122,10,prifinium bromide
+122,11,meclizine dihydrochloride
+122,12,chlorphenesin
+122,13,nebivolol
+122,14,valsartan
+122,15,mln2238
+122,16,sulfamerazine
+123,1,sildenafil
+123,2,selegiline
+123,3,prifinium bromide
+123,4,scopolamine butylbromide
+123,5,tppu
+123,6,pterostilbene
+123,7,valsartan
+123,8,curcumin
+123,9,l-tryptophan
+123,10,fenbendazole
+123,11,methylprednisolone acetate
+123,12,empagliflozin (bi 10773)
+123,13,dehydroepiandrosterone (dhea)
+123,14,phloroglucinol
+123,15,moclobemide
+123,16,biotin
+124,1,quercetin
+124,2,promethazine hcl
+124,3,zuranolone
+124,4,abiraterone acetate
+124,5,osthole
+124,6,msdc 0160
+124,7,prednisolone
+124,8,cimicoxib
+124,9,rasagiline
+124,10,metoclopramide
+124,11,lotilaner
+124,12,chlorhexidine
+124,13,tppu
+124,14,methylprednisolone acetate
+124,15,estriol
+124,16,montelukast sodium
+125,1,acalisib
+125,2,beclometasone
+125,3,tadalafil
+125,4,msdc 0160
+125,5,pirlindole
+125,6,sildenafil
+125,7,(-)-epicatechin
+125,8,prifinium bromide
+125,9,daidzein
+125,10,metergoline
+125,11,chenodeoxycholic acid
+125,12,dehydroepiandrosterone (dhea)
+125,13,sodium 4-phenylbutyrate
+125,14,tenalisib
+125,15,eganelisib
+125,16,promethazine hcl
+126,1,mifepristone
+126,2,safinamide
+126,3,abt-263 (navitoclax)
+126,4,moclobemide
+126,5,amlodipine
+126,6,linperlisib
+126,7,l-tryptophan
+126,8,iwp-2
+126,9,capsaicin
+126,10,osthole
+126,11,everolimus (rad001)
+126,12,hydralazine hcl
+126,13,srt 2104
+126,14,febantel
+126,15,candesartan cilexetil
+126,16,tenalisib
+127,1,eganelisib
+127,2,methimazole
+127,3,moxidectin
+127,4,rasagiline
+127,5,sulfamerazine
+127,6,xanthine
+127,7,chlorothiazide
+127,8,lotilaner
+127,9,daidzein
+127,10,montelukast sodium
+127,11,isocarboxazid
+127,12,prednisolone
+127,13,nemiralisib
+127,14,berberine
+127,15,chir-99021
+127,16,hydralazine hcl

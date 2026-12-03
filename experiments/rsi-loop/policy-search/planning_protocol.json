@@ -1,0 +1,7 @@
+{
+  "scope": "Preregistered secondary N2-only test of two-step finite-budget planning, in same retrospective discovery pool. Does not alter Thompson gate or past experiment definitions.",
+  "reward": "Sum of current expected % lifespan change and expected best remaining one-step posterior mean. Non-replacement; knowledge from a new observation can change the next decision. Last paid choice uses one-step reward only.",
+  "posterior": "Zero-mean Gaussian process with chiral Morgan Tanimoto covariance scaled to prior standard deviation 10 pp; additive observation noise variance 50 pp^2. GP is a decision model, not a biological uncertainty estimate.",
+  "integration": "Seven Gauss-Hermite nodes for one future numeric measurement, deterministic integration. Exclude queried arm from every next-action set. Primary comparison to one-step greedy using the identical GP posterior, randomization, and tie-breaking scheme. 128 common warm-start panels, 16 initial + 24 unique new choices. Planning reruns on every paid query with horizon min(2,remaining).",
+  "readout": "Descriptive paired gain in realized 24-pick mean versus myopic control and exact random conditional expectation; independent external test required for any forward nomination. No multiplicity-adjusted efficacy claim."
+}

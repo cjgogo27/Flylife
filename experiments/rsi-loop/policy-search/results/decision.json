@@ -1,0 +1,15 @@
+{
+  "n2_verified_trajectories": 1408,
+  "planning_verified_trajectories": 256,
+  "one_step_greedy_matches_main_each_step": true,
+  "explicit_branching_checks_two_step": true,
+  "n2_plus_onepp_gate": false,
+  "external_plus_onepp_gate": false,
+  "recommend_promote": false,
+  "geometry_challenger": "r5_12_p1_d0",
+  "geometry_promote": false,
+  "intact_reward_challenger": "r4_12_p0_d1",
+  "intact_reward_promote": false,
+  "intact_validation_passes": 0,
+  "intact_validation_required": 4
+}

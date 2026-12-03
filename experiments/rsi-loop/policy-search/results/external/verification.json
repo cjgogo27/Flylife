@@ -1,0 +1,16 @@
+{
+  "independent_rerun_byte_identical": {
+    "compound_index.csv": "3a7a951102da6cf829aa8a21908332e7b366deaf880ffed47ea7dd167d257354",
+    "summary.json": "7ab529b00d815124042b9f3372763465355525c2bff27cfcffc915ccfb8f5823",
+    "trajectories.csv.gz": "41c035f916fb115be5e4a6e35f55738cad4478b1eb4865e8215450de3fbbbf89"
+  },
+  "matched_warm_starts": 128,
+  "policy_mode_pairs_verified": 18,
+  "trajectories_verified": 2304,
+  "total_active_purchases_rechecked": 55296,
+  "max_reward_or_baseline_difference": 1.3322676295501878e-15,
+  "eligible_positive_compounds": 25,
+  "eligible_at_least_10pct": 0,
+  "min_observed_percent": -23.722109275556395,
+  "max_observed_percent": 8.152338827265382
+}
