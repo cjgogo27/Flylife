@@ -1,0 +1,17 @@
+cohort	arm	sex	n_table	n_workbook	paper_median	workbook_km	difference_days
+C2009	Control	f	280	280	896	891	-5
+C2009	Control	m	300	300	807	807	0
+C2009	Rapa_lo	f	136	136	1043	1037	-6
+C2009	Rapa_lo	m	156	156	834	834	0
+C2009	Rapa_mid	f	136	136	1086	1084	-2
+C2009	Rapa_mid	m	156	156	909	909	0
+C2009	Rapa_hi	f	136	136	1132	1131	-1
+C2009	Rapa_hi	m	156	156	992	992	0
+C2015	Control	f	280	280	905	905	0
+C2015	Control	m	300	300	772	775	3
+C2015	rapa_hi_continuous	f	136	136	1040	1039	-1
+C2015	rapa_hi_continuous	m	156	156	856	858	2
+C2015	rapa_hi_cycle	f	136	136	977	977	0
+C2015	rapa_hi_cycle	m	159	159	841	847	6
+C2015	rapa_hi_start_stop	f	136	136	940	941	1
+C2015	rapa_hi_start_stop	m	153	153	854	858	4

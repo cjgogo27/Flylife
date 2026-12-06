@@ -1,0 +1,4 @@
+cohort	arm	reference	sex	reason
+C2010	ND_mid	ND_lo	f	No animals of this sex in at least one arm
+C2010	ND_hi	ND_lo	f	No animals of this sex in at least one arm
+C2010	ND_hi	ND_mid	f	No animals of this sex in at least one arm
